@@ -1,9 +1,10 @@
 {
-  "nextStoryDate": "2026-11-22",
+  "nextStoryDate": "2026-11-29",
+  "nextStoryTime": "18:00",
   "portals": {
     "micro": true,
     "games": true
   },
   "schema": 1,
-  "updated": "2026-11-15T12:10:07.008522+00:00"
+  "updated": "2026-11-22T11:07:40.999648+00:00"
 }
