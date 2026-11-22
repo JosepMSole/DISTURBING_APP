@@ -1,7 +1,32 @@
 {
   "schema": 6,
-  "updated": "2026-11-15T15:37:34.256018+00:00",
+  "updated": "2026-11-22T11:06:45.351349+00:00",
   "stories": [
+    {
+      "id": "237",
+      "title": "La Última Discusión",
+      "published": "2026-11-22",
+      "access": "public",
+      "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/237.jpg",
+      "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-2.jpg",
+      "data": "./data/stories/237.json",
+      "source": "https://www.disturbingstories.com/237.html",
+      "protected": false,
+      "book": "06",
+      "year": "2030",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "synopsis": "No eres tú, soy yo…",
+      "tabLabels": [
+        "LEER",
+        "TEASER"
+      ],
+      "features": [],
+      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/Ad752SEPobM",
+      "readTime": 10
+    },
     {
       "id": "287",
       "title": "Dark Limits I: Los Portales",
