@@ -12,7 +12,7 @@
       "description": "Descubre la primera ​Storygame de la colección\n​\nEl Grumblin ha llegado a un pueblo donde parece\n​que todo va demasiado bien, y es demasiado bonito...\nnecesita tu ayuda para fastidiar un poco...\n\n\nApto para 1 jugador, con 4 minijuegos que\n​te mostrarán los 4 posibles finales de este relato.\n\n\n¡Haz el mal (un poco)!",
       "descriptionHtml": "<div><b>Descubre la primera ​Storygame de la colección</b></div><div>​</div><div>El Grumblin ha llegado a un pueblo donde parece</div><div>​que todo va demasiado bien, y es demasiado bonito...</div><div>necesita tu ayuda para fastidiar un poco...</div><div><br></div><div>Apto para 1 jugador, con 4 minijuegos que</div><div>​te mostrarán los 4 posibles finales de este relato.</div><div><br></div><div>¡Haz el mal (un poco)!</div>",
       "instructions": "",
-      "relatedStoryId": "",
+      "relatedStoryId": "081",
       "relatedSagaId": "",
       "compatibility": "mobile_desktop",
       "orientation": "portrait",
@@ -131,7 +131,7 @@
       "tracking": "none"
     }
   ],
-  "updated": "2026-11-29T15:20:40.397500+00:00",
+  "updated": "2026-11-29T15:22:29.150990+00:00",
   "heroImage": "assets/games/games-header.webp",
   "heroVersion": "20260914030118",
   "heroText": "¿Te atreves a JUGAR en el universo\nde Disturbing Stories?\n\n¡Demuéstralo y entra en uno de los minigames!\n\nConsulta la compatibilidad antes de jugar",
