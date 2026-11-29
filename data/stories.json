@@ -1,7 +1,35 @@
 {
   "schema": 6,
-  "updated": "2026-11-22T11:06:50.531957+00:00",
+  "updated": "2026-11-29T15:22:18.680197+00:00",
   "stories": [
+    {
+      "id": "081",
+      "title": "La Navidad del Grumblin",
+      "published": "2026-11-29",
+      "access": "public",
+      "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/081.jpg",
+      "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2.jpg",
+      "data": "./data/stories/081.json",
+      "source": "https://www.disturbingstories.com/081.html",
+      "protected": false,
+      "book": "06",
+      "year": "2026",
+      "categories": [
+        "Oscuras"
+      ],
+      "synopsis": "El Grumblin llega a un pueblo donde todo parece funcionar demasiado bien…",
+      "tabLabels": [
+        "LEER",
+        "JUGAR",
+        "TEASER"
+      ],
+      "features": [
+        "extra"
+      ],
+      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/uBRYy95vGdM",
+      "readTime": 8
+    },
     {
       "id": "237",
       "title": "La Última Discusión",
