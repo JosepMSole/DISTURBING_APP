@@ -4,7 +4,7 @@
     {
       "id": "fechorias-navidenas",
       "number": 5,
-      "version": "0.26",
+      "version": "1.29",
       "title": "Fechorías Navideñas",
       "publicationDate": "2026-11-29",
       "url": "https://josepmsole.github.io/Grumblin/app.html",
@@ -135,7 +135,7 @@
       "tracking": "none"
     }
   ],
-  "updated": "2026-12-05T17:34:05.710271+00:00",
+  "updated": "2026-12-05T17:36:37.041194+00:00",
   "heroImage": "assets/games/games-header.webp",
   "heroVersion": "20260914030118",
   "heroText": "¿Te atreves a JUGAR en el universo\nde Disturbing Stories?\n\n¡Demuéstralo y entra en uno de los minigames!\n\nConsulta la compatibilidad antes de jugar",
