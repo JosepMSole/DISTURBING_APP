@@ -19,9 +19,13 @@
       "fullscreen": true,
       "published": true,
       "cover": "assets/games/fechorias-navidenas/cover.webp",
-      "listUsesCover": false,
+      "listUsesCover": true,
       "listImage": "",
-      "screenshots": [],
+      "screenshots": [
+        "assets/games/fechorias-navidenas/screenshots/20261205173405274437-01.webp",
+        "assets/games/fechorias-navidenas/screenshots/20261205173405274437-02.webp",
+        "assets/games/fechorias-navidenas/screenshots/20261205173405274437-03.webp"
+      ],
       "tracking": "none"
     },
     {
@@ -131,7 +135,7 @@
       "tracking": "none"
     }
   ],
-  "updated": "2026-11-29T15:22:29.150990+00:00",
+  "updated": "2026-12-05T17:34:05.710271+00:00",
   "heroImage": "assets/games/games-header.webp",
   "heroVersion": "20260914030118",
   "heroText": "¿Te atreves a JUGAR en el universo\nde Disturbing Stories?\n\n¡Demuéstralo y entra en uno de los minigames!\n\nConsulta la compatibilidad antes de jugar",
