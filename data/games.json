@@ -46,8 +46,8 @@
       "fullscreen": true,
       "published": true,
       "cover": "assets/games/los-enigmas-del-guardian/cover.webp",
-      "listUsesCover": true,
-      "listImage": "",
+      "listUsesCover": false,
+      "listImage": "assets/games/los-enigmas-del-guardian/list.webp",
       "screenshots": [
         "assets/games/los-enigmas-del-guardian/screenshots/20260914183951858453-01.webp",
         "assets/games/los-enigmas-del-guardian/screenshots/20260914183951858453-02.webp"
@@ -135,7 +135,7 @@
       "tracking": "none"
     }
   ],
-  "updated": "2026-12-05T17:43:55.716771+00:00",
+  "updated": "2026-12-05T17:46:27.920612+00:00",
   "heroImage": "assets/games/games-header.webp",
   "heroVersion": "20260914030118",
   "heroText": "¿Te atreves a JUGAR en el universo\nde Disturbing Stories?\n\n¡Demuéstralo y entra en uno de los minigames!\n\nConsulta la compatibilidad antes de jugar",
