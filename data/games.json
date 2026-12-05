@@ -67,7 +67,7 @@
       "instructions": "",
       "relatedStoryId": "012",
       "relatedSagaId": "",
-      "compatibility": "desktop_only",
+      "compatibility": "mobile_desktop",
       "orientation": "landscape",
       "fullscreen": true,
       "published": true,
@@ -135,7 +135,7 @@
       "tracking": "none"
     }
   ],
-  "updated": "2026-12-05T17:48:30.612868+00:00",
+  "updated": "2026-12-05T18:05:40.742399+00:00",
   "heroImage": "assets/games/games-header.webp",
   "heroVersion": "20260914030118",
   "heroText": "¿Te atreves a JUGAR en el universo\nde Disturbing Stories?\n\n¡Demuéstralo y entra en uno de los minigames!\n\nConsulta la compatibilidad antes de jugar",
