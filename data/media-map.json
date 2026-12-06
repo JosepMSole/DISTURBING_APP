@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:38:55.860818+00:00",
+  "updated": "2026-12-06T01:39:16.575721+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -1717,6 +1717,162 @@
       },
       "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
       "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-2.jpg": {
+      "path": "assets/stories/009/009-frame-2.jpg",
+      "bytes": 95082,
+      "blobSha": "8414f918484f95dfdc8aa996b1c3e87c3a529292",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-3.jpg": {
+      "path": "assets/stories/009/009-frame-3.jpg",
+      "bytes": 105851,
+      "blobSha": "d5c4a9b361f59936a7741f9836868c55aec1da24",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-4.jpg": {
+      "path": "assets/stories/009/009-frame-4.jpg",
+      "bytes": 75322,
+      "blobSha": "f8cd1aaa89a6ac7135be39e9d517913d16ef8766",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-5.jpg": {
+      "path": "assets/stories/009/009-frame-5.jpg",
+      "bytes": 107169,
+      "blobSha": "4ff07a21341a7a3c41e9a785838cc4001270b6f2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-6.jpg": {
+      "path": "assets/stories/009/009-frame-6.jpg",
+      "bytes": 108351,
+      "blobSha": "9c207db1c2d8fc8a536db660acc28f21e823dcda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/01.jpg": {
+      "path": "assets/stories/211/01.jpg",
+      "bytes": 299765,
+      "blobSha": "d0bdc31ad060cd23df33c7865bc23cc7c3de89f9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-1.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-1.jpg",
+      "bytes": 166479,
+      "blobSha": "ee23324b617fae54a26857489437303174fe6389",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-10_1.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-10_1.jpg",
+      "bytes": 304087,
+      "blobSha": "df69948d08ce096846ef320b29d5a157d236e67a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-2.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-2.jpg",
+      "bytes": 186504,
+      "blobSha": "c30fb593bb0c516bb83c09630edbb4099040027c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-3.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-3.jpg",
+      "bytes": 252173,
+      "blobSha": "b548e50209576bd8296df5da8b370a73bf8892ac",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-4.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-4.jpg",
+      "bytes": 176742,
+      "blobSha": "77197b1211163bc3a89c0e54288aafcf00ec0633",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-5.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-5.jpg",
+      "bytes": 226742,
+      "blobSha": "0e57a43574d17aa844d11947ebf32213a6d741dd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
+      "checkedAt": "2026-12-06T01:39:16.575721+00:00",
       "source": "mirror"
     }
   },
