@@ -389,8 +389,33 @@
           "storyId": ""
         }
       ]
+    },
+    {
+      "id": "ataque-krunnal-99",
+      "name": "Ataque Krunnal 99",
+      "synopsis": "Hay acontecimientos que cambian la historia... y otros que amenazan con borrarla...",
+      "totalParts": 3,
+      "banner": "assets/sagas/BANNERSAGA_ATAQUEKRUNNAL%20-%20INT.jpg",
+      "listBanner": "assets/sagas/BANNERSAGA_ATAQUEKRUNNAL%20-%20EXT.jpg",
+      "detailBanner": "assets/sagas/BANNERSAGA_ATAQUEKRUNNAL%20-%20INT.jpg",
+      "extraText": "",
+      "extraImage": "assets/sagas/media/099-2099-frame-3_orig.jpg",
+      "parts": [
+        {
+          "order": 1,
+          "storyId": "211"
+        },
+        {
+          "order": 2,
+          "storyId": "099"
+        },
+        {
+          "order": 3,
+          "storyId": ""
+        }
+      ]
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T14:56:06.904007+00:00"
+  "updated": "2026-12-06T15:05:54.344825+00:00"
 }
