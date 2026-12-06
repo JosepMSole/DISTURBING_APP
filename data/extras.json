@@ -54,8 +54,21 @@
       "text": "Aclara todas tus dudas sobre la saga Distorsion con esta experiencia interactiva.",
       "link": "",
       "availability": "physical"
+    },
+    {
+      "id": "extra-06",
+      "number": 6,
+      "title": "Descubre las Micro-Pesadillas",
+      "book": "6",
+      "badgeVisible": true,
+      "badgeText": "NEW",
+      "poster": "assets/extras/extra-06-micropesadillas-v4_orig.jpg",
+      "image": "",
+      "text": "Este EXTRA presenta una nueva subespecie de Disturbing Stories: las MICRO-PESADILLAS\n​\nRelatos breves que podrás leer en un par de minutos que son EXCLUSIVAS del volumen 6 de la colección y de la nueva APP. \n​\n¡Hazte con el tuyo o descarga la APP para leerlas!",
+      "link": "https://www.disturbingstories.com/app.html",
+      "availability": "digital"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T02:24:33.401736+00:00"
+  "updated": "2026-12-06T15:18:35.455472+00:00"
 }
