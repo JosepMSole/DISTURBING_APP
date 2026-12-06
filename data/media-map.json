@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:39:37.580289+00:00",
+  "updated": "2026-12-06T01:39:57.838108+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -2029,6 +2029,162 @@
       },
       "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
       "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-03.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-03.jpg",
+      "bytes": 146204,
+      "blobSha": "243eb4594ca53f1c6bc605449d3a263ba75d4a98",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-04.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-04.jpg",
+      "bytes": 114362,
+      "blobSha": "a3a3a5aeda7eb720d8ace479df247c1cea7ba7b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-04_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-04_orig.jpg",
+      "bytes": 114362,
+      "blobSha": "a3a3a5aeda7eb720d8ace479df247c1cea7ba7b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-05.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-05.jpg",
+      "bytes": 130115,
+      "blobSha": "8b7ba4f6beb563a9d4c9cb4236c239121d642301",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-05_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-05_orig.jpg",
+      "bytes": 130115,
+      "blobSha": "8b7ba4f6beb563a9d4c9cb4236c239121d642301",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-06.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-06.jpg",
+      "bytes": 85056,
+      "blobSha": "d2164eb71c2ee712a0b2def617923382e2afd1a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-07.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-07.jpg",
+      "bytes": 199236,
+      "blobSha": "332f5bfc6a20955917a66694d827d372c0607e99",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-07_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-07_orig.jpg",
+      "bytes": 199236,
+      "blobSha": "332f5bfc6a20955917a66694d827d372c0607e99",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-08.jpg",
+      "bytes": 88690,
+      "blobSha": "62abe21dcf1c12dbb8d9b6dd65dfe4d82cb42d87",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-08_orig.jpg",
+      "bytes": 88690,
+      "blobSha": "62abe21dcf1c12dbb8d9b6dd65dfe4d82cb42d87",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-09.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-09.jpg",
+      "bytes": 141395,
+      "blobSha": "7e563621dfac0ac60fb38fcb192a52795e65e0dc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-09_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-09_orig.jpg",
+      "bytes": 141395,
+      "blobSha": "7e563621dfac0ac60fb38fcb192a52795e65e0dc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:57.838108+00:00",
+      "checkedAt": "2026-12-06T01:39:57.838108+00:00",
       "source": "mirror"
     }
   },
