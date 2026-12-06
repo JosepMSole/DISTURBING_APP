@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T12:42:35.655741+00:00",
+  "updated": "2026-12-06T12:44:46.981938+00:00",
   "stories": [
     {
       "id": "074",
@@ -52,6 +52,34 @@
       ],
       "contentRelations": [],
       "readTime": 11
+    },
+    {
+      "id": "099",
+      "title": "2099",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/099/poster.jpg",
+      "featuredImage": "assets/stories/099/099-2099-frame-2.jpg",
+      "data": "./data/stories/099.json",
+      "source": "https://www.disturbingstories.com/099.html",
+      "protected": true,
+      "book": "06",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "synopsis": "Algo imposible ha estado observando la Tierra desde muy cerca...",
+      "tabLabels": [
+        "LEER",
+        "MAPA",
+        "TEASER"
+      ],
+      "features": [
+        "extra"
+      ],
+      "contentRelations": [],
+      "readTime": 17
     },
     {
       "id": "081",
