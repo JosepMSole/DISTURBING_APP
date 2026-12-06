@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:09:47.021129+00:00",
+  "updated": "2026-12-06T02:10:16.967845+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10141,6 +10141,162 @@
       },
       "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
       "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-2_1.jpg": {
+      "path": "assets/stories/012/icarus-2_1.jpg",
+      "bytes": 144445,
+      "blobSha": "e65f0d1cb32907cabd81a82373a4f5708ecffc46",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "012"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-3.jpg": {
+      "path": "assets/stories/012/icarus-3.jpg",
+      "bytes": 210729,
+      "blobSha": "dd87dacc8d2b8c9349f7afdce18b324f41be6998",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "012"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-gif.gif": {
+      "path": "assets/stories/012/icarus-gif.gif",
+      "bytes": 5549512,
+      "blobSha": "0d3a1beb77eef7817526ae46765185fe4f10829c",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "012"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/img-7730.jpg": {
+      "path": "assets/stories/033/img-7730.jpg",
+      "bytes": 173681,
+      "blobSha": "65091545b0da60e77da6f3dc803d88fe24c1e86e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/img-7731.jpg": {
+      "path": "assets/stories/033/img-7731.jpg",
+      "bytes": 168009,
+      "blobSha": "97d05509d3aeeefd10abbe5585bdb9a3dda77299",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/img-7732.jpg": {
+      "path": "assets/stories/033/img-7732.jpg",
+      "bytes": 161505,
+      "blobSha": "5328af3b106e62e69beba1fa1a08de9ff3f89083",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-1.jpg": {
+      "path": "assets/stories/158/interno-1.jpg",
+      "bytes": 102940,
+      "blobSha": "0e33d8614b1f9e2ef34ae5de86eaff9113b498e9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-2b.jpg": {
+      "path": "assets/stories/158/interno-2b.jpg",
+      "bytes": 87648,
+      "blobSha": "c9edd7dbaa2fd91b95c78fcc60dd33ab1579aab3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-3.jpg": {
+      "path": "assets/stories/158/interno-3.jpg",
+      "bytes": 127900,
+      "blobSha": "97f0d4cb7d312f33433b0ce9805087fc86a1c682",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-3_orig.jpg": {
+      "path": "assets/sagas/media/interno-3_orig.jpg",
+      "bytes": 187509,
+      "blobSha": "f1621c1c88c7386931ba966504e32ea4a72bd3ac",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "sagas"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-4.jpg": {
+      "path": "assets/stories/158/interno-4.jpg",
+      "bytes": 136507,
+      "blobSha": "1ec262f0a640f5892704db4eadd4a77553a90e98",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/josep-maria-sol-a-digital-illustration-shoot-from-a-below-camera-angle-about-a-po-https-cdn-imagine-art-processed-ba5ba112-3ebc-46f2-a3a9-1c9e409-ezgif-com-video-to-gif-converter.gif": {
+      "path": "assets/stories/033/josep-maria-sol-a-digital-illustration-shoot-from-a-below-camera-angle-about-a-po-https-cd.gif",
+      "bytes": 5146248,
+      "blobSha": "68bd87d18ef707222021acab9eded93292dc4041",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
+      "checkedAt": "2026-12-06T02:10:16.967845+00:00",
       "source": "mirror"
     }
   },
