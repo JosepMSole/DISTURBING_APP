@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:11:51.835843+00:00",
+  "updated": "2026-12-06T02:12:12.872909+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10921,6 +10921,162 @@
       },
       "mirroredAt": "2026-12-06T02:11:51.835843+00:00",
       "checkedAt": "2026-12-06T02:11:51.835843+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-explode-gif.gif": {
+      "path": "assets/stories/003/plano-93d-final-explode-gif.gif",
+      "bytes": 8306185,
+      "blobSha": "158e60d8b771bf9dfa8cd1153e77ece84a50d1f9",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "003"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-spaceship-gif.gif": {
+      "path": "assets/stories/003/plano-93d-final-spaceship-gif.gif",
+      "bytes": 7431686,
+      "blobSha": "377fb7ac2a4d8b157157e05892d1afe71d0322c2",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "003"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-spaceship-gif_orig.gif": {
+      "path": "assets/player/images/plano-93d-final-spaceship-gif_orig.gif",
+      "bytes": 7431686,
+      "blobSha": "377fb7ac2a4d8b157157e05892d1afe71d0322c2",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/portada-162-all-bocetos-5_orig.jpg": {
+      "path": "assets/stories/162/portada-162-all-bocetos-5_orig.jpg",
+      "bytes": 20026,
+      "blobSha": "918100269c65fd4e9bdb607af8784546e5dd1a52",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/portadalastmartian_orig.jpg": {
+      "path": "assets/stories/152/portadalastmartian_orig.jpg",
+      "bytes": 59681,
+      "blobSha": "6bcceeb2977de4883882a1ab035e649ff6cab3de",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-3.jpg": {
+      "path": "assets/stories/020/proyector-3.jpg",
+      "bytes": 129423,
+      "blobSha": "f9af94939555e6c5451e0a8e516503d2e89f2a67",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4b.jpg": {
+      "path": "assets/stories/020/proyector-4b.jpg",
+      "bytes": 90878,
+      "blobSha": "3415621000ab6d53d5eb2ce8070c807299b4ef45",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4c.jpg": {
+      "path": "assets/stories/020/proyector-4c.jpg",
+      "bytes": 65909,
+      "blobSha": "3bb32df42dd3c2c37437d41cb96953a8f8fa02b7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/007-infection-gif-1.gif?1760269704": {
+      "path": "assets/stories/007/007-infection-gif-1.gif",
+      "bytes": 4411201,
+      "blobSha": "7b14fee070248202a236c1e237372d74723a4acc",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "007"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/029-se-busca-ni-era-gif-1.gif?1760237088": {
+      "path": "assets/stories/029/029-se-busca-ni-era-gif-1.gif",
+      "bytes": 2939247,
+      "blobSha": "984c5323ae428ed96e9bf6e4641584ebf9fa8775",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/168-jason-gideon-v2-nonum.jpg?1760317454": {
+      "path": "assets/stories/168/168-jason-gideon-v2-nonum.jpg",
+      "bytes": 21890,
+      "blobSha": "da86606233c48f1ca0019cf5f99460ffbfb94207",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/3b.jpg?1742003114": {
+      "path": "assets/stories/002/3b.jpg",
+      "bytes": 43598,
+      "blobSha": "8860de379058b77bda538e24f8fb50105c679b5a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "002"
+      },
+      "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
+      "checkedAt": "2026-12-06T02:12:12.872909+00:00",
       "source": "mirror"
     }
   },
