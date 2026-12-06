@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:58:17.138267+00:00",
+  "updated": "2026-12-06T01:58:41.552075+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -5461,6 +5461,162 @@
       },
       "mirroredAt": "2026-12-06T01:58:17.138267+00:00",
       "checkedAt": "2026-12-06T01:58:17.138267+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-1.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-1.jpg",
+      "bytes": 248475,
+      "blobSha": "e45562d1887724856775c4ed8b1cc31f40fc89b1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-2.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-2.jpg",
+      "bytes": 262470,
+      "blobSha": "d872e8b16116f81013ee5e0b3606c5244d894b86",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-3.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-3.jpg",
+      "bytes": 218939,
+      "blobSha": "6c35b263c2a65cf4b2de6822f282937bd62497b4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-4.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-4.jpg",
+      "bytes": 228186,
+      "blobSha": "81102af5dbbd58162b5d6a7c697808ebbca90f89",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-5.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-5.jpg",
+      "bytes": 170393,
+      "blobSha": "1d04473b5af3b4c84d20c4155024cef964820b25",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-6.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-6.jpg",
+      "bytes": 160147,
+      "blobSha": "a705c7d484a88c26a3ab07968b7f8f087e41c62e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-01.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-01.jpg",
+      "bytes": 288803,
+      "blobSha": "b5d407431894d60b3f21c171d8356cb398293475",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-02.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-02.jpg",
+      "bytes": 370045,
+      "blobSha": "a87efec1db23ddc572416776cb6043faad571d4e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-03.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-03.jpg",
+      "bytes": 166622,
+      "blobSha": "eda28a62ff5c1c86c030247a5f1ed8462eb62837",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-04.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-04.jpg",
+      "bytes": 148336,
+      "blobSha": "addaa22972a717f98db27ff26ed1a2d268b52eab",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-05.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-05.jpg",
+      "bytes": 204723,
+      "blobSha": "d1886f23fab785116c11b71cfeeb08518bcf30ce",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-06.jpg": {
+      "path": "assets/stories/136/136-coleccion-frame-06.jpg",
+      "bytes": 334417,
+      "blobSha": "5c0874de5bd895405e7f00699039daacba5dc082",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T01:58:41.552075+00:00",
+      "checkedAt": "2026-12-06T01:58:41.552075+00:00",
       "source": "mirror"
     }
   },
