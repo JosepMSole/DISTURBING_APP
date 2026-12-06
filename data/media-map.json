@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:01:28.333399+00:00",
+  "updated": "2026-12-06T02:01:57.135612+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -6709,6 +6709,162 @@
       },
       "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
       "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-3.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-3.jpg",
+      "bytes": 226206,
+      "blobSha": "52d742fda3b6806f48cc2d6c35e603716a6c9c8c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-4.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-4.jpg",
+      "bytes": 165481,
+      "blobSha": "c2bef6ca1e5d606403d69663692ab6caef7c6706",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-5.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-5.jpg",
+      "bytes": 288283,
+      "blobSha": "9adc40c390ff48dc287b63578a2ee26748bd53c6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-6.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-6.jpg",
+      "bytes": 118778,
+      "blobSha": "18bd32155931dc680c037410a853a508b611cb5e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-7.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-7.jpg",
+      "bytes": 240064,
+      "blobSha": "5fb20be02b05e08d8e89e190f79405a5d13d7739",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-8.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-8.jpg",
+      "bytes": 208534,
+      "blobSha": "c3148c33a0fa7d682fee1182d8b12cf2d0074997",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-9.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-9.jpg",
+      "bytes": 167448,
+      "blobSha": "761968425d798c7ebbf7ba0611feeaed42415095",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/17.jpg": {
+      "path": "assets/stories/211/17.jpg",
+      "bytes": 118912,
+      "blobSha": "24944974ab1f0494c2352417edff2edcfb8234fd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-1.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-1.jpg",
+      "bytes": 174869,
+      "blobSha": "10135be7eaa583edefae1d37e6429c12b2feebc7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-2.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-2.jpg",
+      "bytes": 58892,
+      "blobSha": "af79ab982865d1106eee60bb4ddeeaa3f0980a23",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-3.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-3.jpg",
+      "bytes": 186081,
+      "blobSha": "fae933399024eed9502b5b2e1d3425948b711441",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-4.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-4.jpg",
+      "bytes": 136965,
+      "blobSha": "fc2364c94e82847b3bc209b9d704e84aa8cdb6d4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
+      "checkedAt": "2026-12-06T02:01:57.135612+00:00",
       "source": "mirror"
     }
   },
