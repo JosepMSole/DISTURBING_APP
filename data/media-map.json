@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:49:33.378196+00:00",
+  "updated": "2026-12-06T16:49:59.622628+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -14665,6 +14665,162 @@
       },
       "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
       "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-03_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-03_orig.jpg",
+      "bytes": 113704,
+      "blobSha": "5bc678fb1674514d158a89e29379c9900b232ba6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-04_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-04_orig.jpg",
+      "bytes": 228613,
+      "blobSha": "3d0f736c03f03ae62f819c1cd4d7930f7b74f826",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-05_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-05_orig.jpg",
+      "bytes": 180707,
+      "blobSha": "b0c95bfd5c6bd695082b8299f5b834e9fc4af353",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-06_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-06_orig.jpg",
+      "bytes": 87074,
+      "blobSha": "eee5fca6a817608abbc8e57a2d9e4b9e0f04ba2e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-07_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-07_orig.jpg",
+      "bytes": 196711,
+      "blobSha": "41a52993fe504cfb7eaf4a7105087334e8a72b27",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-08_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-08_orig.jpg",
+      "bytes": 227416,
+      "blobSha": "f624e0f4d668ad72834db048e484bba9b3cee0c9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-09_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-09_orig.jpg",
+      "bytes": 105481,
+      "blobSha": "455f388277d7adae13bce39eab342a51099d4fe4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-10_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-10_orig.jpg",
+      "bytes": 104522,
+      "blobSha": "4e9b441583ef98414023bf8a88460460726563fe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-10_orig.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-10_orig.jpg",
+      "bytes": 265952,
+      "blobSha": "631fbb8fec1801fd03970f4d920c82935dd8cb42",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-11_orig.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-11_orig.jpg",
+      "bytes": 234436,
+      "blobSha": "645ed5480df37e56f2c68baee5c317d202023564",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-12_orig.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-12_orig.jpg",
+      "bytes": 221320,
+      "blobSha": "39b6915e892f3ff63c3c52a9eabf0af5050286f6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-1_orig.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-1_orig.jpg",
+      "bytes": 204910,
+      "blobSha": "84baaa09d5af5ff63cd6eb29016fbfdeb4ff5593",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T16:49:59.622628+00:00",
+      "checkedAt": "2026-12-06T16:49:59.622628+00:00",
       "source": "mirror"
     }
   },
