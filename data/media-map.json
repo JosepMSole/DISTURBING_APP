@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:10:16.967845+00:00",
+  "updated": "2026-12-06T02:10:44.322806+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10297,6 +10297,162 @@
       },
       "mirroredAt": "2026-12-06T02:10:16.967845+00:00",
       "checkedAt": "2026-12-06T02:10:16.967845+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/josep-maria-sol-a-photo-realistic-shoot-from-the-side-about-a-silhouette-of-a-man-https-cdn-imagine-art-processed-b8895c17-e24f-4d98-82ce-68bbe7d-ezgif-com-video-to-gif-converter.gif": {
+      "path": "assets/stories/033/josep-maria-sol-a-photo-realistic-shoot-from-the-side-about-a-silhouette-of-a-man-https-cd.gif",
+      "bytes": 4739252,
+      "blobSha": "c4f0a10540e5892a390e8fca61be2da76d07fcd1",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/la-trilogia-de-raven-3_orig.jpg": {
+      "path": "assets/stories/025/la-trilogia-de-raven-3_orig.jpg",
+      "bytes": 150540,
+      "blobSha": "eeb1a39d9b9d304a8d35bb8dee069a9a2ddb7f0d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/la-vida-de-azel-4_orig.jpg": {
+      "path": "assets/stories/005/la-vida-de-azel-4_orig.jpg",
+      "bytes": 68547,
+      "blobSha": "ab75e2c6f90284a3df070f5188ac1488ee987def",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "005"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/libromisterioso-michel_orig.jpg": {
+      "path": "assets/stories/097/libromisterioso-michel_orig.jpg",
+      "bytes": 93997,
+      "blobSha": "7f471a35415328b5e6d2ed5d4762f1f0baaf1dc8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "097"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lighthouse-v3b_orig.jpg": {
+      "path": "assets/stories/153/lighthouse-v3b_orig.jpg",
+      "bytes": 27046,
+      "blobSha": "e0ffe8a86868a8da7e3e183b301dff16a93bda6f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "153"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-1.jpg": {
+      "path": "assets/stories/044/links-atlantis-1.jpg",
+      "bytes": 30085,
+      "blobSha": "6de4a5dafe295e760b5a4c9af95c7694bbb89043",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-2.jpg": {
+      "path": "assets/stories/044/links-atlantis-2.jpg",
+      "bytes": 48572,
+      "blobSha": "dbb19a13f47a1854eebfbf3f9f09fa0d8eaed570",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-3.jpg": {
+      "path": "assets/stories/044/links-atlantis-3.jpg",
+      "bytes": 20373,
+      "blobSha": "d1a8681fc6563b4d2bdf9d91c967919984444e67",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-4.jpg": {
+      "path": "assets/stories/044/links-atlantis-4.jpg",
+      "bytes": 67990,
+      "blobSha": "4682672d3e75167a80f65c4972cf8200b2565d7f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lorna-2_orig.jpg": {
+      "path": "assets/stories/163/lorna-2_orig.jpg",
+      "bytes": 60520,
+      "blobSha": "430707c66046d72caf3995afe206ee1abdf6b3e3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "163"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-1.jpg": {
+      "path": "assets/stories/151/lost-creature-1.jpg",
+      "bytes": 90313,
+      "blobSha": "eab82ab256dbc2805e76c87cde4366fe8bc2bced",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-2.jpg": {
+      "path": "assets/stories/151/lost-creature-2.jpg",
+      "bytes": 89220,
+      "blobSha": "b8a5003751e9b952a46fd4a5d36561cc2fa61b41",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
+      "checkedAt": "2026-12-06T02:10:44.322806+00:00",
       "source": "mirror"
     }
   },
