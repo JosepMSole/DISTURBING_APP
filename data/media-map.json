@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:06:48.927361+00:00",
+  "updated": "2026-12-06T02:07:09.329234+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -8893,6 +8893,162 @@
       },
       "mirroredAt": "2026-12-06T02:06:48.927361+00:00",
       "checkedAt": "2026-12-06T02:06:48.927361+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap11-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap11-v1_orig.jpg",
+      "bytes": 125882,
+      "blobSha": "c4a845e04567b85b31ba704494ea344bab76392c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap12-mini-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap12-mini-v1_orig.jpg",
+      "bytes": 63953,
+      "blobSha": "b06c9dfce4193654c0ef887c95ea65c90cabeb66",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap12-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap12-v1_orig.jpg",
+      "bytes": 113262,
+      "blobSha": "efddda0c9fcfb0a2510362384ef754051c96d581",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap13-mini-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap13-mini-v1_orig.jpg",
+      "bytes": 93048,
+      "blobSha": "5ae72a05b63bd3931656ce5a93ef8315baee207c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap13-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap13-v1_orig.jpg",
+      "bytes": 148486,
+      "blobSha": "b5d7e09fd704cf8935a6d5679c056912c54dc59b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap14-mini-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap14-mini-v1_orig.jpg",
+      "bytes": 72524,
+      "blobSha": "067641b956c0c8332b5ab5e76b712c88d9f6ab33",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap14-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap14-v1_orig.jpg",
+      "bytes": 111611,
+      "blobSha": "ec8a8c5f6605ead2067c52da035ddc10051e81a3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap15-mini-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap15-mini-v1_orig.jpg",
+      "bytes": 63656,
+      "blobSha": "801e2a0807ea46284cf81f4ed05c558ceab36d42",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap15-v1_orig.jpg": {
+      "path": "assets/stories/026/banner-distorsion-cap15-v1_orig.jpg",
+      "bytes": 120859,
+      "blobSha": "efdcb6adfe97f510b708ce076a6988ea1bf0b1cd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap7-v1_2.jpg": {
+      "path": "assets/stories/016/banner-distorsion-cap7-v1_2.jpg",
+      "bytes": 102682,
+      "blobSha": "6a907348b1dd193f6bbdf8a1dbea45f10d617229",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap7-v1_orig.jpg": {
+      "path": "assets/stories/016/banner-distorsion-cap7-v1_orig.jpg",
+      "bytes": 102682,
+      "blobSha": "6a907348b1dd193f6bbdf8a1dbea45f10d617229",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap8-v1_orig.jpg": {
+      "path": "assets/stories/016/banner-distorsion-cap8-v1_orig.jpg",
+      "bytes": 136638,
+      "blobSha": "e83897a3df26d335c54a428b4e36d1d2fe9560a6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
+      "checkedAt": "2026-12-06T02:07:09.329234+00:00",
       "source": "mirror"
     }
   },
