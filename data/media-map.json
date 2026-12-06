@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:58:39.606184+00:00",
+  "updated": "2026-12-06T16:59:00.928865+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -18253,6 +18253,162 @@
       },
       "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
       "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/207-el-umbral-de-la-atencion-frame-3_orig.jpg": {
+      "path": "assets/stories/207/207-el-umbral-de-la-atencion-frame-3_orig.jpg",
+      "bytes": 110150,
+      "blobSha": "faadc1a77faafce6e75a3c80488ed4893ba5c78f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "207"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/207-el-umbral-de-la-atencion-frame-4_orig.jpg": {
+      "path": "assets/stories/207/207-el-umbral-de-la-atencion-frame-4_orig.jpg",
+      "bytes": 94476,
+      "blobSha": "c0ff9ebc6c5e0821edd77dacd03c183b5323040c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "207"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-1_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-1_orig.jpg",
+      "bytes": 279341,
+      "blobSha": "9c0f06620440a91b0e22d78b9b01e5a21c489df7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-3_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-3_orig.jpg",
+      "bytes": 123652,
+      "blobSha": "d9b85ce551dce06b60b37befa80f9431ebdc7647",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-4_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-4_orig.jpg",
+      "bytes": 202139,
+      "blobSha": "7ec87df11f56884f579dfea0294a752720fde039",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-5_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-5_orig.jpg",
+      "bytes": 320924,
+      "blobSha": "5ccbda96da2285fdd3b2e0bc090eac7362546fca",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-7_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-7_orig.jpg",
+      "bytes": 252572,
+      "blobSha": "5056ec3de91d37e894fbefee40542000eec94462",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-8_orig.jpg": {
+      "path": "assets/stories/209/209-guardian-pretorio-frame-8_orig.jpg",
+      "bytes": 256351,
+      "blobSha": "aa8d4ef072000931bc3b6688cf8d26a5967c23a2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/20_orig.jpg": {
+      "path": "assets/stories/211/20_orig.jpg",
+      "bytes": 219343,
+      "blobSha": "d0b877c2fe919d76ae50d5f1dd9604607275601a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-1_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-1_orig.jpg",
+      "bytes": 116196,
+      "blobSha": "66140d25eace39123d264a667d4ded36e125d798",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-2_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-2_orig.jpg",
+      "bytes": 130439,
+      "blobSha": "72c0400ba806d7f27cded1c60fe425978597ee4c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-3_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-3_orig.jpg",
+      "bytes": 126920,
+      "blobSha": "2777112796f49692bb0fd2c7cd59a15f4044f912",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
+      "checkedAt": "2026-12-06T16:59:00.928865+00:00",
       "source": "mirror"
     }
   },
