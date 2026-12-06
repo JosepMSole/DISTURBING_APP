@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:14:12.666387+00:00",
+  "updated": "2026-12-06T12:31:59.923627+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11701,6 +11701,149 @@
       },
       "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
       "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/074.jpg": {
+      "path": "assets/stories/074/poster.jpg",
+      "bytes": 473013,
+      "blobSha": "955ae48bc4d978d13c273a2896b1ee3778c71b5f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-2.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-2.jpg",
+      "bytes": 255066,
+      "blobSha": "d427cab0a2261e8f350048733d7ba67105a056cf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-1.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-1.jpg",
+      "bytes": 284220,
+      "blobSha": "f5d54713426020273cf1beb63b5dc6366ef56d45",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-3.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-3.jpg",
+      "bytes": 275417,
+      "blobSha": "c9cb3ef81a1f208bb4e424e85c08747fd29c82bf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-4.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-4.jpg",
+      "bytes": 300576,
+      "blobSha": "054c1dc413eef349cf76a65cabb6a705f3f67f81",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-5.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-5.jpg",
+      "bytes": 298764,
+      "blobSha": "326366c733d315890b549145c611ee5ab9c5bcc7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-6.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-6.jpg",
+      "bytes": 270925,
+      "blobSha": "2d1b80ff7c84cc069e998128ae31ead577d8e075",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-7.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-7.jpg",
+      "bytes": 267404,
+      "blobSha": "4d4b4f99c48bdd3830ece609459a6a9be6099850",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-8.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-8.jpg",
+      "bytes": 318616,
+      "blobSha": "e242159ac888d4744a16b44267dec96d133fa1f9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-9.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-9.jpg",
+      "bytes": 230533,
+      "blobSha": "2629e1baf5941f6fc92542e1716e2429ea35f99f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-10.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-10.jpg",
+      "bytes": 269141,
+      "blobSha": "c898446eb3e1c51370553e4f24b29483c1b2a0a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T12:31:59.923627+00:00",
+      "checkedAt": "2026-12-06T12:31:59.923627+00:00",
       "source": "mirror"
     }
   },
