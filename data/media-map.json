@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:40:56.645423+00:00",
+  "updated": "2026-12-06T01:41:16.128793+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -2653,6 +2653,162 @@
       },
       "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
       "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-5.jpg": {
+      "path": "assets/stories/021/021-frame-5.jpg",
+      "bytes": 77509,
+      "blobSha": "ce329ca3d3f7b6d4967527e6e7ecff02c2c9cbad",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-6.jpg": {
+      "path": "assets/stories/021/021-frame-6.jpg",
+      "bytes": 83148,
+      "blobSha": "bdfedf0c18935398d50aa1d03792b5977b589243",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-01.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-01.jpg",
+      "bytes": 100023,
+      "blobSha": "2a6fcb1cb353a74b60825356d45a26a6d1a44048",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-02.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-02.jpg",
+      "bytes": 97096,
+      "blobSha": "115ee869135aaf39289d0d77a90b02066bcab911",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-03.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-03.jpg",
+      "bytes": 66858,
+      "blobSha": "f61d1ab76f6a7858fb2bc54210aaa9a7c5d5f632",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-04.jpg",
+      "bytes": 128081,
+      "blobSha": "34d7e883acdc964f86f0dc1a49fc0397e808d110",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04_orig.jpg": {
+      "path": "assets/sagas/media/023-dark-limits-otro-lado-frame-04_orig.jpg",
+      "bytes": 128081,
+      "blobSha": "34d7e883acdc964f86f0dc1a49fc0397e808d110",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "sagas"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-05.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-05.jpg",
+      "bytes": 177758,
+      "blobSha": "62d11166a913b6226cd35650faa58e3a1988e61c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-06.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-06.jpg",
+      "bytes": 101676,
+      "blobSha": "7ec92cd3622ccd91f1829256e6e3bef52b6aeb47",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-07.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-07.jpg",
+      "bytes": 88431,
+      "blobSha": "da814fc06089a88df098da0a76d78750ecf55993",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-08.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-08.jpg",
+      "bytes": 166249,
+      "blobSha": "f3e22ffb048e0326446b6d5e487c87296b021bb6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-09.jpg": {
+      "path": "assets/stories/023/023-dark-limits-otro-lado-frame-09.jpg",
+      "bytes": 126028,
+      "blobSha": "1622a976fa396ca995ff0a4c99b9f0a9e1e3e08e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T01:41:16.128793+00:00",
+      "checkedAt": "2026-12-06T01:41:16.128793+00:00",
       "source": "mirror"
     }
   },
