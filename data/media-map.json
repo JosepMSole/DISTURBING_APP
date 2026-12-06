@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:58:18.685401+00:00",
+  "updated": "2026-12-06T16:58:39.606184+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -18097,6 +18097,162 @@
       },
       "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
       "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-6_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-6_orig.jpg",
+      "bytes": 505634,
+      "blobSha": "e804fd6d76d2421501f687c4014bbd115cf565a1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/18_orig.jpg": {
+      "path": "assets/stories/211/18_orig.jpg",
+      "bytes": 245043,
+      "blobSha": "19f6fa2ee768e2c8851318f057f8a7ca98b6359a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-1_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-1_orig.jpg",
+      "bytes": 172032,
+      "blobSha": "050edba5e89aa103cbd1d821c54d580ea188656b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-2_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-2_orig.jpg",
+      "bytes": 151996,
+      "blobSha": "4d05fda71b0e047646f3ae5d259aa7a3e69ad71f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-3_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-3_orig.jpg",
+      "bytes": 166445,
+      "blobSha": "1678d43699f2c41b8d12907012aadc0f27d488f7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-4_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-4_orig.jpg",
+      "bytes": 239399,
+      "blobSha": "3604d3b2d5bb6ee991491e4d287c6b50c15f6af5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-5_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-5_orig.jpg",
+      "bytes": 249340,
+      "blobSha": "eb8b3a8025ac5b0ce29d71b0fafdc87a5092a79f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-6_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-6_orig.jpg",
+      "bytes": 261148,
+      "blobSha": "73311531dc3accd32f71b22af5b979e5a032e334",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-7_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-7_orig.jpg",
+      "bytes": 200059,
+      "blobSha": "4d9542770c8949ca7f51dbd78d3e41dbcefe933d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/195-hotel-estelar-frame-8_orig.jpg": {
+      "path": "assets/stories/195/195-hotel-estelar-frame-8_orig.jpg",
+      "bytes": 190738,
+      "blobSha": "4db933dbacd049fa7e142cb8d92be3989705fcbb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/207-el-umbral-de-la-atencion-frame-1_orig.jpg": {
+      "path": "assets/stories/207/207-el-umbral-de-la-atencion-frame-1_orig.jpg",
+      "bytes": 161092,
+      "blobSha": "fa4927a85e3489c4bc164724606bd16d2f97deed",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "207"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/207-el-umbral-de-la-atencion-frame-2_orig.jpg": {
+      "path": "assets/stories/207/207-el-umbral-de-la-atencion-frame-2_orig.jpg",
+      "bytes": 167480,
+      "blobSha": "fa0ec90de4b825ac1f75f1df7c52e15993898db1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "207"
+      },
+      "mirroredAt": "2026-12-06T16:58:39.606184+00:00",
+      "checkedAt": "2026-12-06T16:58:39.606184+00:00",
       "source": "mirror"
     }
   },
