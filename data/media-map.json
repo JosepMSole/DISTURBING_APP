@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:47:08.287199+00:00",
+  "updated": "2026-12-06T16:47:28.461286+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -13573,6 +13573,162 @@
       },
       "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
       "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-2_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-2_orig.jpg",
+      "bytes": 186504,
+      "blobSha": "c30fb593bb0c516bb83c09630edbb4099040027c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-3_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-3_orig.jpg",
+      "bytes": 252173,
+      "blobSha": "b548e50209576bd8296df5da8b370a73bf8892ac",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-4_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-4_orig.jpg",
+      "bytes": 176742,
+      "blobSha": "77197b1211163bc3a89c0e54288aafcf00ec0633",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-5_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-5_orig.jpg",
+      "bytes": 226742,
+      "blobSha": "0e57a43574d17aa844d11947ebf32213a6d741dd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-6_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-6_orig.jpg",
+      "bytes": 248979,
+      "blobSha": "a71029220dbb0c2fda7865526b44c1639492fc0b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-7_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-7_orig.jpg",
+      "bytes": 163859,
+      "blobSha": "20fe798c44545762920a79ab9e44852d82abd2ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-8_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-8_orig.jpg",
+      "bytes": 255824,
+      "blobSha": "c9fcd93d3729d6e8ff671a167475a2db7b0f5741",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-9_1_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-9_1_orig.jpg",
+      "bytes": 173710,
+      "blobSha": "8decb531d66d59d91326f53509deda1b34330be0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-1_orig.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-1_orig.jpg",
+      "bytes": 195290,
+      "blobSha": "f8523d60b720ebbd06289cd78f132c1b94507e1b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-2_orig.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-2_orig.jpg",
+      "bytes": 307235,
+      "blobSha": "d05f9d8012586bb23826277ca1bad0e3e17f4166",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-3_orig.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-3_orig.jpg",
+      "bytes": 207383,
+      "blobSha": "6aea2e6165f5cb3ff225a6a5eadb283ab9431780",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-4-v2_orig.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-4-v2_orig.jpg",
+      "bytes": 193136,
+      "blobSha": "e70f9704976a39dcedfc48cedf524017271b4119",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
+      "checkedAt": "2026-12-06T16:47:28.461286+00:00",
       "source": "mirror"
     }
   },
