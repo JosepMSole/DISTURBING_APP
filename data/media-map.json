@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:55:18.349749+00:00",
+  "updated": "2026-12-06T16:55:59.180098+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -17005,6 +17005,162 @@
       },
       "mirroredAt": "2026-12-06T16:55:18.349749+00:00",
       "checkedAt": "2026-12-06T16:55:18.349749+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-4_orig.jpg": {
+      "path": "assets/stories/160/160-brainstorming-frame-4_orig.jpg",
+      "bytes": 184157,
+      "blobSha": "48d4a8488f2b2ba0d47243a6ff9b83e28bae27ec",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-5_orig.jpg": {
+      "path": "assets/stories/160/160-brainstorming-frame-5_orig.jpg",
+      "bytes": 171149,
+      "blobSha": "52d35fba478b85f84b4875906079c86a1602d54b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-6_orig.jpg": {
+      "path": "assets/stories/160/160-brainstorming-frame-6_orig.jpg",
+      "bytes": 191803,
+      "blobSha": "ba4c6629dd8a0710218dec8434c468db501e2dda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-10_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-10_orig.jpg",
+      "bytes": 121168,
+      "blobSha": "8269d0a7250f6b6eedee349970118ddf07d29413",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-1_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-1_orig.jpg",
+      "bytes": 245112,
+      "blobSha": "e7cfa0dddd12cda05d83df1286e47be978239b6d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-2_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-2_orig.jpg",
+      "bytes": 243036,
+      "blobSha": "3e9032d1aa7cb45a002b30dcc843f4f4a4c3e946",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-3_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-3_orig.jpg",
+      "bytes": 291283,
+      "blobSha": "ec4eb7892802df17148b000e29a4bd595e0e36d2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-4_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-4_orig.jpg",
+      "bytes": 113649,
+      "blobSha": "f1d7714b222d7f9fc432309d955821ec8067d713",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-5_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-5_orig.jpg",
+      "bytes": 83074,
+      "blobSha": "dfe71da28410ccecae007a2c7111ffbd4bbf1b53",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-6_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-6_orig.jpg",
+      "bytes": 88014,
+      "blobSha": "ac971c20a196b28057cb3986feba9d87c5df4b9b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-7_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-7_orig.jpg",
+      "bytes": 184535,
+      "blobSha": "4b5f9ce4f68a4b1f39ca1d17a7abcfdb217ac677",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/162-fantasma-gigante-frame-8_orig.jpg": {
+      "path": "assets/stories/162/162-fantasma-gigante-frame-8_orig.jpg",
+      "bytes": 89092,
+      "blobSha": "6711b80a39f129d131b2ff31a5bab9a55a6fbc17",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T16:55:59.180098+00:00",
+      "checkedAt": "2026-12-06T16:55:59.180098+00:00",
       "source": "mirror"
     }
   },
