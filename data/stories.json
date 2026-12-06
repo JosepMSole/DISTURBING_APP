@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T12:50:08.609820+00:00",
+  "updated": "2026-12-06T12:52:52.256936+00:00",
   "stories": [
     {
       "id": "074",
@@ -80,6 +80,33 @@
       ],
       "contentRelations": [],
       "readTime": 17
+    },
+    {
+      "id": "118",
+      "title": "Ubermamut",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/118/poster.jpg",
+      "featuredImage": "assets/stories/118/118-ubermamut-frame-8.jpg",
+      "data": "./data/stories/118.json",
+      "source": "https://www.disturbingstories.com/118.html",
+      "protected": true,
+      "book": "06",
+      "year": "-2000",
+      "categories": [
+        "Oscuras"
+      ],
+      "synopsis": "Seis cazadores llegan a una isla donde incluso los mamuts parecen estar huyendo…",
+      "tabLabels": [
+        "LEER",
+        "EXTINCIÓN",
+        "TEASER"
+      ],
+      "features": [
+        "extra"
+      ],
+      "contentRelations": [],
+      "readTime": 9
     },
     {
       "id": "081",
