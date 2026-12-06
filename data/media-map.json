@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:49:13.581105+00:00",
+  "updated": "2026-12-06T16:49:33.378196+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -14509,6 +14509,162 @@
       },
       "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
       "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-6_orig.jpg": {
+      "path": "assets/stories/028/028-frames-6_orig.jpg",
+      "bytes": 107719,
+      "blobSha": "fb1b4fb982e0298c9661fe1e2dc47948b1d60aae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-1_orig.jpg": {
+      "path": "assets/stories/029/029-se-busca-ni-era-frame-1_orig.jpg",
+      "bytes": 188403,
+      "blobSha": "c96ecfb7d7ae97c3618fc9b5468cd3ae2e6a93e7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-2-gif_orig.gif": {
+      "path": "assets/stories/029/029-se-busca-ni-era-frame-2-gif_orig.gif",
+      "bytes": 8549254,
+      "blobSha": "3ad2d03c9de861a86f790665bd4c3a8d6ed9c205",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/032-metodo-32-frame-1_orig.jpg": {
+      "path": "assets/stories/032/032-metodo-32-frame-1_orig.jpg",
+      "bytes": 145947,
+      "blobSha": "c8956d50fbc1fe970ae38a696dbd4f6bc7c415a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "032"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/032-metodo-32-frame-2_orig.jpg": {
+      "path": "assets/stories/032/032-metodo-32-frame-2_orig.jpg",
+      "bytes": 78842,
+      "blobSha": "124b53fa76e852351a1aa11a4c20cba17eebc288",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "032"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/032-metodo-32-frame-3_orig.jpg": {
+      "path": "assets/stories/032/032-metodo-32-frame-3_orig.jpg",
+      "bytes": 62233,
+      "blobSha": "09f76fe9626a276f9d6f0b967f217b3cd479fcc4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "032"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/032-metodo-32-frame-4_orig.jpg": {
+      "path": "assets/stories/032/032-metodo-32-frame-4_orig.jpg",
+      "bytes": 145520,
+      "blobSha": "c578135a1edede66af1e477da5cd07a3861c3a53",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "032"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/033-frame-2_orig.jpg": {
+      "path": "assets/stories/033/033-frame-2_orig.jpg",
+      "bytes": 70678,
+      "blobSha": "f06d86fcb2274646159397df4ee114b3ea52d750",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/033-frame-4_orig.jpg": {
+      "path": "assets/stories/033/033-frame-4_orig.jpg",
+      "bytes": 75685,
+      "blobSha": "ff7623b36414fcb1bbcbbed902a8ff31b0ffbe7b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/03_orig.jpg": {
+      "path": "assets/stories/211/03_orig.jpg",
+      "bytes": 233239,
+      "blobSha": "cc5b8485a96cc322b4551c8d78e9870bf13b2af8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-01_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-01_orig.jpg",
+      "bytes": 155249,
+      "blobSha": "df2bfbe63fd95e52f0c6a5537d3aee3e1edca5b4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/041-fratres-frame-02_orig.jpg": {
+      "path": "assets/stories/041/041-fratres-frame-02_orig.jpg",
+      "bytes": 95095,
+      "blobSha": "fa78a9cfe2a3064ad561cbbc0c3ecef0d5071145",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T16:49:33.378196+00:00",
+      "checkedAt": "2026-12-06T16:49:33.378196+00:00",
       "source": "mirror"
     }
   },
