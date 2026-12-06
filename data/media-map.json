@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:01:08.734959+00:00",
+  "updated": "2026-12-06T17:01:29.711203+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -19189,6 +19189,162 @@
       },
       "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
       "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-6_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-6_orig.jpg",
+      "bytes": 190968,
+      "blobSha": "2ef411768eb264016f8d5c9a663034ea6fa15581",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-1_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-1_orig.jpg",
+      "bytes": 189034,
+      "blobSha": "bfa4a0b841e77066c558b5093e55b2c27f87962a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-3_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-3_orig.jpg",
+      "bytes": 185856,
+      "blobSha": "af8fd92c50a01d56ed0d16d20d271860646f5ff2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-4_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-4_orig.jpg",
+      "bytes": 108514,
+      "blobSha": "07832c9ac10822a53d972cc7523138282b0676fd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-5_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-5_orig.jpg",
+      "bytes": 165161,
+      "blobSha": "69edf3bbdb87b566d396cbd8f02020d2fdeb98ff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-6_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-6_orig.jpg",
+      "bytes": 206856,
+      "blobSha": "0d433fcdccb8b35457b7741e4383b954ab23bc71",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-7_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-7_orig.jpg",
+      "bytes": 279304,
+      "blobSha": "950d73a9ecf3e70f38fb00090f33a7ef110b3e5d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/276-febrero-1900-frame-8_orig.jpg": {
+      "path": "assets/stories/276/276-febrero-1900-frame-8_orig.jpg",
+      "bytes": 170852,
+      "blobSha": "2ae127123b5a62b9f1fa844ddec9b0f60cf54a10",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/277-marzo-1950-frame-1_orig.jpg": {
+      "path": "assets/stories/277/277-marzo-1950-frame-1_orig.jpg",
+      "bytes": 210171,
+      "blobSha": "2c756eb5b9e5466efcdc7faa19aecbab5a896260",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/277-marzo-1950-frame-2_orig.jpg": {
+      "path": "assets/stories/277/277-marzo-1950-frame-2_orig.jpg",
+      "bytes": 128976,
+      "blobSha": "cda0b1ccf6cf260799d44f9529e71796d8e49a93",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/277-marzo-1950-frame-3_orig.jpg": {
+      "path": "assets/stories/277/277-marzo-1950-frame-3_orig.jpg",
+      "bytes": 180993,
+      "blobSha": "122f40915740da164bd59920510cdc20023c5391",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/277-marzo-1950-frame-4_orig.jpg": {
+      "path": "assets/stories/277/277-marzo-1950-frame-4_orig.jpg",
+      "bytes": 129659,
+      "blobSha": "4455a49a2869eb3b9606ec26aa4c208b0faaa10f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T17:01:29.711203+00:00",
+      "checkedAt": "2026-12-06T17:01:29.711203+00:00",
       "source": "mirror"
     }
   },
