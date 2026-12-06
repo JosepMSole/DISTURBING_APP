@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:57:23.658795+00:00",
+  "updated": "2026-12-06T01:57:47.582362+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -5149,6 +5149,162 @@
       },
       "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
       "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/10.jpg": {
+      "path": "assets/stories/211/10.jpg",
+      "bytes": 284637,
+      "blobSha": "f76b9018e4e32f3dccf05d195882afee9508c614",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-1.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-1.jpg",
+      "bytes": 186303,
+      "blobSha": "42dad11bdc4c7153c84b90bbbcc12f50af8009fa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-2.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-2.jpg",
+      "bytes": 159701,
+      "blobSha": "5900558c7728f5552e9513946f2a08aa2d69e05d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-3.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-3.jpg",
+      "bytes": 168508,
+      "blobSha": "8cef174807fbca7f4bc68a510d81e90e2a360f23",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-4.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-4.jpg",
+      "bytes": 269951,
+      "blobSha": "0432422cb7bc844df0dcc7b226c0952ae7e4f805",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-5.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-5.jpg",
+      "bytes": 222990,
+      "blobSha": "13bc5c2649ecffe24b3dc93c669cfbfbc68e4f44",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-6.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-6.jpg",
+      "bytes": 292111,
+      "blobSha": "b59a5f56efb98801fceb55305e7afdaf8ccc2079",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/107-battleaxe-frame-1-gif.gif": {
+      "path": "assets/stories/107/107-battleaxe-frame-1-gif.gif",
+      "bytes": 8148891,
+      "blobSha": "f18795ddadeb332b14a8b3037758fc61d1d5ea75",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "107"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/107-battleaxe-frame-10-gif.gif": {
+      "path": "assets/stories/107/107-battleaxe-frame-10-gif.gif",
+      "bytes": 7771449,
+      "blobSha": "fba32dbc197a4e7c12023d99f4a7f4e3e9e910cd",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "107"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/107-battleaxe-frame-2.jpg": {
+      "path": "assets/stories/107/107-battleaxe-frame-2.jpg",
+      "bytes": 164558,
+      "blobSha": "6bb84c1ad2d21bfe4df1d97fd447467ff257a095",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "107"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/107-battleaxe-frame-3.jpg": {
+      "path": "assets/stories/107/107-battleaxe-frame-3.jpg",
+      "bytes": 169678,
+      "blobSha": "e03638ce222f76e4af055174f1d9f48d9e80d081",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "107"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/107-battleaxe-frame-4.jpg": {
+      "path": "assets/stories/107/107-battleaxe-frame-4.jpg",
+      "bytes": 153138,
+      "blobSha": "28b748c25fc554bd9335aacfc2a86b4ab5a419fc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "107"
+      },
+      "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
+      "checkedAt": "2026-12-06T01:57:47.582362+00:00",
       "source": "mirror"
     }
   },
