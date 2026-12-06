@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T12:52:25.396032+00:00",
+  "updated": "2026-12-06T13:05:36.371060+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12429,6 +12429,149 @@
       },
       "mirroredAt": "2026-12-06T12:52:25.396032+00:00",
       "checkedAt": "2026-12-06T12:52:25.396032+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/126.jpg": {
+      "path": "assets/stories/126/poster.jpg",
+      "bytes": 480026,
+      "blobSha": "0dc5a1b4be60634e09154367301de29146092917",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/pato-blanco-en-el-bosque-sombr-o_orig.png": {
+      "path": "assets/stories/126/pato-blanco-en-el-bosque-sombr-o_orig.png",
+      "bytes": 733870,
+      "blobSha": "2d16a5d5845557bb279e74569b71412261cac791",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-0_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-0_orig.jpg",
+      "bytes": 115801,
+      "blobSha": "f64a67c74b2373310138b252ed1d450c1bf12775",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-1_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-1_orig.jpg",
+      "bytes": 154995,
+      "blobSha": "72842f60b9be7a60b48495c2de41d98b6c417f9d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-2_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-2_orig.jpg",
+      "bytes": 176438,
+      "blobSha": "c26c61d1de3dae956a63eeabbf78853d18310d64",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-3_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-3_orig.jpg",
+      "bytes": 176041,
+      "blobSha": "4f2bc92f141ca7e2a7d0bbe66d0a642ff794aae2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-4_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-4_orig.jpg",
+      "bytes": 138246,
+      "blobSha": "40e10b46f46574f737cce248c65fe13690eea92d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-5_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-5_orig.jpg",
+      "bytes": 117490,
+      "blobSha": "9e9a339a9ca2d33bc77610a291e16195ff7e6aa3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-6_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-6_orig.jpg",
+      "bytes": 113444,
+      "blobSha": "bcf6370078deec84ed42206e2499722e21283717",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-7_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-7_orig.jpg",
+      "bytes": 179117,
+      "blobSha": "eedeb3b3b018119646b3237a737cabe53e0e34d4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/patologia-banner-8_orig.jpg": {
+      "path": "assets/stories/126/patologia-banner-8_orig.jpg",
+      "bytes": 212798,
+      "blobSha": "59a47a42a1f0edcee7484012281858b89597ad23",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "126"
+      },
+      "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
+      "checkedAt": "2026-12-06T13:05:36.371060+00:00",
       "source": "mirror"
     }
   },
