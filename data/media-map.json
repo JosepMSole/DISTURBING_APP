@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:48:10.267392+00:00",
+  "updated": "2026-12-06T16:48:30.069870+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -14041,6 +14041,162 @@
       },
       "mirroredAt": "2026-12-06T16:48:10.267392+00:00",
       "checkedAt": "2026-12-06T16:48:10.267392+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-01_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-01_orig.jpg",
+      "bytes": 302079,
+      "blobSha": "467fbf60df503265015eb52c4e63f198f9437a59",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-02_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-02_orig.jpg",
+      "bytes": 261634,
+      "blobSha": "8555d2e55b9807acf1394396cfb21563b4a83287",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-03_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-03_orig.jpg",
+      "bytes": 258724,
+      "blobSha": "6dfcb7f3fe536c649a8f74b4fce7e42ab56334ec",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-04_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-04_orig.jpg",
+      "bytes": 278334,
+      "blobSha": "98885cb6a8599062495d29909f76c02148c4f149",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-05_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-05_orig.jpg",
+      "bytes": 140740,
+      "blobSha": "4c42e15d32214306f4c33683a7ce552124d287e7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-06_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-06_orig.jpg",
+      "bytes": 148289,
+      "blobSha": "b7afedad5f5b3b1526cbf1fa8030d2a28fe443b5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-07_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-07_orig.jpg",
+      "bytes": 264642,
+      "blobSha": "a7bb2b51ae76ebf4d60c0e0aa52f4500f92e66e2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-09_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-09_orig.jpg",
+      "bytes": 300770,
+      "blobSha": "25c7686e54041d2f729ae08c0198de3a63383faf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-10_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-10_orig.jpg",
+      "bytes": 418620,
+      "blobSha": "6f91e7e0d8d0bb9ebb0ec55be3facfddc2fbde7f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-11_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-11_orig.jpg",
+      "bytes": 374987,
+      "blobSha": "1a6abc939073f93da8745323ca9912247d14b46d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-12_orig.jpg": {
+      "path": "assets/stories/025/025-raven-frame-12_orig.jpg",
+      "bytes": 153795,
+      "blobSha": "00eb9dd779e3e9dd57528287b6426ed7acbedd03",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-01_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-01_orig.jpg",
+      "bytes": 105876,
+      "blobSha": "1aecfb5fda6f50c9c3d796eb819093f1625a090d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:48:30.069870+00:00",
+      "checkedAt": "2026-12-06T16:48:30.069870+00:00",
       "source": "mirror"
     }
   },
