@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:01:51.117964+00:00",
+  "updated": "2026-12-06T17:02:14.027019+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -19501,6 +19501,162 @@
       },
       "mirroredAt": "2026-12-06T17:01:51.117964+00:00",
       "checkedAt": "2026-12-06T17:01:51.117964+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-4_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-4_orig.jpg",
+      "bytes": 178721,
+      "blobSha": "a16d31946ec5be9fb56be393e65f6e799e9bd686",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-5_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-5_orig.jpg",
+      "bytes": 297618,
+      "blobSha": "6a951303c0bab972f7bc201ff3e542ded859c076",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-6_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-6_orig.jpg",
+      "bytes": 232377,
+      "blobSha": "22d242639294bb214f08a92977a0cc39ae619177",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-7_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-7_orig.jpg",
+      "bytes": 233804,
+      "blobSha": "c049a812f3a922b044d4f158463dec4343f53e04",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-8_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-8_orig.jpg",
+      "bytes": 222643,
+      "blobSha": "f8c566afa7c01cc4a62d74dddd093fb7d7e04233",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-9_orig.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-9_orig.jpg",
+      "bytes": 214305,
+      "blobSha": "cfb36660e8011eab84215eccd8cae18c315702ae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/492881934-10229149450945278-7081891318293358862-n_orig.jpg": {
+      "path": "assets/stories/211/492881934-10229149450945278-7081891318293358862-n_orig.jpg",
+      "bytes": 130282,
+      "blobSha": "dd6c5f8da27e5aea2bfbaba0c5fd774656decb92",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/93d-2007_orig.jpg": {
+      "path": "assets/stories/003/93d-2007_orig.jpg",
+      "bytes": 316331,
+      "blobSha": "153c056a08a8784d0e64effd13476a139375c859",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "003"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a4-michi_orig.jpg": {
+      "path": "assets/stories/211/a4-michi_orig.jpg",
+      "bytes": 261642,
+      "blobSha": "5417005ba335aa6db4149b2cd33872d7d6422244",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/aquatika-1_orig.jpg": {
+      "path": "assets/stories/083/aquatika-1_orig.jpg",
+      "bytes": 116255,
+      "blobSha": "1a3cb5afe291a5f1e658e7544a00f61b1a56498e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "083"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/aquatika-2_1_orig.jpg": {
+      "path": "assets/stories/083/aquatika-2_1_orig.jpg",
+      "bytes": 154794,
+      "blobSha": "f57b72e8360cec6e41ecd3ba2c8c66bd03cc421e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "083"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/aquatika-4_1_orig.jpg": {
+      "path": "assets/stories/083/aquatika-4_1_orig.jpg",
+      "bytes": 219479,
+      "blobSha": "4d0c38447d6d6c020ecf2c1442d18c0e6f08c111",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "083"
+      },
+      "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
+      "checkedAt": "2026-12-06T17:02:14.027019+00:00",
       "source": "mirror"
     }
   },
