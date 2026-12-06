@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:02:14.027019+00:00",
+  "updated": "2026-12-06T17:02:34.945413+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -19657,6 +19657,162 @@
       },
       "mirroredAt": "2026-12-06T17:02:14.027019+00:00",
       "checkedAt": "2026-12-06T17:02:14.027019+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag0-tapa-v2_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag0-tapa-v2_orig.jpg",
+      "bytes": 187512,
+      "blobSha": "2970d000ccfd5d875563cfdd5effde47846bcb5c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag1_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag1_orig.jpg",
+      "bytes": 148070,
+      "blobSha": "25a49cf2cf1db12b074ac94cea7dd98bcca70c12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag2_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag2_orig.jpg",
+      "bytes": 155843,
+      "blobSha": "4ef198b215f9c94467d70f945892c8f73bbb01c7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag3_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag3_orig.jpg",
+      "bytes": 147538,
+      "blobSha": "d715bbe9d36cf96b80195e380747d9b1f5dce39b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag4_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag4_orig.jpg",
+      "bytes": 167757,
+      "blobSha": "fbd58e534c2db1b1e8635fef1e10650796859d87",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag5_orig.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag5_orig.jpg",
+      "bytes": 177419,
+      "blobSha": "08a904101a178379dd5c3a4894345aadabd5b20a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-1_orig.jpg": {
+      "path": "assets/stories/040/bolo-charanga-1_orig.jpg",
+      "bytes": 165935,
+      "blobSha": "49e32b13b2b1e6be8784139607c0786758b922c4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-2_orig.jpg": {
+      "path": "assets/stories/040/bolo-charanga-2_orig.jpg",
+      "bytes": 164001,
+      "blobSha": "76305247af23548fac7734a03f5d31a975426789",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-3_orig.jpg": {
+      "path": "assets/stories/040/bolo-charanga-3_orig.jpg",
+      "bytes": 124355,
+      "blobSha": "bc10b17fc8acc1433266ac5ef11291da4b6451d4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4_orig.jpg": {
+      "path": "assets/stories/040/bolo-charanga-4_orig.jpg",
+      "bytes": 83474,
+      "blobSha": "e4753622a097b12405b254291e2210ea0482df04",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/brain-projector-a_orig.jpg": {
+      "path": "assets/stories/020/brain-projector-a_orig.jpg",
+      "bytes": 112421,
+      "blobSha": "2e57a2f7a679e623a8fb1f42443665dc7fc19fe4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-11-may-2026-02-03-13_orig.png": {
+      "path": "assets/stories/211/chatgpt-image-11-may-2026-02-03-13_orig.png",
+      "bytes": 777744,
+      "blobSha": "866bc097ba41b0f0bad3597b37d35a16397047e0",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
+      "checkedAt": "2026-12-06T17:02:34.945413+00:00",
       "source": "mirror"
     }
   },
