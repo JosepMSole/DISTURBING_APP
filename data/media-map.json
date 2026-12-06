@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:53:33.659628+00:00",
+  "updated": "2026-12-06T16:53:55.660481+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -16225,6 +16225,162 @@
       },
       "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
       "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-9_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-9_orig.jpg",
+      "bytes": 281974,
+      "blobSha": "fd00e375a0e8f5fe3f1a058835af151275efed1a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-1_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-1_orig.jpg",
+      "bytes": 219409,
+      "blobSha": "679725faca2343a245995b732c7394ce369e6b1d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-2_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-2_orig.jpg",
+      "bytes": 191364,
+      "blobSha": "7149e765456b680a9e088cada98e7e99c17464e7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-3_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-3_orig.jpg",
+      "bytes": 220909,
+      "blobSha": "3c9fdd8f98a0b81cd89efc085b0ac9d9af73f5fb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-4_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-4_orig.jpg",
+      "bytes": 183436,
+      "blobSha": "4c5b8c280c4bc6baef73993e13cc5848488a7ace",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-5_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-5_orig.jpg",
+      "bytes": 188001,
+      "blobSha": "281e956957b8730551098f4f288195a3091327b6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-6_orig.jpg": {
+      "path": "assets/stories/119/119-aula-de-repaso-frame-6_orig.jpg",
+      "bytes": 286648,
+      "blobSha": "8c085c3666269412f557b1f67cc1cd0cdbb90379",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-1_orig.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-1_orig.jpg",
+      "bytes": 248475,
+      "blobSha": "e45562d1887724856775c4ed8b1cc31f40fc89b1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-2_orig.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-2_orig.jpg",
+      "bytes": 262470,
+      "blobSha": "d872e8b16116f81013ee5e0b3606c5244d894b86",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-3_orig.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-3_orig.jpg",
+      "bytes": 218939,
+      "blobSha": "6c35b263c2a65cf4b2de6822f282937bd62497b4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-4_orig.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-4_orig.jpg",
+      "bytes": 228186,
+      "blobSha": "81102af5dbbd58162b5d6a7c697808ebbca90f89",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/130-la-logia-frame-5_orig.jpg": {
+      "path": "assets/stories/130/130-la-logia-frame-5_orig.jpg",
+      "bytes": 170393,
+      "blobSha": "1d04473b5af3b4c84d20c4155024cef964820b25",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "130"
+      },
+      "mirroredAt": "2026-12-06T16:53:55.660481+00:00",
+      "checkedAt": "2026-12-06T16:53:55.660481+00:00",
       "source": "mirror"
     }
   },
