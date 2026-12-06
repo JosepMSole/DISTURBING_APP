@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:40:37.521411+00:00",
+  "updated": "2026-12-06T01:40:56.645423+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -2497,6 +2497,162 @@
       },
       "mirroredAt": "2026-12-06T01:40:37.521411+00:00",
       "checkedAt": "2026-12-06T01:40:37.521411+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-3_orig.jpg": {
+      "path": "assets/player/images/017-plan-95-delta-frame-3_orig.jpg",
+      "bytes": 109144,
+      "blobSha": "59977e8b70ce3640d067c5aa39978f96e855e74a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-4.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-4.jpg",
+      "bytes": 101806,
+      "blobSha": "8fd610cc8fe3ed88d15a1a5f31b9b890154aac2c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-4_orig.jpg": {
+      "path": "assets/player/images/017-plan-95-delta-frame-4_orig.jpg",
+      "bytes": 101806,
+      "blobSha": "8fd610cc8fe3ed88d15a1a5f31b9b890154aac2c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-5.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-5.jpg",
+      "bytes": 122733,
+      "blobSha": "ed4b1d2af3ce9cff8d1f318d0e6a48aaa5bd4d79",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-5_orig.jpg": {
+      "path": "assets/player/images/017-plan-95-delta-frame-5_orig.jpg",
+      "bytes": 122733,
+      "blobSha": "ed4b1d2af3ce9cff8d1f318d0e6a48aaa5bd4d79",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-6.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-6.jpg",
+      "bytes": 297131,
+      "blobSha": "f31530aa7810a9d1a0ffac88bea786537cf0cfb2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-7.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-7.jpg",
+      "bytes": 145182,
+      "blobSha": "29a19c00f856af4f0f5bc782c0df3e50db3e4335",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-8.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-8.jpg",
+      "bytes": 208472,
+      "blobSha": "ba63c65aff90f5003d9772b5188b3ec46ead7762",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-1.jpg": {
+      "path": "assets/stories/021/021-frame-1.jpg",
+      "bytes": 107586,
+      "blobSha": "f1a3441480cdff4a712d6381d14462d6eebc1b06",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-2.jpg": {
+      "path": "assets/stories/021/021-frame-2.jpg",
+      "bytes": 74883,
+      "blobSha": "989992fd248731d874f7244b782410760923b1cf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-3.jpg": {
+      "path": "assets/stories/021/021-frame-3.jpg",
+      "bytes": 98028,
+      "blobSha": "faac3b278fd6d299b0613660f95c399ee4ed4e9b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-4.jpg": {
+      "path": "assets/stories/021/021-frame-4.jpg",
+      "bytes": 66583,
+      "blobSha": "90ed52b2a1d44e9cbcd635e489105140d79e29a3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T01:40:56.645423+00:00",
+      "checkedAt": "2026-12-06T01:40:56.645423+00:00",
       "source": "mirror"
     }
   },
