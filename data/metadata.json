@@ -1,0 +1,1481 @@
+{
+  "schema": 1,
+  "updated": "2026-12-06T23:54:16.061198+00:00",
+  "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
+  "stories": {
+    "001": {
+      "id": "001",
+      "title": "Mi Primera Cinta",
+      "synopsis": "Se suele decir que uno no sabe lo que tiene hasta que realiza una mudanza…",
+      "cover": "assets/stories/001/poster.jpg",
+      "featuredImage": "assets/stories/001/001-mi-primera-cinta-frame-1.jpg",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "2013",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "002": {
+      "id": "002",
+      "title": "Caracteres",
+      "synopsis": "Jason Peters despierta sentado en un extraño dispositivo de donde prácticamente no puede moverse....¿porqué está ahí?",
+      "cover": "assets/stories/002/poster.jpg",
+      "featuredImage": "assets/stories/002/3b.jpg",
+      "published": "2025-03-23",
+      "access": "public",
+      "book": "01",
+      "year": "2051",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "003": {
+      "id": "003",
+      "title": "Recluso 93 Delta",
+      "synopsis": "Recluso 93 Delta, humano, buenos días…",
+      "cover": "assets/stories/003/poster.jpg",
+      "featuredImage": "assets/stories/003/003-93d-gif-9.gif",
+      "published": "2025-12-07",
+      "access": "public",
+      "book": "03",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "004": {
+      "id": "004",
+      "title": "Dark Limits: Momento Cero",
+      "synopsis": "Hace pocos días, ocurrió un incidente sorprendente en la ciudad, que relata desde su punto de vista la joven Susan Waters...",
+      "cover": "assets/stories/004/poster.jpg",
+      "featuredImage": "assets/stories/004/dark-limits-momento-cero-gif-2.gif",
+      "published": "2025-03-30",
+      "access": "public",
+      "book": "01",
+      "year": "2020",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "005": {
+      "id": "005",
+      "title": "La Máquina de Escribir",
+      "synopsis": "¿Hasta dónde llega la curiosidad antes de convertirse en ego?",
+      "cover": "assets/stories/005/poster.jpg",
+      "featuredImage": "assets/stories/005/005-frame-1.jpg",
+      "published": "2025-07-27",
+      "access": "public",
+      "book": "02",
+      "year": "2020",
+      "categories": [
+        "Terror",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "006": {
+      "id": "006",
+      "title": "Neuromadness",
+      "synopsis": "Los estudios cerebrales, a veces, topan con recovecos terroríficos e imprevistos…",
+      "cover": "assets/stories/006/poster.jpg",
+      "featuredImage": "assets/stories/006/006-frame-3.jpg",
+      "published": "2025-09-07",
+      "access": "exclusive",
+      "book": "02",
+      "year": "2024",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "007": {
+      "id": "007",
+      "title": "Infection",
+      "synopsis": "¿Mi sitio en todo esto? Yo no soy nadie… y parece que alguien pensó lo mismo...",
+      "cover": "assets/stories/007/poster.jpg",
+      "featuredImage": "assets/stories/007/007-infection-frame-4b.jpg",
+      "published": "2025-11-09",
+      "access": "public",
+      "book": "03",
+      "year": "2023",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "008": {
+      "id": "008",
+      "title": "Rugidos en la Lluvia",
+      "synopsis": "En plena tormenta, Jacob vio temblar el agua de su vaso...",
+      "cover": "assets/stories/008/poster.jpg",
+      "featuredImage": "assets/stories/008/008-rugidos-en-la-lluvia-frame-04.jpg",
+      "published": "2026-07-26",
+      "access": "public",
+      "book": "05",
+      "year": "1997",
+      "categories": [
+        "Terror",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "009": {
+      "id": "009",
+      "title": "El Piloto",
+      "synopsis": "Acompaña a un piloto a bordo de su carguero espacial en una rutinaria misión…",
+      "cover": "assets/stories/009/poster.jpg",
+      "featuredImage": "assets/stories/009/009-frame-3.jpg",
+      "published": "2025-07-06",
+      "access": "public",
+      "book": "02",
+      "year": "2092",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "010": {
+      "id": "010",
+      "title": "Un Cuento de Navidad Disonante",
+      "synopsis": "Llega la Navidad....esa maravillosa época del año donde los sueños se hacen realidad…",
+      "cover": "assets/stories/010/poster.jpg",
+      "featuredImage": "assets/stories/010/dissonant-christmas-ais-2.jpg",
+      "published": "2025-03-30",
+      "access": "public",
+      "book": "01",
+      "year": "2103",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "012": {
+      "id": "012",
+      "title": "Icarus Starflight",
+      "synopsis": "Acompaña al coronel James Cunningham en un vuelo de prueba con los nuevos motores Icarus, pero algo se sobrecalienta y aumenta la velocidad de manera inusitada hasta límites insospechados...",
+      "cover": "assets/stories/012/poster.jpg",
+      "featuredImage": "assets/stories/012/icarus-1_1.jpg",
+      "published": "2025-04-20",
+      "access": "public",
+      "book": "01",
+      "year": "2073",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "013": {
+      "id": "013",
+      "title": "La Isla de los Gruñidos",
+      "synopsis": "Una terrible y extraña tormenta tropical ha atrapado a un lujoso crucero…",
+      "cover": "assets/stories/013/poster.jpg",
+      "featuredImage": "assets/stories/013/013-growl-island-frame-3.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "2007",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "014": {
+      "id": "014",
+      "title": "Selena",
+      "synopsis": "Año 2486. Colonia 35. Luna Xena.",
+      "cover": "assets/stories/014/poster.jpg",
+      "featuredImage": "assets/stories/014/selena-6.jpg",
+      "published": "2025-04-19",
+      "access": "exclusive",
+      "book": "01",
+      "year": "2486",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "015": {
+      "id": "015",
+      "title": "El Último Tren",
+      "synopsis": "Todos los habitantes del continente conocen las normas…",
+      "cover": "assets/stories/015/poster.jpg",
+      "featuredImage": "assets/stories/015/015-el-ultimo-tren-frame-2.jpg",
+      "published": "2025-10-19",
+      "access": "public",
+      "book": "03",
+      "year": "2109",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "016": {
+      "id": "016",
+      "title": "Distorsion: Virus",
+      "synopsis": "Antes de converger, hay ciertos procesos que avanzan paralelamente…",
+      "cover": "assets/stories/016/poster.jpg",
+      "featuredImage": "assets/stories/016/016-distorsion-virus-frame-16.jpg",
+      "published": "2026-03-08",
+      "access": "public",
+      "book": "04",
+      "year": "2023",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "017": {
+      "id": "017",
+      "title": "El Plan de 95 Delta",
+      "synopsis": "Finales que llegan de forma inusitada…",
+      "cover": "assets/stories/017/poster.jpg",
+      "featuredImage": "assets/stories/017/017-plan-95-delta-frame-3.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "018": {
+      "id": "018",
+      "title": "Confesión",
+      "synopsis": "En una antigua cinta se oye un interrogatorio de 1977 a una trabajadora de una empresa de métodos cuestionables…",
+      "cover": "assets/stories/018/poster.jpg",
+      "featuredImage": "assets/stories/018/confesion-4_1.jpg",
+      "published": "2025-04-19",
+      "access": "exclusive",
+      "book": "01",
+      "year": "1977",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "020": {
+      "id": "020",
+      "title": "El Proyector Cerebral",
+      "synopsis": "La Doctora Kramer, una reputada investigadora en el campo de la neurociencia, está desarrollando un proyecto que va a revolucionar los estudios que tenemos sobre el cerebro humano...",
+      "cover": "assets/stories/020/poster.jpg",
+      "featuredImage": "assets/stories/020/proyector-4b.jpg",
+      "published": "2025-04-13",
+      "access": "public",
+      "book": "01",
+      "year": "2023",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "021": {
+      "id": "021",
+      "title": "Virgilius",
+      "synopsis": "¿Puede un ser artificial entender el significado de la ética y la moralidad?",
+      "cover": "assets/stories/021/poster.jpg",
+      "featuredImage": "assets/stories/021/021-frame-2.jpg",
+      "published": "2025-08-24",
+      "access": "public",
+      "book": "02",
+      "year": "2059",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.059203+00:00"
+    },
+    "023": {
+      "id": "023",
+      "title": "Dark Limits: El Otro Lado",
+      "synopsis": "Finalmente, alguien se atreve a mirar al Otro Lado…",
+      "cover": "assets/stories/023/poster.jpg",
+      "featuredImage": "assets/stories/023/023-dark-limits-otro-lado-frame-04.jpg",
+      "published": "2026-03-01",
+      "access": "public",
+      "book": "04",
+      "year": "2020",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "025": {
+      "id": "025",
+      "title": "Raven",
+      "synopsis": "A veces, hay que hacer lo que hay que hacer…",
+      "cover": "assets/stories/025/poster.jpg",
+      "featuredImage": "assets/stories/025/025-raven-frame-03.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "2020",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "026": {
+      "id": "026",
+      "title": "Distorsion: Vendetta",
+      "synopsis": "Ni el Doctor Desmond Phelps hubiera imaginado un final así…",
+      "cover": "assets/stories/026/poster.jpg",
+      "featuredImage": "assets/stories/026/026-distorsion-vendetta-frame-08.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "2029",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "028": {
+      "id": "028",
+      "title": "Hermanos",
+      "synopsis": "Pase lo que pase, un hermano siempre debe estar ahí…",
+      "cover": "assets/stories/028/poster.jpg",
+      "featuredImage": "assets/stories/028/028-frames-3.jpg",
+      "published": "2025-08-10",
+      "access": "public",
+      "book": "02",
+      "year": "2002",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "029": {
+      "id": "029",
+      "title": "Se Busca Niñera",
+      "synopsis": "Marisa necesita empleo, y cada día rebusca entre anuncios para encontrar alguna oportunidad…",
+      "cover": "assets/stories/029/poster.jpg",
+      "featuredImage": "assets/stories/029/029-se-busca-ni-era-gif-5_orig.gif",
+      "published": "2025-11-02",
+      "access": "public",
+      "book": "03",
+      "year": "2032",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "032": {
+      "id": "032",
+      "title": "El Método 32",
+      "synopsis": "Shh… desde aquí podrá presenciar el final de una de las sesiones… le recuerdo que todo lo que escuche o vea es confidencial…",
+      "cover": "assets/stories/032/poster.jpg",
+      "featuredImage": "assets/stories/032/032-metodo-32-frame-4.jpg",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "2062",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "033": {
+      "id": "033",
+      "title": "La Maldición del Escarabajo",
+      "synopsis": "Acompaña a un intrépido arqueólogo en la búsqueda de una legendaria pirámide…",
+      "cover": "assets/stories/033/poster.jpg",
+      "featuredImage": "assets/stories/033/josep-maria-sol-a-photo-realistic-shoot-from-the-side-about-a-silhouette-of-a-man-https-cd.gif",
+      "published": "2025-08-31",
+      "access": "public",
+      "book": "02",
+      "year": "1915",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "036": {
+      "id": "036",
+      "title": "Coleccionista",
+      "synopsis": "Año 2186. Espacio profundo y lejano…",
+      "cover": "assets/stories/036/poster.jpg",
+      "featuredImage": "assets/stories/036/coleccion-4.jpg",
+      "published": "2025-03-23",
+      "access": "public",
+      "book": "01",
+      "year": "2186",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "040": {
+      "id": "040",
+      "title": "El Bolo de la Charanga",
+      "synopsis": "Era una mañana cálida de primavera cuando la charanga \"Peix Vell\" llegó a un pequeño pueblo de las montañas... un pueblo que nunca olvidarían...",
+      "cover": "assets/stories/040/poster.jpg",
+      "featuredImage": "assets/stories/040/bolo-charanga-4.jpg",
+      "published": "2025-04-06",
+      "access": "public",
+      "book": "01",
+      "year": "2024",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "041": {
+      "id": "041",
+      "title": "Fratres usque ad finem",
+      "synopsis": "…hermanos, a pesar de todo…",
+      "cover": "assets/stories/041/poster.jpg",
+      "featuredImage": "assets/stories/041/041-fratres-frame-04.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "2052",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "044": {
+      "id": "044",
+      "title": "Carnaval en Venecia",
+      "synopsis": "Durante el carnaval de Venecia, tres amigos descubrirán que algunas máscaras ocultan mucho más que un rostro…",
+      "cover": "assets/stories/044/poster.jpg",
+      "featuredImage": "assets/stories/044/044-carnaval-en-venecia-frame-12.jpg",
+      "published": "2026-10-18",
+      "access": "public",
+      "book": "06",
+      "year": "1988",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "046": {
+      "id": "046",
+      "title": "Dark Limits: Activación",
+      "synopsis": "Ahora, disponible la nueva mascarilla Aexternum 3....con la mejor sensación silenciosa y de confort del mercado...bienvenido al futuro...",
+      "cover": "assets/stories/046/poster.jpg",
+      "featuredImage": "assets/stories/046/046-dark-limits-activation-frame-5-gif.gif",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "2020",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "049": {
+      "id": "049",
+      "title": "Far Far West",
+      "synopsis": "Un encargo. Un objeto. Dinero. Sin preguntas…",
+      "cover": "assets/stories/049/poster.jpg",
+      "featuredImage": "assets/stories/049/far-far-west-gif-2.gif",
+      "published": "2026-02-15",
+      "access": "public",
+      "book": "04",
+      "year": "1886",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "050": {
+      "id": "050",
+      "title": "Quincuaginta",
+      "synopsis": "Adéntrate en los secretos de la misteriosa Story publicada número #50…",
+      "cover": "assets/stories/050/poster.jpg",
+      "featuredImage": "assets/stories/050/050-quincuaginta-frame-6.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "2999",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "069": {
+      "id": "069",
+      "title": "Distorsion: Phelps",
+      "synopsis": "El Doctor Desmond Phelps recibe un encargo que marcará su vida para siempre…",
+      "cover": "assets/stories/069/poster.jpg",
+      "featuredImage": "assets/stories/069/069-frame-15_orig.jpg",
+      "published": "2025-07-20",
+      "access": "public",
+      "book": "02",
+      "year": "2010",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "074": {
+      "id": "074",
+      "title": "La Armadura Definitiva",
+      "synopsis": "Un guerrero se adentra en una montaña prohibida donde algo antiguo continúa esperando…",
+      "cover": "assets/stories/074/poster.jpg",
+      "featuredImage": "assets/stories/074/074-la-armadura-definitiva-frame-6.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "-4000",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "081": {
+      "id": "081",
+      "title": "La Navidad del Grumblin",
+      "synopsis": "El Grumblin llega a un pueblo donde todo parece funcionar demasiado bien…",
+      "cover": "assets/stories/081/poster.jpg",
+      "featuredImage": "assets/stories/081/081-la-navidad-del-grumblin-frame-2.jpg",
+      "published": "2026-11-29",
+      "access": "public",
+      "book": "06",
+      "year": "2026",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "083": {
+      "id": "083",
+      "title": "Aquatika",
+      "synopsis": "Bienvenidos a Aquatika, el mayor parque de vida marina que existe. Recuerden no bajar ni soltarse de su asiento bajo ningún concepto. Relájense y disfruten de este recorrido asombroso.",
+      "cover": "assets/stories/083/poster.jpg",
+      "featuredImage": "assets/stories/083/aquatika-1.jpg",
+      "published": "2025-04-19",
+      "access": "exclusive",
+      "book": "01",
+      "year": "2324",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "084": {
+      "id": "084",
+      "title": "Azel",
+      "synopsis": "En mitad de ninguna parte, una vieja mansión espera a quien decida cruzar su puerta…",
+      "cover": "assets/stories/084/poster.jpg",
+      "featuredImage": "assets/stories/084/084-azel-frame-3.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "1667",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "085": {
+      "id": "085",
+      "title": "Noche Estrellada",
+      "synopsis": "Leo y Nox disfrutan de una bonita vista del cielo nocturno, contemplando las estrellas…",
+      "cover": "assets/stories/085/poster.jpg",
+      "featuredImage": "assets/stories/085/085-frame-2.jpg",
+      "published": "2025-09-07",
+      "access": "exclusive",
+      "book": "02",
+      "year": "2533",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "088": {
+      "id": "088",
+      "title": "Render Final",
+      "synopsis": "Xavier recibió un email con una curiosa propuesta 3D…",
+      "cover": "assets/stories/088/poster.jpg",
+      "featuredImage": "assets/stories/088/088-render-final-frame-2.jpg",
+      "published": "2026-07-05",
+      "access": "public",
+      "book": "05",
+      "year": "2073",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "091": {
+      "id": "091",
+      "title": "Conflicto Lunar: Episodio I",
+      "synopsis": "En 2074 se empezó a construir la primera colonia lunar de la humanidad…",
+      "cover": "assets/stories/091/poster.jpg",
+      "featuredImage": "assets/stories/091/091-conflicto-lunar-1-frame-1.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "2074",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "097": {
+      "id": "097",
+      "title": "El Libro Misterioso",
+      "synopsis": "La campanilla de la puerta emitió su habitual tintineo cuando Michel empujó, pero descubrió algo extraño: había una caja misteriosa encima del mostrador…",
+      "cover": "assets/stories/097/poster.jpg",
+      "featuredImage": "assets/stories/097/097-el-libro-misterioso-frame-3.jpg",
+      "published": "2025-10-25",
+      "access": "public",
+      "book": "03",
+      "year": "2018",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "099": {
+      "id": "099",
+      "title": "2099",
+      "synopsis": "Algo imposible ha estado observando la Tierra desde muy cerca...",
+      "cover": "assets/stories/099/poster.jpg",
+      "featuredImage": "assets/stories/099/099-2099-frame-2.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "105": {
+      "id": "105",
+      "title": "Motel Lockwood",
+      "synopsis": "¿Quieres una habitación en este apartado motel de carretera?",
+      "cover": "assets/stories/105/poster.jpg",
+      "featuredImage": "assets/stories/105/105-motel-lockwood-frame-1.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "2048",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "107": {
+      "id": "107",
+      "title": "Battleaxe Legends",
+      "synopsis": "Teníamos por delante todo el fin de semana para dedicarlo a nuestro hobby favorito: ¡Battleaxe!",
+      "cover": "assets/stories/107/poster.jpg",
+      "featuredImage": "assets/stories/107/107-battleaxe-frame-5.jpg",
+      "published": "2025-11-16",
+      "access": "public",
+      "book": "03",
+      "year": "1996",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "118": {
+      "id": "118",
+      "title": "Ubermamut",
+      "synopsis": "Seis cazadores llegan a una isla donde incluso los mamuts parecen estar huyendo…",
+      "cover": "assets/stories/118/poster.jpg",
+      "featuredImage": "assets/stories/118/118-ubermamut-frame-8.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "-2000",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "119": {
+      "id": "119",
+      "title": "Aula de Repaso",
+      "synopsis": "El último año de la señora Nora iba a ser aparentemente tranquilo…",
+      "cover": "assets/stories/119/poster.jpg",
+      "featuredImage": "assets/stories/119/119-aula-de-repaso-frame-4.jpg",
+      "published": "2026-07-12",
+      "access": "public",
+      "book": "05",
+      "year": "2014",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "126": {
+      "id": "126",
+      "title": "Patología",
+      "synopsis": "A veces, un simple pato puede aparecer donde menos debería estar...",
+      "cover": "assets/stories/126/poster.jpg",
+      "featuredImage": "assets/stories/126/pato-blanco-en-el-bosque-sombr-o_orig.png",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "1565",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "130": {
+      "id": "130",
+      "title": "La Logia",
+      "synopsis": "Miriam tiene predilección por el estudio de sectas medievales...",
+      "cover": "assets/stories/130/poster.jpg",
+      "featuredImage": "assets/stories/130/130-la-logia-frame-5.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "1999",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "131": {
+      "id": "131",
+      "title": "Latencia",
+      "synopsis": "Algunas voces se resisten a convertirse en recuerdo…",
+      "cover": "assets/stories/131/poster.jpg",
+      "featuredImage": "assets/stories/131/131-latencia-frame-4.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "2026",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "136": {
+      "id": "136",
+      "title": "Colección",
+      "synopsis": "El Gigamotor debía llevar a la humanidad a un brillante futuro.…",
+      "cover": "assets/stories/136/poster.jpg",
+      "featuredImage": "assets/stories/136/136-coleccion-frame-03.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "2378",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "137": {
+      "id": "137",
+      "title": "Dolor de Muelas",
+      "synopsis": "¿Alguna vez han sufrido de algún intenso dolor durante mucho tiempo?",
+      "cover": "assets/stories/137/poster.jpg",
+      "featuredImage": "assets/stories/137/137-frame-3.jpg",
+      "published": "2025-08-17",
+      "access": "public",
+      "book": "02",
+      "year": "2029",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "148": {
+      "id": "148",
+      "title": "Cristal Trombón",
+      "synopsis": "Algo vivía en el silencio de Nico…",
+      "cover": "assets/stories/148/poster.jpg",
+      "featuredImage": "assets/stories/148/148-cristal-trombon-frame-6.jpg",
+      "published": "2026-03-15",
+      "access": "public",
+      "book": "04",
+      "year": "2018",
+      "categories": [
+        "Terror",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "151": {
+      "id": "151",
+      "title": "La Criatura Perdida",
+      "synopsis": "Existe un juego indie prohibido, uno que casi nadie ha conseguido completar... y prácticamente ninguno de los que lo han hecho ha vivido para contarlo.",
+      "cover": "assets/stories/151/poster.jpg",
+      "featuredImage": "assets/stories/151/lost-creature-3.jpg",
+      "published": "2025-04-06",
+      "access": "public",
+      "book": "01",
+      "year": "2006",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "152": {
+      "id": "152",
+      "title": "El Último Marciano",
+      "synopsis": "El Dr. Kevin Beckett tiene la oportunidad de su vida para probar unos ansiados experimentos...",
+      "cover": "assets/stories/152/poster.jpg",
+      "featuredImage": "assets/stories/152/last-martian-loop-1.gif",
+      "published": "2025-04-20",
+      "access": "public",
+      "book": "01",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "153": {
+      "id": "153",
+      "title": "Dark Limits: Tormenta en la Costa",
+      "synopsis": "Una peligrosa tormenta esconde un horrible secreto que descubrirá el pequeño Ramon…",
+      "cover": "assets/stories/153/poster.jpg",
+      "featuredImage": "assets/stories/153/153-frame-3.jpg",
+      "published": "2025-08-03",
+      "access": "public",
+      "book": "02",
+      "year": "2020",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "154": {
+      "id": "154",
+      "title": "El Relato Robado",
+      "synopsis": "Una chica entra en una oscura mansión abandonada y se acerca lentamente a una máquina de escribir tenuemente iluminada, donde puede verse un papel con una historia escrita...",
+      "cover": "assets/stories/154/poster.jpg",
+      "featuredImage": "assets/stories/154/relato-robado-3b.jpg",
+      "published": "2025-04-13",
+      "access": "public",
+      "book": "01",
+      "year": "1891",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "156": {
+      "id": "156",
+      "title": "El Cometido",
+      "synopsis": "Por fin podía salir de esa mansión, aunque fuera sólo por un periodo corto de tiempo…",
+      "cover": "assets/stories/156/poster.jpg",
+      "featuredImage": "assets/stories/156/156-el-cometido-frame-1-gif.gif",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "2020",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "157": {
+      "id": "157",
+      "title": "El Ascenso de Gideon",
+      "synopsis": "Un sistema injusto puede engendrar soluciones drásticas…",
+      "cover": "assets/stories/157/poster.jpg",
+      "featuredImage": "assets/stories/157/157-frame-3.jpg",
+      "published": "2025-09-07",
+      "access": "exclusive",
+      "book": "02",
+      "year": "2052",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "158": {
+      "id": "158",
+      "title": "El Interno",
+      "synopsis": "Un detective accede a las celdas de un sanatorio para interrogar a un anciano con un secreto...",
+      "cover": "assets/stories/158/poster.jpg",
+      "featuredImage": "assets/stories/158/interno-1.jpg",
+      "published": "2025-04-19",
+      "access": "exclusive",
+      "book": "01",
+      "year": "2062",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "159": {
+      "id": "159",
+      "title": "Obitus",
+      "synopsis": "Si algo había quedado claro tras el Conflicto Lunar, era que los Exteriores habían llegado para quedarse…",
+      "cover": "assets/stories/159/poster.jpg",
+      "featuredImage": "assets/stories/159/obitus-3b.jpg",
+      "published": "2025-04-19",
+      "access": "exclusive",
+      "book": "01",
+      "year": "2089",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "160": {
+      "id": "160",
+      "title": "Brainstorming: un caso de Charles McSuzan",
+      "synopsis": "Cada hilo que tiraba en sus investigaciones personales lo llevaba a una misma palabra: Aura…",
+      "cover": "assets/stories/160/poster.jpg",
+      "featuredImage": "assets/stories/160/160-brainstorming-frame-2-gif.gif",
+      "published": "2025-11-23",
+      "access": "public",
+      "book": "03",
+      "year": "2025",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "162": {
+      "id": "162",
+      "title": "El Fantasma Gigante",
+      "synopsis": "Los chavales llegaron con sus bicicletas para jugar un rato detrás de ese antiguo castillo…",
+      "cover": "assets/stories/162/poster.jpg",
+      "featuredImage": "assets/stories/162/162-fantasma-gigante-frame-2.jpg",
+      "published": "2026-03-29",
+      "access": "public",
+      "book": "04",
+      "year": "2016",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "163": {
+      "id": "163",
+      "title": "Catherine en la Isla",
+      "synopsis": "La soledad prolongada es la peor prisión para una persona…",
+      "cover": "assets/stories/163/poster.jpg",
+      "featuredImage": "assets/stories/163/163-frame-4.jpg",
+      "published": "2025-09-07",
+      "access": "exclusive",
+      "book": "02",
+      "year": "2689",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "167": {
+      "id": "167",
+      "title": "Una Vampira Diferente",
+      "synopsis": "Los balones, desgraciadamente, siempre acaban cayendo en algún cementerio abandonado…",
+      "cover": "assets/stories/167/poster.jpg",
+      "featuredImage": "assets/stories/167/167-frame-4.jpg",
+      "published": "2025-07-13",
+      "access": "public",
+      "book": "02",
+      "year": "1991",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "168": {
+      "id": "168",
+      "title": "Jason & Gideon",
+      "synopsis": "Todo el mundo merece una segunda oportunidad, siempre y cuando haya un arrepentimiento real y un objetivo de cambiar… ¿Es ese su caso, señora Martinson?",
+      "cover": "assets/stories/168/poster.jpg",
+      "featuredImage": "assets/stories/168/168-jason-gideon-gif-1_orig.gif",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "2053",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "169": {
+      "id": "169",
+      "title": "La Leyenda del Payaso Alto",
+      "synopsis": "Nadie recuerda haber visto llegar aquella carpa roja…",
+      "cover": "assets/stories/169/poster.jpg",
+      "featuredImage": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-2.jpg",
+      "published": "2026-11-01",
+      "access": "public",
+      "book": "06",
+      "year": "1964",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "171": {
+      "id": "171",
+      "title": "Feliz Horror Nuevo",
+      "synopsis": "Emilio y Claudia se disponen a celebrar la Nochevieja… aunque el año no empezará como esperan…",
+      "cover": "assets/stories/171/poster.jpg",
+      "featuredImage": "assets/stories/171/171-feliz-horror-nuevo-frame-3.jpg",
+      "published": "2025-12-31",
+      "access": "public",
+      "book": "04",
+      "year": "2026",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "174": {
+      "id": "174",
+      "title": "Cabezas Perdidas: un caso de Charles McSuzan",
+      "synopsis": "Alguien estaba dejando unos inquietantes frascos por toda la ciudad…",
+      "cover": "assets/stories/174/poster.jpg",
+      "featuredImage": "assets/stories/174/174-cabezas-perdidas-frame-5.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "2026",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "178": {
+      "id": "178",
+      "title": "Zenito",
+      "synopsis": "Querer a lo distinto es también una forma de entender el mundo… ¿no?",
+      "cover": "assets/stories/178/poster.jpg",
+      "featuredImage": "assets/stories/178/178-zenito-frame-2-gif.gif",
+      "published": "2025-12-14",
+      "access": "exclusive",
+      "book": "03",
+      "year": "1998",
+      "categories": [
+        "Terror"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "180": {
+      "id": "180",
+      "title": "Dolor por Caída",
+      "synopsis": "A veces el dolor no se siente… se libera…",
+      "cover": "assets/stories/180/poster.jpg",
+      "featuredImage": "assets/stories/180/180-dolor-por-caida-frame-4.jpg",
+      "published": "2026-07-19",
+      "access": "public",
+      "book": "05",
+      "year": "2034",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "181": {
+      "id": "181",
+      "title": "Más Allá de Gideon",
+      "synopsis": "El legado de Gideon Cross sigue inspirando a quienes todavía se atreven a desafiar a un sistema injusto…",
+      "cover": "assets/stories/181/poster.jpg",
+      "featuredImage": "assets/stories/181/181-mas-alla-de-gideon-frame-3.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "2054",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "184": {
+      "id": "184",
+      "title": "Agrokinesis",
+      "synopsis": "Conoce a Eve, una peculiar muchacha con una gran conexión con la naturaleza…",
+      "cover": "assets/stories/184/poster.jpg",
+      "featuredImage": "assets/stories/184/184-frame-5.jpg",
+      "published": "2025-06-30",
+      "access": "public",
+      "book": "02",
+      "year": "2637",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "188": {
+      "id": "188",
+      "title": "Inodoro",
+      "synopsis": "Nunca hagas scroll demasiado tiempo en el baño…",
+      "cover": "assets/stories/188/poster.jpg",
+      "featuredImage": "assets/stories/188/188-inodoro-frame-2.jpg",
+      "published": "2026-06-07",
+      "access": "public",
+      "book": "05",
+      "year": "2027",
+      "categories": [
+        "Terror",
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "195": {
+      "id": "195",
+      "title": "Hotel Estelar",
+      "synopsis": "Adéntrate en las misteriosas salas y pasillos de este particular Hotel…",
+      "cover": "assets/stories/195/poster.jpg",
+      "featuredImage": "assets/stories/195/195-hotel-estelar-frame-3.jpg",
+      "published": "2026-03-22",
+      "access": "public",
+      "book": "04",
+      "year": "2803",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "207": {
+      "id": "207",
+      "title": "El Umbral de la Atención",
+      "synopsis": "Todo parece normal hasta que Lucía empieza a fijarse en los detalles...",
+      "cover": "assets/stories/207/poster.jpg",
+      "featuredImage": "assets/stories/207/207-el-umbral-de-la-atencion-frame-4.jpg",
+      "published": "2026-11-08",
+      "access": "public",
+      "book": "06",
+      "year": "2047",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "209": {
+      "id": "209",
+      "title": "El Guardián del Pretorio",
+      "synopsis": "Debajo de Tarragona, la historia no se estudia: te examina...",
+      "cover": "assets/stories/209/poster.jpg",
+      "featuredImage": "assets/stories/209/209-guardian-pretorio-frame-4.jpg",
+      "published": "2026-06-14",
+      "access": "public",
+      "book": "05",
+      "year": "2010",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "211": {
+      "id": "211",
+      "title": "Michi",
+      "synopsis": "El gato notaba un zumbido que nadie más escuchaba…",
+      "cover": "assets/stories/211/poster.jpg",
+      "featuredImage": "assets/stories/211/09.jpg",
+      "published": "2026-06-21",
+      "access": "public",
+      "book": "05",
+      "year": "2099",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "215": {
+      "id": "215",
+      "title": "Skincare",
+      "synopsis": "Acompáñame a descubrir las maravillas de la nueva rutina Noctis Ritual, de Lumina…",
+      "cover": "assets/stories/215/poster.jpg",
+      "featuredImage": "assets/stories/215/215-skincare-frame-8.jpg",
+      "published": "2026-02-22",
+      "access": "public",
+      "book": "04",
+      "year": "2036",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "237": {
+      "id": "237",
+      "title": "La Última Discusión",
+      "synopsis": "No eres tú, soy yo…",
+      "cover": "assets/stories/237/poster.jpg",
+      "featuredImage": "assets/stories/237/237-la-ultima-discusion-frame-2.jpg",
+      "published": "2026-11-22",
+      "access": "public",
+      "book": "06",
+      "year": "2030",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "238": {
+      "id": "238",
+      "title": "Acueducto Maldito",
+      "synopsis": "La madre de Marc solía decir que tenía un radar para lo extraño, y aquel lugar olía a historia dormida...",
+      "cover": "assets/stories/238/poster.jpg",
+      "featuredImage": "assets/stories/238/238-acueducto-maldito-frame-2.jpg",
+      "published": "2025-11-30",
+      "access": "public",
+      "book": "03",
+      "year": "2009",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "240": {
+      "id": "240",
+      "title": "Las Sillas",
+      "synopsis": "Pensaron que por ser turistas tendrían impunidad…",
+      "cover": "assets/stories/240/poster.jpg",
+      "featuredImage": "assets/stories/240/240-las-sillas-frame-2.jpg",
+      "published": "2026-06-28",
+      "access": "public",
+      "book": "05",
+      "year": "2003",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "251": {
+      "id": "251",
+      "title": "Alien Park",
+      "synopsis": "Déjate cautivar por esta sorprendente biofauna alienígena…",
+      "cover": "assets/stories/251/poster.jpg",
+      "featuredImage": "assets/stories/251/251-alien-park-frame-2.jpg",
+      "published": "2026-02-08",
+      "access": "public",
+      "book": "04",
+      "year": "2356",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "252": {
+      "id": "252",
+      "title": "Alien Ark",
+      "synopsis": "La Nereida entra en una región donde las rocas parecen observar…",
+      "cover": "assets/stories/252/poster.jpg",
+      "featuredImage": "assets/stories/252/252-alien-ark-frame-7.jpg",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "book": "06",
+      "year": "2472",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "270": {
+      "id": "270",
+      "title": "ReInsertada",
+      "synopsis": "Lena despierta rodeada de respuestas que todavía no comprende…",
+      "cover": "assets/stories/270/poster.jpg",
+      "featuredImage": "assets/stories/270/270-reinsertada-frame-1.jpg",
+      "published": "2026-10-25",
+      "access": "public",
+      "book": "06",
+      "year": "2777",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "274": {
+      "id": "274",
+      "title": "Vahl, el Caído",
+      "synopsis": "¿Está el mundo preparado para la locura y genialidad de la preclara mente de Vahl?",
+      "cover": "assets/stories/274/poster.jpg",
+      "featuredImage": "assets/stories/274/274-frame-2.jpg",
+      "published": "2025-09-07",
+      "access": "exclusive",
+      "book": "02",
+      "year": "686",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "275": {
+      "id": "275",
+      "title": "Enero 1850",
+      "synopsis": "La ciudad de Viena se encontraba sumida en un invierno despiadado...",
+      "cover": "assets/stories/275/poster.jpg",
+      "featuredImage": "assets/stories/275/275-enero-1850-frame-3.jpg",
+      "published": "2025-10-12",
+      "access": "public",
+      "book": "03",
+      "year": "1850",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "276": {
+      "id": "276",
+      "title": "Febrero 1900",
+      "synopsis": "El periodista Leonard Voss está a punto de descubrir algo aterrador en la Torre Eiffel…",
+      "cover": "assets/stories/276/poster.jpg",
+      "featuredImage": "assets/stories/276/276-febrero-1900-frame-8.jpg",
+      "published": "2026-04-05",
+      "access": "exclusive",
+      "book": "04",
+      "year": "1900",
+      "categories": [
+        "Terror",
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.060201+00:00"
+    },
+    "277": {
+      "id": "277",
+      "title": "Marzo 1950",
+      "synopsis": "El último mensaje del Aurora anunciaba una pesadilla bajo el mar…",
+      "cover": "assets/stories/277/poster.jpg",
+      "featuredImage": "assets/stories/277/277-marzo-1950-frame-6.jpg",
+      "published": "2026-08-02",
+      "access": "exclusive",
+      "book": "05",
+      "year": "1950",
+      "categories": [
+        "Oscuras"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.061198+00:00"
+    },
+    "287": {
+      "id": "287",
+      "title": "Dark Limits I: Los Portales",
+      "synopsis": "A mediodía, algo en el cielo comienza a abrirse en distintos puntos del mundo…",
+      "cover": "assets/stories/287/poster.jpg",
+      "featuredImage": "assets/stories/287/287-dark-limits-1-frame-7.jpg",
+      "published": "2026-11-15",
+      "access": "public",
+      "book": "06",
+      "year": "2020",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "status": "published",
+      "updated": "2026-12-06T23:54:16.061198+00:00"
+    }
+  }
+}
