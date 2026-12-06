@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:09:06.653205+00:00",
+  "updated": "2026-12-06T02:09:26.019232+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9829,6 +9829,162 @@
       },
       "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
       "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/game-04-enigmas-guardian-cartridge-2.png?1780099431": {
+      "path": "assets/stories/209/game-04-enigmas-guardian-cartridge-2.png",
+      "bytes": 238154,
+      "blobSha": "368dad5f528828eefe0ee232dc84dd241b00109a",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/la-trilogia-de-atlas-3_2.jpg": {
+      "path": "assets/stories/158/la-trilogia-de-atlas-3_2.jpg",
+      "bytes": 44812,
+      "blobSha": "92f331d0b5b8896ee3c336f8e9e75a51af87672e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/la-trilogia-de-atlas-3_3.jpg": {
+      "path": "assets/stories/151/la-trilogia-de-atlas-3_3.jpg",
+      "bytes": 44812,
+      "blobSha": "92f331d0b5b8896ee3c336f8e9e75a51af87672e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/mcsuzan-classic-trilogy.jpg?1760290457": {
+      "path": "assets/stories/160/mcsuzan-classic-trilogy.jpg",
+      "bytes": 29968,
+      "blobSha": "8a4d59a45e98d84322c741635a07c557a00aa0a0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/memory50-cartridge-2.png?1769744242": {
+      "path": "assets/stories/050/memory50-cartridge-2.png",
+      "bytes": 519618,
+      "blobSha": "bbd60d6e0e7c9d30064d78d226034e082f861551",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/the-delta-files-2.jpg?1760293543": {
+      "path": "assets/stories/003/the-delta-files-2.jpg",
+      "bytes": 29416,
+      "blobSha": "ae0642407fb86e7549d33fe7f6040447c1a0c542",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "003"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/the-delta-files-2_4.jpg?1769720416": {
+      "path": "assets/stories/017/the-delta-files-2_4.jpg",
+      "bytes": 55211,
+      "blobSha": "7577384bb34bcb5e2bd5b64589944228bf4c02ca",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/una-historia-de-hermanos-1.jpg?1760374621": {
+      "path": "assets/stories/029/una-historia-de-hermanos-1.jpg",
+      "bytes": 23315,
+      "blobSha": "b21b274b579f386271ec7e1237dfaf830ccb184d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/el-legado-de-gideon-3_orig.jpg": {
+      "path": "assets/stories/157/el-legado-de-gideon-3_orig.jpg",
+      "bytes": 74269,
+      "blobSha": "e682fb860216a59b535058466ffcd9325992814a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "157"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-01-presentacion-del-proyecto-v1_orig.jpg": {
+      "path": "assets/extras/extra-01-presentacion-del-proyecto-v1_orig.jpg",
+      "bytes": 151746,
+      "blobSha": "dac9857c00383afc8fd87ad3668990c739e8e3be",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "extras"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-02-los-supuestos-de-virgilius-v2_orig.jpg": {
+      "path": "assets/extras/extra-02-los-supuestos-de-virgilius-v2_orig.jpg",
+      "bytes": 147217,
+      "blobSha": "4c9df94b94f3791b4998d11a27f241a9f336320f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "extras"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-03-333-ab-initio-the-disturbing-origin-v9_orig.jpg": {
+      "path": "assets/extras/extra-03-333-ab-initio-the-disturbing-origin-v9_orig.jpg",
+      "bytes": 131375,
+      "blobSha": "9f92554c72aeda7052ea04a93b1ccecc0aa9b2e5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "extras"
+      },
+      "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
+      "checkedAt": "2026-12-06T02:09:26.019232+00:00",
       "source": "mirror"
     }
   },
