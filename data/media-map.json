@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:47:28.461286+00:00",
+  "updated": "2026-12-06T16:47:49.623934+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -13729,6 +13729,162 @@
       },
       "mirroredAt": "2026-12-06T16:47:28.461286+00:00",
       "checkedAt": "2026-12-06T16:47:28.461286+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-03_orig.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-03_orig.jpg",
+      "bytes": 146204,
+      "blobSha": "243eb4594ca53f1c6bc605449d3a263ba75d4a98",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-06_orig.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-06_orig.jpg",
+      "bytes": 85056,
+      "blobSha": "d2164eb71c2ee712a0b2def617923382e2afd1a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-12_orig.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-12_orig.jpg",
+      "bytes": 55953,
+      "blobSha": "7d616a483fec6735912438bac9c67f110f70bf4f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-18_orig.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-18_orig.jpg",
+      "bytes": 100822,
+      "blobSha": "86c0a7d465bb12d26cfa191f1a3e8c1012fbadfd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-2_orig.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-2_orig.jpg",
+      "bytes": 100942,
+      "blobSha": "6e0f8a2fd4dcecdffea7bb99269ab56cd6069f85",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-6_orig.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-6_orig.jpg",
+      "bytes": 297131,
+      "blobSha": "f31530aa7810a9d1a0ffac88bea786537cf0cfb2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-7_orig.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-7_orig.jpg",
+      "bytes": 145182,
+      "blobSha": "29a19c00f856af4f0f5bc782c0df3e50db3e4335",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-8_orig.jpg": {
+      "path": "assets/stories/017/017-plan-95-delta-frame-8_orig.jpg",
+      "bytes": 208472,
+      "blobSha": "ba63c65aff90f5003d9772b5188b3ec46ead7762",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/01_orig.jpg": {
+      "path": "assets/stories/211/01_orig.jpg",
+      "bytes": 311610,
+      "blobSha": "c11c272ff9993a9a2416256d3aad90ad344e3309",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-1_orig.jpg": {
+      "path": "assets/stories/021/021-frame-1_orig.jpg",
+      "bytes": 107586,
+      "blobSha": "f1a3441480cdff4a712d6381d14462d6eebc1b06",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-2_orig.jpg": {
+      "path": "assets/stories/021/021-frame-2_orig.jpg",
+      "bytes": 74883,
+      "blobSha": "989992fd248731d874f7244b782410760923b1cf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-3_orig.jpg": {
+      "path": "assets/stories/021/021-frame-3_orig.jpg",
+      "bytes": 98028,
+      "blobSha": "faac3b278fd6d299b0613660f95c399ee4ed4e9b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "021"
+      },
+      "mirroredAt": "2026-12-06T16:47:49.623934+00:00",
+      "checkedAt": "2026-12-06T16:47:49.623934+00:00",
       "source": "mirror"
     }
   },
