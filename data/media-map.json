@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:04:07.023837+00:00",
+  "updated": "2026-12-06T02:04:27.332089+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -7801,6 +7801,162 @@
       },
       "mirroredAt": "2026-12-06T02:04:07.023837+00:00",
       "checkedAt": "2026-12-06T02:04:07.023837+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-4.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-4.jpg",
+      "bytes": 134657,
+      "blobSha": "ab67749ecbf8ab32ce178920f5e951b1dff4704f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-5.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-5.jpg",
+      "bytes": 256431,
+      "blobSha": "f103dd2aa41dd51b2cd0ad4dc53e58378817ed4b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-6.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-6.jpg",
+      "bytes": 149535,
+      "blobSha": "ef41dca1d13c38716b5168d0e465f1521e0418dd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-7.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-7.jpg",
+      "bytes": 230097,
+      "blobSha": "72e23042a2e3cb878c03209530e6da764cb0c28d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-8.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-8.jpg",
+      "bytes": 209619,
+      "blobSha": "4f7f20d33b8230327f0ecf9e36caec9c61b9885c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-9.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-9.jpg",
+      "bytes": 171056,
+      "blobSha": "b4c29e367825f8d85c236437c6e7f75f7433ebe0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-1.jpg": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-1.jpg",
+      "bytes": 161630,
+      "blobSha": "38ddf6e35ad462dd70e70dc5a84bf76a9dbf5e2b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-2.jpg": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-2.jpg",
+      "bytes": 145239,
+      "blobSha": "5fb6a24632d6b19909d1801ccfefff875111b061",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-3-gif.gif": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-3-gif.gif",
+      "bytes": 10104857,
+      "blobSha": "a53f55f5b5cd30a1e9731c21421e979fe849c1b3",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-4.jpg": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-4.jpg",
+      "bytes": 70930,
+      "blobSha": "617fd46a2c5c8d47f487c7278789ef32e5e8ff9a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-5-gif.gif": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-5-gif.gif",
+      "bytes": 9631960,
+      "blobSha": "8e7617a2b6458a41f949032411c71cba53c0eadf",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-6-gif.gif": {
+      "path": "assets/stories/238/238-acueducto-maldito-frame-6-gif.gif",
+      "bytes": 7511666,
+      "blobSha": "b7843f43a3c022b0549d6a09b3b27e3690e6cdf2",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
+      "checkedAt": "2026-12-06T02:04:27.332089+00:00",
       "source": "mirror"
     }
   },
