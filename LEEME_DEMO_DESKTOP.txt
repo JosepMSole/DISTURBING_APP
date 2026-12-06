@@ -1,0 +1,37 @@
+DISTURBING STORIES APP · DEMO VERSIÓN HORIZONTAL (DESKTOP)
+==========================================================
+
+ARCHIVOS
+  desktop-demo.html  → copia exacta de index.html + 2 líneas que cargan la capa desktop
+  desktop.css        → toda la maquetación horizontal (solo actúa bajo html.ds-desk)
+  desktop.js         → activa el modo desktop, marca la sección activa en la barra
+                       lateral y abre la playlist del Player como columna
+
+CÓMO PROBARLO
+  1. Copia los 3 archivos en la RAÍZ de la carpeta DISTURBING_APP
+     (junto a index.html, app.js y styles.css). No se modifica nada existente.
+  2. Sírvela en local como haces normalmente (Live Server de VS Code, o en una
+     terminal dentro de la carpeta:  python -m http.server 8000 ).
+  3. Abre:  http://localhost:8000/desktop-demo.html
+
+CUÁNDO SE ACTIVA
+  Automático con ventana de 1100 px de ancho o más y en horizontal.
+  Si estrechas la ventana, vuelve la versión móvil tal cual está hoy.
+  Forzar desktop:     desktop-demo.html?desktop=1
+  Forzar móvil:       desktop-demo.html?desktop=0
+
+SI NO VES LOS CAMBIOS
+  El service worker de la app guarda caché. Haz recarga forzada
+  (Ctrl+Shift+R / Cmd+Shift+R).
+
+QUÉ INCLUYE LA DEMO
+  · Barra lateral fija (el menú) en lugar de la barra inferior y el botón hamburguesa
+  · Home con hero cinematográfico a todo el ancho y paneles en fila
+  · Todas las Stories: portales en una fila, filtros fijos al hacer scroll,
+    rejilla de portadas adaptable (5 a 8 por fila según la pantalla)
+  · Lectura: cabecera a dos columnas y texto en columna de lectura cómoda (760 px)
+  · Colección: estantería fija a la izquierda y libros a la derecha
+  · Player: consola a la izquierda y playlist siempre visible a la derecha
+  · Sagas a dos columnas, Extras/Games/Mis Stories/Avatares en rejillas amplias
+  · Información, Tutoriales, Random y Timeline: columna centrada ampliada
+  · Efectos hover y scrollbar a juego
