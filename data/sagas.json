@@ -364,8 +364,33 @@
           "storyId": ""
         }
       ]
+    },
+    {
+      "id": "alienzone",
+      "name": "Alien Zone",
+      "synopsis": "¿Hasta dónde llega la voluntad de sobrevivir?",
+      "totalParts": 3,
+      "banner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
+      "listBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20INT.jpg",
+      "detailBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
+      "extraText": "",
+      "extraImage": "",
+      "parts": [
+        {
+          "order": 1,
+          "storyId": "251"
+        },
+        {
+          "order": 2,
+          "storyId": "252"
+        },
+        {
+          "order": 3,
+          "storyId": ""
+        }
+      ]
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T14:43:55.026415+00:00"
+  "updated": "2026-12-06T14:52:55.154242+00:00"
 }
