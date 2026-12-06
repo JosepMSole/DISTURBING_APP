@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:51:02.946198+00:00",
+  "updated": "2026-12-06T16:51:25.846447+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -15289,6 +15289,162 @@
       },
       "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
       "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-5_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-5_orig.jpg",
+      "bytes": 348376,
+      "blobSha": "0630478c6f58387b8be36ee9e57a867cc762fb1d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-6_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-6_orig.jpg",
+      "bytes": 268602,
+      "blobSha": "af549511b1538c7fb4e116e175140b2b346ac45a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-10_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-10_orig.jpg",
+      "bytes": 255700,
+      "blobSha": "6e1623a9671d2b455578827d76ffa34bd9c6bae4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-1_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-1_orig.jpg",
+      "bytes": 270872,
+      "blobSha": "f597be017dd153f8e3b6a7423954c892bc0e6996",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-2_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-2_orig.jpg",
+      "bytes": 267244,
+      "blobSha": "68ce358fac8ff35c7cf77d8c527931f9d6663441",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-3_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-3_orig.jpg",
+      "bytes": 251395,
+      "blobSha": "c75f630e2f8e2fab6dadeec27ed75fc476665474",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-4_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-4_orig.jpg",
+      "bytes": 275990,
+      "blobSha": "b1efafc2fdb2140f49f01316493bdaec7ae31b48",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-5_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-5_orig.jpg",
+      "bytes": 292340,
+      "blobSha": "11fa157906ccb29a11a0ff14424970209d2eed4e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-6_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-6_orig.jpg",
+      "bytes": 299837,
+      "blobSha": "a3e7ba2a5a1fa59a5a30552cf2b3b5d83262dd23",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-7_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-7_orig.jpg",
+      "bytes": 226380,
+      "blobSha": "afee8eb958b9bab8e82a1499e0f8cdf79f75bc09",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-8_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-8_orig.jpg",
+      "bytes": 155963,
+      "blobSha": "d1b6f65c079a3e6ee68c989e0e3bd1266426fa0c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/084-azel-frame-9_orig.jpg": {
+      "path": "assets/stories/084/084-azel-frame-9_orig.jpg",
+      "bytes": 185539,
+      "blobSha": "476c01da28a0f5650aa65db51a9890d83053428d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "084"
+      },
+      "mirroredAt": "2026-12-06T16:51:25.846447+00:00",
+      "checkedAt": "2026-12-06T16:51:25.846447+00:00",
       "source": "mirror"
     }
   },
