@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:04:53.603968+00:00",
+  "updated": "2026-12-06T17:05:18.678835+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -20749,6 +20749,71 @@
       },
       "mirroredAt": "2026-12-06T17:04:53.603968+00:00",
       "checkedAt": "2026-12-06T17:04:53.603968+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-5_orig.jpg": {
+      "path": "assets/stories/014/selena-5_orig.jpg",
+      "bytes": 182625,
+      "blobSha": "87eee9422e5fc40b51ab4a9ea90779477ea0aa4b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
+      "checkedAt": "2026-12-06T17:05:18.678835+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-6_orig.jpg": {
+      "path": "assets/stories/014/selena-6_orig.jpg",
+      "bytes": 210322,
+      "blobSha": "a3465f343ddef5880ba5136374db66480a28be17",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
+      "checkedAt": "2026-12-06T17:05:18.678835+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1_orig.jpg": {
+      "path": "assets/stories/152/ultimo-marciano-1_orig.jpg",
+      "bytes": 165660,
+      "blobSha": "3d31ca99fac557468e98da05987175cf1bcabee1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
+      "checkedAt": "2026-12-06T17:05:18.678835+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-2_orig.jpg": {
+      "path": "assets/stories/152/ultimo-marciano-2_orig.jpg",
+      "bytes": 190629,
+      "blobSha": "6ebdd4476631160b31114fd62726a6d1f99673e0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
+      "checkedAt": "2026-12-06T17:05:18.678835+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/viktorrelato-6_orig.jpg": {
+      "path": "assets/stories/005/viktorrelato-6_orig.jpg",
+      "bytes": 43173,
+      "blobSha": "135802da294f5c8c1eb75f65a7f56504047ede0c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "005"
+      },
+      "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
+      "checkedAt": "2026-12-06T17:05:18.678835+00:00",
       "source": "mirror"
     }
   },
