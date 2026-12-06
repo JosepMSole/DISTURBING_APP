@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:02:34.945413+00:00",
+  "updated": "2026-12-06T17:02:55.801694+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -19813,6 +19813,162 @@
       },
       "mirroredAt": "2026-12-06T17:02:34.945413+00:00",
       "checkedAt": "2026-12-06T17:02:34.945413+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-3_orig.jpg": {
+      "path": "assets/stories/036/coleccion-3_orig.jpg",
+      "bytes": 146588,
+      "blobSha": "eac26ad0a097cc65e121d6c29592d41f07a72b01",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "036"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-4_orig.jpg": {
+      "path": "assets/stories/036/coleccion-4_orig.jpg",
+      "bytes": 272589,
+      "blobSha": "ffc30a84bd2d02cf69bf1d7c2fb5a971f561fc1f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "036"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/confesion-1_orig.jpg": {
+      "path": "assets/stories/018/confesion-1_orig.jpg",
+      "bytes": 120494,
+      "blobSha": "482752abc254c611785524cb8e055bba75d45911",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "018"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/confesion-2_orig.jpg": {
+      "path": "assets/stories/018/confesion-2_orig.jpg",
+      "bytes": 108518,
+      "blobSha": "6c6fe8a4d340bf6ce1a77ae81fb1619c1de9d6fa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "018"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/confesion-3_1_orig.jpg": {
+      "path": "assets/stories/018/confesion-3_1_orig.jpg",
+      "bytes": 108818,
+      "blobSha": "1e9febbf07d347d631c74cd23a6ce56047f7f80c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "018"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/confesion-4_1_orig.jpg": {
+      "path": "assets/stories/018/confesion-4_1_orig.jpg",
+      "bytes": 125393,
+      "blobSha": "7a4993456623f662f689121cf68f478d36d99ecc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "018"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits-trailer1-poster2-finalista_1.jpg": {
+      "path": "assets/stories/004/darklimits-trailer1-poster2-finalista_1-2.jpg",
+      "bytes": 95773,
+      "blobSha": "210bbae754358bf40f7b96601e1fff617b475ec6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "004"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dissonant-christmas-ais-1_orig.jpg": {
+      "path": "assets/stories/010/dissonant-christmas-ais-1_orig.jpg",
+      "bytes": 47284,
+      "blobSha": "a5dd4f709af0477447341efb302c68f334ba9ec3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "010"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dissonant-christmas-ais-2_orig.jpg": {
+      "path": "assets/stories/010/dissonant-christmas-ais-2_orig.jpg",
+      "bytes": 48242,
+      "blobSha": "2a43780966c0059d287907e14f3dd1126d50d970",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "010"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/gato-loopref3-gif_orig.gif": {
+      "path": "assets/stories/211/gato-loopref3-gif_orig.gif",
+      "bytes": 4025614,
+      "blobSha": "9408f8217ced0ce9c6f9b7f39d7d0914811172c1",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-alex-sq_orig.jpg": {
+      "path": "assets/stories/131/hl-alex-sq_orig.jpg",
+      "bytes": 231759,
+      "blobSha": "7af35360d18aa0aa2adb5750958fcfd8b2706836",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-bob-sq2_orig.jpg": {
+      "path": "assets/stories/131/hl-bob-sq2_orig.jpg",
+      "bytes": 267706,
+      "blobSha": "50076e57325735125661cf73f96366f1c2df4a63",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T17:02:55.801694+00:00",
+      "checkedAt": "2026-12-06T17:02:55.801694+00:00",
       "source": "mirror"
     }
   },
