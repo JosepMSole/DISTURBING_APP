@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:01:08.263894+00:00",
+  "updated": "2026-12-06T02:01:28.333399+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -6553,6 +6553,162 @@
       },
       "mirroredAt": "2026-12-06T02:01:08.263894+00:00",
       "checkedAt": "2026-12-06T02:01:08.263894+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-3.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-3.jpg",
+      "bytes": 55974,
+      "blobSha": "18cf3e4b05238301a3b63a584f60d1a170667e62",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-4.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-4.jpg",
+      "bytes": 47539,
+      "blobSha": "1e76738426f37ccaf2782c0aa7f1f4007cad0d38",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-5.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-5.jpg",
+      "bytes": 63920,
+      "blobSha": "372c4dae1098253367280559f45960969bef50a1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-6.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-6.jpg",
+      "bytes": 54953,
+      "blobSha": "c2ce12a12aa84f8435a1010b43042698c3598bc1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-7-gif.gif": {
+      "path": "assets/stories/168/168-jason-gideon-frame-7-gif.gif",
+      "bytes": 7755995,
+      "blobSha": "9538fcadc0a267fa6dea7f8f8961fd3157970f38",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-8.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-8.jpg",
+      "bytes": 87066,
+      "blobSha": "9e5db8a7344ea45f182b932169b2e259b171c04b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-8_orig.jpg": {
+      "path": "assets/avatar/media/168-jason-gideon-frame-8_orig.jpg",
+      "bytes": 130146,
+      "blobSha": "d67caea15844a546e21e3de1f426ea780f998b95",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-9.jpg": {
+      "path": "assets/stories/168/168-jason-gideon-frame-9.jpg",
+      "bytes": 82429,
+      "blobSha": "5411bb0db83090af66f70cab1c5047a7d403c9da",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-gif-1_orig.gif": {
+      "path": "assets/stories/168/168-jason-gideon-gif-1_orig.gif",
+      "bytes": 4483765,
+      "blobSha": "8a5d648a7e26cb1b1432052f62adb5b5e249adff",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-1.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-1.jpg",
+      "bytes": 143776,
+      "blobSha": "246c1098480a4dda8eedbfceed899e06a27f6b8f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-10.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-10.jpg",
+      "bytes": 229108,
+      "blobSha": "6d31badec62d6b8a6c5f253368fc36906ca62ca6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-2.jpg": {
+      "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-2.jpg",
+      "bytes": 213808,
+      "blobSha": "42f7150dde8427b4a521989d709af9d8a764b1de",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "169"
+      },
+      "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
+      "checkedAt": "2026-12-06T02:01:28.333399+00:00",
       "source": "mirror"
     }
   },
