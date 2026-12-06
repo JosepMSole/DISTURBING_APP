@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:59:00.928865+00:00",
+  "updated": "2026-12-06T16:59:26.504014+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -18409,6 +18409,162 @@
       },
       "mirroredAt": "2026-12-06T16:59:00.928865+00:00",
       "checkedAt": "2026-12-06T16:59:00.928865+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-4_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-4_orig.jpg",
+      "bytes": 123411,
+      "blobSha": "ae14d9ffb9c81392f01a661674e9602d93e038fc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-5_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-5_orig.jpg",
+      "bytes": 132672,
+      "blobSha": "adc9401d63b91dc5faed809936a7b1b595b4a264",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-6_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-6_orig.jpg",
+      "bytes": 100977,
+      "blobSha": "5b27c22955c425daaa78d0df01be3c2a503f1ad9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-7_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-7_orig.jpg",
+      "bytes": 193440,
+      "blobSha": "5eb5db5faf0563ab57c83a97f44c5afe01dfe2ee",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-8_orig.jpg": {
+      "path": "assets/stories/215/215-skincare-frame-8_orig.jpg",
+      "bytes": 145911,
+      "blobSha": "05005b2a077ff8d6563dcdb1e3e8a9c6efc54de0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "215"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-10_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-10_orig.jpg",
+      "bytes": 137966,
+      "blobSha": "533f969a86f18c53fe4fa905d1341a21a7079d52",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-1_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-1_orig.jpg",
+      "bytes": 244038,
+      "blobSha": "c5151890f488bb7c7808e39376e9e85686a4fdc8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-2_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-2_orig.jpg",
+      "bytes": 121475,
+      "blobSha": "eae3d830a2c5075f6c80d5ad6cf0d392169799c4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-3_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-3_orig.jpg",
+      "bytes": 170266,
+      "blobSha": "5cc3b424df69730964d65f9ca940a3709313d028",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-4_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-4_orig.jpg",
+      "bytes": 134657,
+      "blobSha": "ab67749ecbf8ab32ce178920f5e951b1dff4704f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-5_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-5_orig.jpg",
+      "bytes": 256431,
+      "blobSha": "f103dd2aa41dd51b2cd0ad4dc53e58378817ed4b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-6_orig.jpg": {
+      "path": "assets/stories/237/237-la-ultima-discusion-frame-6_orig.jpg",
+      "bytes": 149535,
+      "blobSha": "ef41dca1d13c38716b5168d0e465f1521e0418dd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "237"
+      },
+      "mirroredAt": "2026-12-06T16:59:26.504014+00:00",
+      "checkedAt": "2026-12-06T16:59:26.504014+00:00",
       "source": "mirror"
     }
   },
