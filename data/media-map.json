@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:04:27.332089+00:00",
+  "updated": "2026-12-06T02:05:02.803070+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -7957,6 +7957,162 @@
       },
       "mirroredAt": "2026-12-06T02:04:27.332089+00:00",
       "checkedAt": "2026-12-06T02:04:27.332089+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/24.jpg": {
+      "path": "assets/stories/211/24.jpg",
+      "bytes": 92825,
+      "blobSha": "b07b5e52352c00cc0ea0e6a6ee26b82515b5a81d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-1.jpg": {
+      "path": "assets/stories/240/240-las-sillas-frame-1.jpg",
+      "bytes": 432561,
+      "blobSha": "00630f4ded7dc75a52bffb504f90820cc597c062",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "240"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-2.jpg": {
+      "path": "assets/stories/240/240-las-sillas-frame-2.jpg",
+      "bytes": 347850,
+      "blobSha": "764e1df6c661972bc9995652f2e48401d9c42f43",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "240"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-3.jpg": {
+      "path": "assets/stories/240/240-las-sillas-frame-3.jpg",
+      "bytes": 296729,
+      "blobSha": "dc81c46426bc6abd20aa29ce63ecced0c88eadb2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "240"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-4.jpg": {
+      "path": "assets/stories/240/240-las-sillas-frame-4.jpg",
+      "bytes": 189994,
+      "blobSha": "1565fc7ebab55c5f7f8e828062c23b6a3aac1251",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "240"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-1.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-1.jpg",
+      "bytes": 188468,
+      "blobSha": "142c5bb60be6db2fc480acacdbcb37b31167aee3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-2.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-2.jpg",
+      "bytes": 215850,
+      "blobSha": "e3d617db9266bb02e23401f3d4205c8c64e680fe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-3.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-3.jpg",
+      "bytes": 224081,
+      "blobSha": "bb564c9c9a10274fec9a7c5c7eb1a5608f024bea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-4.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-4.jpg",
+      "bytes": 239383,
+      "blobSha": "cc33086540e478b67a96a74dc83dd81ab1556bca",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-5.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-5.jpg",
+      "bytes": 243663,
+      "blobSha": "6ddce0013296f668a40b0fac1b5df55534b42230",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-6.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-6.jpg",
+      "bytes": 249065,
+      "blobSha": "4a11a5ee0ddba0d1c0c04c59bfe4ddfaf683f256",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-7.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-7.jpg",
+      "bytes": 204426,
+      "blobSha": "3d2739f93ea57e548b4d61c3d23fef984fdb266c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:05:02.803070+00:00",
+      "checkedAt": "2026-12-06T02:05:02.803070+00:00",
       "source": "mirror"
     }
   },
