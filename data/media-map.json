@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:09:26.019232+00:00",
+  "updated": "2026-12-06T02:09:47.021129+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9985,6 +9985,162 @@
       },
       "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
       "checkedAt": "2026-12-06T02:09:26.019232+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-04-disturbing-timeline-1-v3_orig.jpg": {
+      "path": "assets/extras/extra-04-disturbing-timeline-1-v3_orig.jpg",
+      "bytes": 204628,
+      "blobSha": "6be79081dfad645fa52486dae2ed1b049b8361c6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "extras"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-05-distorsion-coda-v4_orig.jpg": {
+      "path": "assets/stories/026/extra-05-distorsion-coda-v4_orig.jpg",
+      "bytes": 129930,
+      "blobSha": "b57eba7e969c530719bc1362fb545eab4247cf10",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1.gif": {
+      "path": "assets/stories/049/far-far-west-gif-1.gif",
+      "bytes": 3842379,
+      "blobSha": "3302da49e409dcedd8700cf7ebb3681bba210483",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "049"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1_orig.gif": {
+      "path": "assets/player/images/far-far-west-gif-1_orig.gif",
+      "bytes": 3842379,
+      "blobSha": "3302da49e409dcedd8700cf7ebb3681bba210483",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2.gif": {
+      "path": "assets/stories/049/far-far-west-gif-2.gif",
+      "bytes": 2112293,
+      "blobSha": "3fc4962092e5cfcd257dcfe87bfa0dea4cdc022a",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "049"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2_orig.gif": {
+      "path": "assets/player/images/far-far-west-gif-2_orig.gif",
+      "bytes": 2112293,
+      "blobSha": "3fc4962092e5cfcd257dcfe87bfa0dea4cdc022a",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/fin_orig.png": {
+      "path": "assets/stories/026/fin_orig.png",
+      "bytes": 40407,
+      "blobSha": "a24ed5271d12033772ea345bc9f7325b72748e94",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/frase-1-bk_orig.jpg": {
+      "path": "assets/stories/033/frase-1-bk_orig.jpg",
+      "bytes": 37046,
+      "blobSha": "7ce2503c9c164d4841dfe13a0bbecef2cc4f2e1f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/frase-2-bk_orig.jpg": {
+      "path": "assets/stories/033/frase-2-bk_orig.jpg",
+      "bytes": 101733,
+      "blobSha": "c85cf524884b188bb349d0ff1d2602e61efe8630",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/gato-loopref3-gif.gif": {
+      "path": "assets/stories/211/gato-loopref3-gif.gif",
+      "bytes": 4025614,
+      "blobSha": "9408f8217ced0ce9c6f9b7f39d7d0914811172c1",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/generic-webserie_orig.jpg": {
+      "path": "assets/stories/069/generic-webserie_orig.jpg",
+      "bytes": 178399,
+      "blobSha": "8766ecf9b7fd275f722c54ba6d793448c8cc47a6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "069"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-1_1.jpg": {
+      "path": "assets/stories/012/icarus-1_1.jpg",
+      "bytes": 137483,
+      "blobSha": "a62de35a8fddf106172ab3242dda2a2930b7864e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "012"
+      },
+      "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
+      "checkedAt": "2026-12-06T02:09:47.021129+00:00",
       "source": "mirror"
     }
   },
