@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:12:53.905341+00:00",
+  "updated": "2026-12-06T02:13:13.691524+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11233,6 +11233,162 @@
       },
       "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
       "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/bz-all-symbols-03-piscis.png?1779579195": {
+      "path": "assets/stories/277/bz-all-symbols-03-piscis.png",
+      "bytes": 65918,
+      "blobSha": "bf7c093fbf3ff5e998a5167d94e5f78b1abcde2e",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/continuara.png?1791764409": {
+      "path": "assets/stories/287/continuara.png",
+      "bytes": 54407,
+      "blobSha": "60a32149d689b1506e3cdbd74db47aa2e014aac7",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dark-limits-momento-cero-gif-3.gif?1742572887": {
+      "path": "assets/stories/004/dark-limits-momento-cero-gif-3.gif",
+      "bytes": 18272474,
+      "blobSha": "b0e937ad0881570182941145daffddc299e8f5ed",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "004"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/darklimitspuzzles-cartridge-2_1.png?1769739797": {
+      "path": "assets/stories/023/darklimitspuzzles-cartridge-2_1.png",
+      "bytes": 375095,
+      "blobSha": "7a22bdd08578cf9a5e5cabee300e13600a8bd238",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dominus-doloris-1.jpg?1781280403": {
+      "path": "assets/stories/180/dominus-doloris-1.jpg",
+      "bytes": 42968,
+      "blobSha": "c0511ae024535fa2825b055c9067fa061633ef7f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/el-legado-de-gideon-3_4.jpg?1760317493": {
+      "path": "assets/stories/168/el-legado-de-gideon-3_4.jpg",
+      "bytes": 24078,
+      "blobSha": "fd3a4fd8d1347fa26b3a6c00b4cf5a578bc8c4f6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/expediente-tarraco-5.jpg?1781280826": {
+      "path": "assets/stories/209/expediente-tarraco-5.jpg",
+      "bytes": 35235,
+      "blobSha": "5e1d88c4d7ef4a1479bd192c01293e70766af434",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "209"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/extra-reinsertada-amalgam-evolve-v1.jpg?1792858431": {
+      "path": "assets/stories/270/extra-reinsertada-amalgam-evolve-v1.jpg",
+      "bytes": 253951,
+      "blobSha": "6c1ce78143c30c9aaeaf3777fe0e45a0b621f660",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "270"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/game-05-fechorias-navidenas.png?1795963451": {
+      "path": "assets/stories/081/game-05-fechorias-navidenas.png",
+      "bytes": 422423,
+      "blobSha": "a71e5bb8b42eaf4c2abcfd87894c3ae4aafa3371",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/la-vida-de-azel-4.jpg?1781281345": {
+      "path": "assets/stories/105/la-vida-de-azel-4.jpg",
+      "bytes": 19158,
+      "blobSha": "3a2a2958811062e3db5e7effca91ee04c071d36a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/la-vida-de-azel-4_3.jpg?1760319661": {
+      "path": "assets/stories/156/la-vida-de-azel-4_3.jpg",
+      "bytes": 21174,
+      "blobSha": "56b34d770aa403260c834c92241cc52cb927cd53",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "156"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/last-martian-loop-1.gif?1739217170": {
+      "path": "assets/stories/152/last-martian-loop-1.gif",
+      "bytes": 9790615,
+      "blobSha": "d588c26bbdc6a88181a484b6f98a4554a77e4ab5",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
+      "checkedAt": "2026-12-06T02:13:13.691524+00:00",
       "source": "mirror"
     }
   },
