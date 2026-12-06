@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T13:07:46.245086+00:00",
+  "updated": "2026-12-06T13:09:43.088467+00:00",
   "stories": [
     {
       "id": "074",
@@ -158,6 +158,31 @@
       ],
       "contentRelations": [],
       "readTime": 12
+    },
+    {
+      "id": "181",
+      "title": "Más Allá de Gideon",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/181/poster.jpg",
+      "featuredImage": "assets/stories/181/181-mas-alla-de-gideon-frame-3.jpg",
+      "data": "./data/stories/181.json",
+      "source": "https://www.disturbingstories.com/181.html",
+      "protected": true,
+      "book": "06",
+      "year": "2054",
+      "categories": [
+        "Ciencia Ficción",
+        "Oscuras"
+      ],
+      "synopsis": "El legado de Gideon Cross sigue inspirando a quienes todavía se atreven a desafiar a un sistema injusto…",
+      "tabLabels": [
+        "LEER",
+        "TEASER"
+      ],
+      "features": [],
+      "contentRelations": [],
+      "readTime": 15
     },
     {
       "id": "081",
