@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:07:29.077622+00:00",
+  "updated": "2026-12-06T02:07:49.682789+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9205,6 +9205,162 @@
       },
       "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
       "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-2.jpg": {
+      "path": "assets/stories/040/bolo-charanga-2.jpg",
+      "bytes": 164001,
+      "blobSha": "76305247af23548fac7734a03f5d31a975426789",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-3.jpg": {
+      "path": "assets/stories/040/bolo-charanga-3.jpg",
+      "bytes": 124355,
+      "blobSha": "bc10b17fc8acc1433266ac5ef11291da4b6451d4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4.jpg": {
+      "path": "assets/stories/040/bolo-charanga-4.jpg",
+      "bytes": 83474,
+      "blobSha": "e4753622a097b12405b254291e2210ea0482df04",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-1-wideimage1_orig.jpg": {
+      "path": "assets/avatar/media/book-1-wideimage1_orig.jpg",
+      "bytes": 262244,
+      "blobSha": "72bee385fbd4ed4e0b6f3ee6a15c1cae620f3220",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-2-wideimage1_orig.jpg": {
+      "path": "assets/avatar/media/book-2-wideimage1_orig.jpg",
+      "bytes": 242166,
+      "blobSha": "102040f2233427a60f6203986690f751634da259",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-3-wideimage1_orig.jpg": {
+      "path": "assets/avatar/media/book-3-wideimage1_orig.jpg",
+      "bytes": 135630,
+      "blobSha": "189ebfba7c2a6a665b76a3a249aeba46cfa9cb87",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-4-wideimage1_orig.jpg": {
+      "path": "assets/avatar/media/book-4-wideimage1_orig.jpg",
+      "bytes": 216991,
+      "blobSha": "b9c009f919f398f8529b10daa11d532eed403425",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-5-wideimage1_orig.jpg": {
+      "path": "assets/avatar/media/book-5-wideimage1_orig.jpg",
+      "bytes": 273391,
+      "blobSha": "031dc7d578c19111d04a3ae69148a83e06888dcb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/brain-projector-a.jpg": {
+      "path": "assets/stories/020/brain-projector-a.jpg",
+      "bytes": 73822,
+      "blobSha": "5de5f26a4e81599925071c6186598579f7ad67db",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-11-may-2026-02-03-13.png": {
+      "path": "assets/stories/211/chatgpt-image-11-may-2026-02-03-13.png",
+      "bytes": 420528,
+      "blobSha": "61f7b4fdaeee61901b9533d0dd837c58e50baedc",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-13-sept-2026-00-51-08_3.png": {
+      "path": "assets/player/images/chatgpt-image-13-sept-2026-00-51-08_3.png",
+      "bytes": 1187999,
+      "blobSha": "d56a159c38fc28ea30dd4b79ccbb662f22ffcb25",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-13-sept-2026-00-54-13_orig.png": {
+      "path": "assets/player/images/chatgpt-image-13-sept-2026-00-54-13_orig.png",
+      "bytes": 1393925,
+      "blobSha": "611584ea20230d8f6b601df5cc252bd814aa9279",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T02:07:49.682789+00:00",
+      "checkedAt": "2026-12-06T02:07:49.682789+00:00",
       "source": "mirror"
     }
   },
