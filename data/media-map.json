@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:08:35.711102+00:00",
+  "updated": "2026-12-06T02:09:06.653205+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9673,6 +9673,162 @@
       },
       "mirroredAt": "2026-12-06T02:08:35.711102+00:00",
       "checkedAt": "2026-12-06T02:08:35.711102+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dissonant-christmas-ais-2.jpg": {
+      "path": "assets/stories/010/dissonant-christmas-ais-2.jpg",
+      "bytes": 48242,
+      "blobSha": "2a43780966c0059d287907e14f3dd1126d50d970",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "010"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/accedeaqui-distorsioncoda-2.jpg?1781217212": {
+      "path": "assets/stories/026/accedeaqui-distorsioncoda-2.jpg",
+      "bytes": 26615,
+      "blobSha": "2aa8219f786e8799c0fc6039e252dac8076a4e32",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/banner-tff-12.jpg?1741804834": {
+      "path": "assets/stories/151/banner-tff-12.jpg",
+      "bytes": 17043,
+      "blobSha": "9bb790a32274dd1a8329590f818170e508622f85",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/black-zodiak-2.jpg?1759585373": {
+      "path": "assets/stories/275/black-zodiak-2.jpg",
+      "bytes": 48587,
+      "blobSha": "173c6d4298d2168bc565739bb2891159ecfa3cda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/black-zodiak-2_3.jpg": {
+      "path": "assets/stories/277/black-zodiak-2_3.jpg",
+      "bytes": 48587,
+      "blobSha": "173c6d4298d2168bc565739bb2891159ecfa3cda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "277"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/book-4-final-saga-delta-files-v4.jpg?1769720438": {
+      "path": "assets/stories/017/book-4-final-saga-delta-files-v4.jpg",
+      "bytes": 106581,
+      "blobSha": "2b5370fb79254dfe3c8b9b308b4abb1ffdc1df63",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "017"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/bz-all-symbols-01-capricornio.png?1759585110": {
+      "path": "assets/stories/275/bz-all-symbols-01-capricornio.png",
+      "bytes": 47502,
+      "blobSha": "51de93e4e8db75441d16e19dd989354632e1fcb3",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/darklimits-trailer1-poster2-finalista_1.jpg": {
+      "path": "assets/stories/004/darklimits-trailer1-poster2-finalista_1.jpg",
+      "bytes": 18739,
+      "blobSha": "c75c4f799cc76eccf1e2cf96ed1522a5745b1370",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "004"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/detective-mcsuzan-2.jpg?1781283589": {
+      "path": "assets/stories/174/detective-mcsuzan-2.jpg",
+      "bytes": 27829,
+      "blobSha": "b65752b6b20ce534234eb6a830e357b0dea8c83e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2.jpg?1760267157": {
+      "path": "assets/stories/007/distorsion-2.jpg",
+      "bytes": 28341,
+      "blobSha": "d5816aac835e5582d06c67fe8c7ec175d1d49060",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "007"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-full-saga-v0-temp-1.jpg?1760267151": {
+      "path": "assets/stories/007/distorsion-full-saga-v0-temp-1.jpg",
+      "bytes": 70411,
+      "blobSha": "d07930dd6a5db3763177e4ae7d1090a5c3d64088",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "007"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/disturbing-stories-distorsion-webserie-2010-13.jpg?1748958787": {
+      "path": "assets/stories/069/disturbing-stories-distorsion-webserie-2010-13.jpg",
+      "bytes": 57253,
+      "blobSha": "cc98969b3c28dbc64f3153f42d219dd95abbe655",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "069"
+      },
+      "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
+      "checkedAt": "2026-12-06T02:09:06.653205+00:00",
       "source": "mirror"
     }
   },
