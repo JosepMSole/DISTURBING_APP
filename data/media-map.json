@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:13:52.487742+00:00",
+  "updated": "2026-12-06T02:14:12.666387+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11545,6 +11545,162 @@
       },
       "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
       "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-4.jpg": {
+      "path": "assets/stories/014/selena-4.jpg",
+      "bytes": 108749,
+      "blobSha": "cb6b442018585fb8814efa32adac36ddb8538427",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-5.jpg": {
+      "path": "assets/stories/014/selena-5.jpg",
+      "bytes": 182625,
+      "blobSha": "87eee9422e5fc40b51ab4a9ea90779477ea0aa4b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-6.jpg": {
+      "path": "assets/stories/014/selena-6.jpg",
+      "bytes": 210322,
+      "blobSha": "a3465f343ddef5880ba5136374db66480a28be17",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/the-delta-files-2_1.jpg": {
+      "path": "assets/stories/159/the-delta-files-2_1.jpg",
+      "bytes": 128696,
+      "blobSha": "8a099f096997be5874dae053316d5cfb855e4628",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/the-delta-files-2_orig.jpg": {
+      "path": "assets/stories/009/the-delta-files-2_orig.jpg",
+      "bytes": 128696,
+      "blobSha": "8a099f096997be5874dae053316d5cfb855e4628",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/tombwalker-1_orig.jpg": {
+      "path": "assets/stories/178/tombwalker-1_orig.jpg",
+      "bytes": 188088,
+      "blobSha": "7a5c476986c12d9d8e49571db93b8e650bb254ad",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/trilogia-del-coleccionista_orig.jpg": {
+      "path": "assets/stories/136/trilogia-del-coleccionista_orig.jpg",
+      "bytes": 146407,
+      "blobSha": "74980e934142f7c4dfc6857df3dbac27d352bcba",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "136"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1.jpg": {
+      "path": "assets/stories/152/ultimo-marciano-1.jpg",
+      "bytes": 113599,
+      "blobSha": "71b471438ab541019451e599cd6469273e5ca32a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-2.jpg": {
+      "path": "assets/stories/152/ultimo-marciano-2.jpg",
+      "bytes": 118399,
+      "blobSha": "ba548854926e7493ec30502656481b24f1ffcae4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/una-historia-de-hermanos-1_orig.jpg": {
+      "path": "assets/stories/028/una-historia-de-hermanos-1_orig.jpg",
+      "bytes": 119357,
+      "blobSha": "f8e91898c07c82af8fcc3ad7819c002d6f5cc71a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/web-stjordi-turisme_orig.jpg": {
+      "path": "assets/stories/162/web-stjordi-turisme_orig.jpg",
+      "bytes": 68977,
+      "blobSha": "e71bf3720ba1335c83d4232544abf4df4e72a32d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/zenito99_orig.jpg": {
+      "path": "assets/stories/178/zenito99_orig.jpg",
+      "bytes": 243006,
+      "blobSha": "140238d1af6a0db3d7e87d5f4d0d2942acecc515",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
+      "checkedAt": "2026-12-06T02:14:12.666387+00:00",
       "source": "mirror"
     }
   },
