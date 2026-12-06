@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:38:36.373222+00:00",
+  "updated": "2026-12-06T01:38:55.860818+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -1561,6 +1561,162 @@
       },
       "mirroredAt": "2026-12-06T01:38:36.373222+00:00",
       "checkedAt": "2026-12-06T01:38:36.373222+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-6b.jpg": {
+      "path": "assets/stories/007/007-infection-frame-6b.jpg",
+      "bytes": 79622,
+      "blobSha": "87790f9d8da7231131f2819676d3d0ba9ebd1c77",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "007"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-01.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-01.jpg",
+      "bytes": 171749,
+      "blobSha": "0ee775018e40db7b2e3b25d4514227030562fb11",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-02.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-02.jpg",
+      "bytes": 197110,
+      "blobSha": "e1beeb0d869619ddb9b028dceeb8246dd8d27e82",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-03.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-03.jpg",
+      "bytes": 147624,
+      "blobSha": "b13177bf0dde510f7d0d400009053f0fef8add32",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-04.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-04.jpg",
+      "bytes": 188779,
+      "blobSha": "422164a780b5366cdaf78ef0489517305d58381f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-05.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-05.jpg",
+      "bytes": 181234,
+      "blobSha": "bbcf109a913175cebeb0ec498440edefff1448c7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-06.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-06.jpg",
+      "bytes": 142655,
+      "blobSha": "340079aa3ec1fe3064acda08bcfa19c8af66396b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-07.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-07.jpg",
+      "bytes": 161615,
+      "blobSha": "dc4aa032d2a197781cb078490fbd1526323c7a8c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-08.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-08.jpg",
+      "bytes": 227451,
+      "blobSha": "942e6bbb1b111f164718f59aa52dbdb31c1d805f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-09.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-09.jpg",
+      "bytes": 174518,
+      "blobSha": "4c2541b6e1f55feb9f19d5286b727e25beca8075",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-10.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-10.jpg",
+      "bytes": 132120,
+      "blobSha": "b3d2a8205123e4a67dbefb5741eceb0ecbac876e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-1.jpg": {
+      "path": "assets/stories/009/009-frame-1.jpg",
+      "bytes": 87977,
+      "blobSha": "046e74cb06b4ab9e09e5196aad3e5666b8922183",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T01:38:55.860818+00:00",
+      "checkedAt": "2026-12-06T01:38:55.860818+00:00",
       "source": "mirror"
     }
   },
