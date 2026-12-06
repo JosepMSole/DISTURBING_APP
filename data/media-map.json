@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:03:19.005011+00:00",
+  "updated": "2026-12-06T17:03:43.383611+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -20125,6 +20125,162 @@
       },
       "mirroredAt": "2026-12-06T17:03:19.005011+00:00",
       "checkedAt": "2026-12-06T17:03:19.005011+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-2b_orig.jpg": {
+      "path": "assets/stories/158/interno-2b_orig.jpg",
+      "bytes": 130647,
+      "blobSha": "8dfc42ac9b0de1ccef503a026e07c7fb550bb328",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-4_orig.jpg": {
+      "path": "assets/stories/158/interno-4_orig.jpg",
+      "bytes": 201237,
+      "blobSha": "43d661745b72c081c23927c47adc8ffaca80d3d8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/josep-maria-sol-a-digital-illustration-shoot-from-a-below-camera-angle-about-a-po-https-cdn-imagine-art-processed-ba5ba112-3ebc-46f2-a3a9-1c9e409-ezgif-com-video-to-gif-converter_orig.gif": {
+      "path": "assets/stories/033/josep-maria-sol-a-digital-illustration-shoot-from-a-below-camera-angle-about-a-po-https-cd-2.gif",
+      "bytes": 5146248,
+      "blobSha": "68bd87d18ef707222021acab9eded93292dc4041",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/josep-maria-sol-a-photo-realistic-shoot-from-the-side-about-a-silhouette-of-a-man-https-cdn-imagine-art-processed-b8895c17-e24f-4d98-82ce-68bbe7d-ezgif-com-video-to-gif-converter_orig.gif": {
+      "path": "assets/stories/033/josep-maria-sol-a-photo-realistic-shoot-from-the-side-about-a-silhouette-of-a-man-https-cd-2.gif",
+      "bytes": 4739252,
+      "blobSha": "c4f0a10540e5892a390e8fca61be2da76d07fcd1",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "033"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-1_orig.jpg": {
+      "path": "assets/stories/151/lost-creature-1_orig.jpg",
+      "bytes": 136937,
+      "blobSha": "0cfec2e787082c30c37e7d8c2115c7f3d3e2d9d4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-2_orig.jpg": {
+      "path": "assets/stories/151/lost-creature-2_orig.jpg",
+      "bytes": 130129,
+      "blobSha": "69720c64396f81a1af829844b5f19f4087320727",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-3_orig.jpg": {
+      "path": "assets/stories/151/lost-creature-3_orig.jpg",
+      "bytes": 88226,
+      "blobSha": "fe891cb713cb4920c33b6c3c9ff8bdee6ba432ab",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-4_orig.jpg": {
+      "path": "assets/stories/151/lost-creature-4_orig.jpg",
+      "bytes": 230255,
+      "blobSha": "249e11357778b47535352ab74a899c463e484a37",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/madmen-gif_orig.gif": {
+      "path": "assets/stories/276/madmen-gif_orig.gif",
+      "bytes": 4857117,
+      "blobSha": "8a96bb9af1608cbe6a8f311c76673e6d7b36e66c",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mcsuzan-classic-trilogy_orig.jpg": {
+      "path": "assets/stories/160/mcsuzan-classic-trilogy_orig.jpg",
+      "bytes": 172001,
+      "blobSha": "4e2fe019c5bc267303306093463818e75db01e0f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-1_orig.jpg": {
+      "path": "assets/stories/151/metanimals-1_orig.jpg",
+      "bytes": 184074,
+      "blobSha": "392e6c46a566c80581e65b109a465fe2c5d72803",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-2-cover-1_orig.jpg": {
+      "path": "assets/stories/151/metanimals-2-cover-1_orig.jpg",
+      "bytes": 223182,
+      "blobSha": "c3ee30c1b20945fa8914ff99c7d4755f44687091",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T17:03:43.383611+00:00",
+      "checkedAt": "2026-12-06T17:03:43.383611+00:00",
       "source": "mirror"
     }
   },
