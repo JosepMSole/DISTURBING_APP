@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:00:46.393834+00:00",
+  "updated": "2026-12-06T17:01:08.734959+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -19033,6 +19033,162 @@
       },
       "mirroredAt": "2026-12-06T17:00:46.393834+00:00",
       "checkedAt": "2026-12-06T17:00:46.393834+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-3_orig.jpg": {
+      "path": "assets/stories/270/270-reinsertada-frame-3_orig.jpg",
+      "bytes": 233192,
+      "blobSha": "be8411424085ad5cb01b760fc130fa3ba050455d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "270"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-4_orig.jpg": {
+      "path": "assets/stories/270/270-reinsertada-frame-4_orig.jpg",
+      "bytes": 147998,
+      "blobSha": "9c19367a7e48421e7a66f3b048dc89ceecf7c252",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "270"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-5_orig.jpg": {
+      "path": "assets/stories/270/270-reinsertada-frame-5_orig.jpg",
+      "bytes": 189687,
+      "blobSha": "fe82f01ad96dcba0a6497a8fccf0485dee0bc9f8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "270"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-6_orig.jpg": {
+      "path": "assets/stories/270/270-reinsertada-frame-6_orig.jpg",
+      "bytes": 231225,
+      "blobSha": "584cbc4d5da3c6d92bc1fcc0fcac6bd29ce355c7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "270"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/274-frame-2_orig.jpg": {
+      "path": "assets/stories/274/274-frame-2_orig.jpg",
+      "bytes": 67647,
+      "blobSha": "59be4a1c4ae0f9b085cc6bd727d453c7ffb9c95d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "274"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/274-frame-3_orig.jpg": {
+      "path": "assets/stories/274/274-frame-3_orig.jpg",
+      "bytes": 125958,
+      "blobSha": "859191342ccd96c4dcc5ab7df75a48d9df612dc8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "274"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/274-frame-4_orig.jpg": {
+      "path": "assets/stories/274/274-frame-4_orig.jpg",
+      "bytes": 118867,
+      "blobSha": "72d5c02fe0bb8274f980dd389dcb7fd769ca8641",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "274"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-1_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-1_orig.jpg",
+      "bytes": 348159,
+      "blobSha": "d9c33f0475816ee8966fe729c1ea528a016d5f37",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-2_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-2_orig.jpg",
+      "bytes": 182775,
+      "blobSha": "0a11ac0323683fe3c135b63137608300c1d7d7e8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-3_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-3_orig.jpg",
+      "bytes": 78078,
+      "blobSha": "d02c8bde0990c4712f7c8d62e315c9fcd35aad10",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-4_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-4_orig.jpg",
+      "bytes": 191770,
+      "blobSha": "4b0359a15a4e0b5145669fd1518706899f8708ac",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/275-enero-1850-frame-5_orig.jpg": {
+      "path": "assets/stories/275/275-enero-1850-frame-5_orig.jpg",
+      "bytes": 208446,
+      "blobSha": "d3d384d95fce2cd65116c4fbcda7063a4e2fcc1d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "275"
+      },
+      "mirroredAt": "2026-12-06T17:01:08.734959+00:00",
+      "checkedAt": "2026-12-06T17:01:08.734959+00:00",
       "source": "mirror"
     }
   },
