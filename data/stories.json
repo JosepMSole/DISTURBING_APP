@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T12:52:52.256936+00:00",
+  "updated": "2026-12-06T13:05:55.956205+00:00",
   "stories": [
     {
       "id": "074",
@@ -107,6 +107,30 @@
       ],
       "contentRelations": [],
       "readTime": 9
+    },
+    {
+      "id": "126",
+      "title": "Patología",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/126/poster.jpg",
+      "featuredImage": "assets/stories/126/pato-blanco-en-el-bosque-sombr-o_orig.png",
+      "data": "./data/stories/126.json",
+      "source": "https://www.disturbingstories.com/126.html",
+      "protected": true,
+      "book": "06",
+      "year": "1565",
+      "categories": [
+        "Oscuras"
+      ],
+      "synopsis": "A veces, un simple pato puede aparecer donde menos debería estar...",
+      "tabLabels": [
+        "LEER",
+        "TEASER"
+      ],
+      "features": [],
+      "contentRelations": [],
+      "readTime": 20
     },
     {
       "id": "081",
