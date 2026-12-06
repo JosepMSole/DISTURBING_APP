@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:02:18.192851+00:00",
+  "updated": "2026-12-06T02:02:38.442903+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -7021,6 +7021,162 @@
       },
       "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
       "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-2-gif.gif": {
+      "path": "assets/stories/178/178-zenito-frame-2-gif.gif",
+      "bytes": 7933317,
+      "blobSha": "72ae6244a6418dddfe300922fd9c0f6a8e48ea50",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-3.jpg": {
+      "path": "assets/stories/178/178-zenito-frame-3.jpg",
+      "bytes": 131735,
+      "blobSha": "db7c65b1996bc84ec79f6540cb067ff0f3fbcefe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-4.jpg": {
+      "path": "assets/stories/178/178-zenito-frame-4.jpg",
+      "bytes": 80655,
+      "blobSha": "1cd912cbe3788b20616ed0bef264e307b6a21d48",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-4_orig.jpg": {
+      "path": "assets/avatar/media/178-zenito-frame-4_orig.jpg",
+      "bytes": 158758,
+      "blobSha": "0db1dd2f619748693d68db81b00e2f9d06e55763",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/18.jpg": {
+      "path": "assets/stories/211/18.jpg",
+      "bytes": 144250,
+      "blobSha": "66174a958c05e423ee2b42ac576fc7c48ecf92cc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-1.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-1.jpg",
+      "bytes": 222721,
+      "blobSha": "e2b5028cb7e3f598db51152c760d02b4f94c0ec5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-2.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-2.jpg",
+      "bytes": 153885,
+      "blobSha": "8ccbc744b2851afafc873fe53ae3b8c1b73cc19d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-3.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-3.jpg",
+      "bytes": 137021,
+      "blobSha": "911d63228192b5df96cf60597857ec90b12826d8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-3_orig.jpg": {
+      "path": "assets/sagas/media/180-dolor-por-caida-frame-3_orig.jpg",
+      "bytes": 137021,
+      "blobSha": "911d63228192b5df96cf60597857ec90b12826d8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "sagas"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-4.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-4.jpg",
+      "bytes": 161044,
+      "blobSha": "f4d4b25f29a71f428c40d5acdb7dbc5e4dcb0ce2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-5.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-5.jpg",
+      "bytes": 236614,
+      "blobSha": "13bb3280a915a53d0309e7b2d7d2524e178f508c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-6.jpg": {
+      "path": "assets/stories/180/180-dolor-por-caida-frame-6.jpg",
+      "bytes": 133278,
+      "blobSha": "ce5372ca097621a3ca6a1e04a489b8428afcbf45",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "180"
+      },
+      "mirroredAt": "2026-12-06T02:02:38.442903+00:00",
+      "checkedAt": "2026-12-06T02:02:38.442903+00:00",
       "source": "mirror"
     }
   },
