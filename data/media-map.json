@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T13:07:24.659200+00:00",
+  "updated": "2026-12-06T13:09:23.429752+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12741,6 +12741,162 @@
       },
       "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
       "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/181.jpg": {
+      "path": "assets/stories/181/poster.jpg",
+      "bytes": 465463,
+      "blobSha": "a6c3128fff3f1a334cf0e84e6f57429fc25e6ced",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-3.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-3.jpg",
+      "bytes": 186761,
+      "blobSha": "d85eab0cd8b108b0c4cd6b0bfc20d1c95dd0e032",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-6-final-saga-gideon-v2_orig.jpg": {
+      "path": "assets/stories/181/book-6-final-saga-gideon-v2_orig.jpg",
+      "bytes": 97084,
+      "blobSha": "c89f3f2129806f7bf9dcfcb553730f35bfb7676d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-1.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-1.jpg",
+      "bytes": 305422,
+      "blobSha": "e6b90905736860903379a0b7eebc98caaab13213",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-2.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-2.jpg",
+      "bytes": 224721,
+      "blobSha": "87033269162e4b64195743f46af4fc9f5c684f52",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-4.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-4.jpg",
+      "bytes": 224313,
+      "blobSha": "586b8cb34a59cf0e614885046e5f4044862bd7a1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-5.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-5.jpg",
+      "bytes": 237163,
+      "blobSha": "14951f4a0dc86ec1a3683bccf56a89c748b0ebf3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-6.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-6.jpg",
+      "bytes": 153759,
+      "blobSha": "1c2ed7f159ce796a71842ee9f9b0cf0218ece49d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-7.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-7.jpg",
+      "bytes": 195512,
+      "blobSha": "877ac8279cfd2c7d8eb7baf5fb0e9666da04af5c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-8.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-8.jpg",
+      "bytes": 346218,
+      "blobSha": "9ace007d43a35b24c0a8acd20ec4156ef4fa0896",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-9.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-9.jpg",
+      "bytes": 271013,
+      "blobSha": "3de574be8a33e9b3ea53af7ec1fc1fbaa1f3ff6f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-10.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-10.jpg",
+      "bytes": 130201,
+      "blobSha": "1223001164ab16e8256c22d2cc885571a03feeda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
+      "checkedAt": "2026-12-06T13:09:23.429752+00:00",
       "source": "mirror"
     }
   },
