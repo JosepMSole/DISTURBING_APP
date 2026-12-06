@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T13:09:43.088467+00:00",
+  "updated": "2026-12-06T13:11:25.436799+00:00",
   "stories": [
     {
       "id": "074",
@@ -183,6 +183,30 @@
       "features": [],
       "contentRelations": [],
       "readTime": 15
+    },
+    {
+      "id": "252",
+      "title": "Alien Ark",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/252/poster.jpg",
+      "featuredImage": "assets/stories/252/252-alien-ark-frame-7.jpg",
+      "data": "./data/stories/252.json",
+      "source": "https://www.disturbingstories.com/252.html",
+      "protected": true,
+      "book": "06",
+      "year": "2472",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "synopsis": "La Nereida entra en una región donde las rocas parecen observar…",
+      "tabLabels": [
+        "LEER",
+        "TEASER"
+      ],
+      "features": [],
+      "contentRelations": [],
+      "readTime": 14
     },
     {
       "id": "081",
