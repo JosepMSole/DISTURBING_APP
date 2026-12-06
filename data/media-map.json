@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:56:42.588268+00:00",
+  "updated": "2026-12-06T01:57:03.815158+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4837,6 +4837,162 @@
       },
       "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
       "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-2.jpg": {
+      "path": "assets/stories/085/085-frame-2.jpg",
+      "bytes": 109106,
+      "blobSha": "2be3004e1ea1b204dc2b39e42de9db5128f145c6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-3.jpg": {
+      "path": "assets/stories/085/085-frame-3.jpg",
+      "bytes": 99178,
+      "blobSha": "68f4d54d6c0782b49d8e3d2af314b3141ea2a49e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-4.jpg": {
+      "path": "assets/stories/085/085-frame-4.jpg",
+      "bytes": 74945,
+      "blobSha": "e6b8220c1a590ae5b5ce7404a9a03550ddd3c4a3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-5.jpg": {
+      "path": "assets/stories/085/085-frame-5.jpg",
+      "bytes": 88184,
+      "blobSha": "6deea07ca330760ddf10d8d006f6a6837c574a84",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-6.jpg": {
+      "path": "assets/stories/085/085-frame-6.jpg",
+      "bytes": 101942,
+      "blobSha": "b1247525d3a5ddba0314a1c7a5bd59475f2e6cfc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/088-render-final-frame-1.jpg": {
+      "path": "assets/stories/088/088-render-final-frame-1.jpg",
+      "bytes": 146901,
+      "blobSha": "fa66684d9ec4026865dfd6a42d2b345eca31480e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "088"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/088-render-final-frame-2.jpg": {
+      "path": "assets/stories/088/088-render-final-frame-2.jpg",
+      "bytes": 195321,
+      "blobSha": "a1304742955c69a97c6dcb59d6c412dc1a2becaf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "088"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/088-render-final-frame-3.jpg": {
+      "path": "assets/stories/088/088-render-final-frame-3.jpg",
+      "bytes": 84219,
+      "blobSha": "5a3f00219bfd230780ecdd609ba5d9a9d9e9804a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "088"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/088-render-final-frame-4.jpg": {
+      "path": "assets/stories/088/088-render-final-frame-4.jpg",
+      "bytes": 213560,
+      "blobSha": "26468c1d49c02bd69f79c36c71db912f4bf7d7ec",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "088"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/09.jpg": {
+      "path": "assets/stories/211/09.jpg",
+      "bytes": 271511,
+      "blobSha": "913b3a74c1aec8bfa0be9cfbb038e903f87f416a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-1.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-1.jpg",
+      "bytes": 269114,
+      "blobSha": "8878c0069199dedaca99187b0b6f5fdd080db5ae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-2.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-2.jpg",
+      "bytes": 219110,
+      "blobSha": "d3550989fcc3fb00e0bbc1921c48de7fe22b9086",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
+      "checkedAt": "2026-12-06T01:57:03.815158+00:00",
       "source": "mirror"
     }
   },
