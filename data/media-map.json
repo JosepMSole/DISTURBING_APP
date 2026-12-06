@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:50:21.428299+00:00",
+  "updated": "2026-12-06T16:50:42.979059+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -14977,6 +14977,162 @@
       },
       "mirroredAt": "2026-12-06T16:50:21.428299+00:00",
       "checkedAt": "2026-12-06T16:50:21.428299+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-3_orig.jpg": {
+      "path": "assets/stories/049/049-far-far-west-frame-3_orig.jpg",
+      "bytes": 91553,
+      "blobSha": "9602608153f8427bec3676d2bb6fb3907d7368b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "049"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-4_orig.jpg": {
+      "path": "assets/stories/049/049-far-far-west-frame-4_orig.jpg",
+      "bytes": 98720,
+      "blobSha": "1439b37e12007ebb0172c8f07418b2902393b461",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "049"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-7_orig.jpg": {
+      "path": "assets/stories/049/049-far-far-west-frame-7_orig.jpg",
+      "bytes": 57575,
+      "blobSha": "713d9f45ee243bda9ff01fc6dc47cfda22883470",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "049"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-1_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-1_orig.jpg",
+      "bytes": 57681,
+      "blobSha": "e7d5ac17edd9268b7b15db04a4e7cc1f52430f4d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-2_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-2_orig.jpg",
+      "bytes": 108533,
+      "blobSha": "e36e9a42f75f9770125bd4f879e55a3d56b0f96c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-3_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-3_orig.jpg",
+      "bytes": 106071,
+      "blobSha": "4fba21ca0c6e5bf5db1432f95b93a9f229e78452",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-4_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-4_orig.jpg",
+      "bytes": 192169,
+      "blobSha": "1f34cde0af64f9c52764522db8506b7450115f4d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-5_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-5_orig.jpg",
+      "bytes": 140431,
+      "blobSha": "4d29991a6e5ff783d1efd3b1ed4bd964fe9faf18",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/050-quincuaginta-frame-6_orig.jpg": {
+      "path": "assets/stories/050/050-quincuaginta-frame-6_orig.jpg",
+      "bytes": 189008,
+      "blobSha": "9d7f2bde03d8a7aeb06f9b82061a26193faa7cbc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "050"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-10_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-10_orig.jpg",
+      "bytes": 269141,
+      "blobSha": "c898446eb3e1c51370553e4f24b29483c1b2a0a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-1_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-1_orig.jpg",
+      "bytes": 284220,
+      "blobSha": "f5d54713426020273cf1beb63b5dc6366ef56d45",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-2_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-2_orig.jpg",
+      "bytes": 255066,
+      "blobSha": "d427cab0a2261e8f350048733d7ba67105a056cf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
+      "checkedAt": "2026-12-06T16:50:42.979059+00:00",
       "source": "mirror"
     }
   },
