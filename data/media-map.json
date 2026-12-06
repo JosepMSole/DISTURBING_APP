@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:04:12.110722+00:00",
+  "updated": "2026-12-06T17:04:33.019901+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -20437,6 +20437,162 @@
       },
       "mirroredAt": "2026-12-06T17:04:12.110722+00:00",
       "checkedAt": "2026-12-06T17:04:12.110722+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-035_1_orig.jpg": {
+      "path": "assets/stories/195/nl-035_1_orig.jpg",
+      "bytes": 284265,
+      "blobSha": "7a822e7a06c8ba4814314d393a3d9dee123a8504",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-036_1_orig.jpg": {
+      "path": "assets/stories/195/nl-036_1_orig.jpg",
+      "bytes": 294080,
+      "blobSha": "5741ec7bbca4ca3fb56ca857d78e3cad5ddfc4c0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-037_1_orig.jpg": {
+      "path": "assets/stories/195/nl-037_1_orig.jpg",
+      "bytes": 279922,
+      "blobSha": "eb4317d4b4670b698167757d1c617e2e5da7db0c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-038_1_orig.jpg": {
+      "path": "assets/stories/195/nl-038_1_orig.jpg",
+      "bytes": 338366,
+      "blobSha": "d67110141833e82a36d22dd6b4702c71595e15b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "195"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/obitus-1_1_orig.jpg": {
+      "path": "assets/stories/159/obitus-1_1_orig.jpg",
+      "bytes": 136562,
+      "blobSha": "291edc314d67c1bdbd4fb1176bf8fd8c5f59f438",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/obitus-2_1_orig.jpg": {
+      "path": "assets/stories/159/obitus-2_1_orig.jpg",
+      "bytes": 80150,
+      "blobSha": "7455fad346a9ce9e47d33ccb3c533c020b8a5c28",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/obitus-3b_orig.jpg": {
+      "path": "assets/stories/159/obitus-3b_orig.jpg",
+      "bytes": 89639,
+      "blobSha": "f088fb1d0b4a21b8ef0186305793dc14a2022858",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/obitus-4_1_orig.jpg": {
+      "path": "assets/stories/159/obitus-4_1_orig.jpg",
+      "bytes": 148796,
+      "blobSha": "4a7cc76d61a6a840863e2566257854977a026921",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-ao8e2mrp-1739117875493-raw-psd_orig.jpg": {
+      "path": "assets/stories/002/openart-image-ao8e2mrp-1739117875493-raw-psd_orig.jpg",
+      "bytes": 122798,
+      "blobSha": "584a807b7ff8f5d453c2e5dfef14b9200c3e9465",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "002"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-i17eo90f-1739111195488-raw-psdb_orig.jpg": {
+      "path": "assets/stories/036/openart-image-i17eo90f-1739111195488-raw-psdb_orig.jpg",
+      "bytes": 185329,
+      "blobSha": "a4688b52bea2a3ebb80d55a45b48ddab903adbdd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "036"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-p3vctgpd-1739116898827-raw-psd_orig.jpg": {
+      "path": "assets/stories/002/openart-image-p3vctgpd-1739116898827-raw-psd_orig.jpg",
+      "bytes": 132863,
+      "blobSha": "051cbcd718fb74b6386975bee5ab479dfb9846fa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "002"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-rrumgnyf-1739111440225-raw_orig.jpg": {
+      "path": "assets/stories/036/openart-image-rrumgnyf-1739111440225-raw_orig.jpg",
+      "bytes": 117872,
+      "blobSha": "f7d669db6fa577d0467ebbd03600442592eb8880",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "036"
+      },
+      "mirroredAt": "2026-12-06T17:04:33.019901+00:00",
+      "checkedAt": "2026-12-06T17:04:33.019901+00:00",
       "source": "mirror"
     }
   },
