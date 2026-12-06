@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:57:03.815158+00:00",
+  "updated": "2026-12-06T01:57:23.658795+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4993,6 +4993,162 @@
       },
       "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
       "checkedAt": "2026-12-06T01:57:03.815158+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-3.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-3.jpg",
+      "bytes": 239815,
+      "blobSha": "408cea7a49be3b4660b3c6b01fb450cb070a3437",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-4.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-4.jpg",
+      "bytes": 202670,
+      "blobSha": "3ca9e1e46db9b9e21f93af45f13402b33ea30fcf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-5.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-5.jpg",
+      "bytes": 155176,
+      "blobSha": "976738988add5f8046106266d4c9b2d794f56a40",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-6.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-6.jpg",
+      "bytes": 136351,
+      "blobSha": "94ebe47b3caa45543bdb0abd7575206af597073e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-7.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-7.jpg",
+      "bytes": 263986,
+      "blobSha": "1262219d4ce5d2ed4dfdc88ff2a5e41bffd62818",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-7_orig.jpg": {
+      "path": "assets/avatar/media/091-conflicto-lunar-1-frame-7_orig.jpg",
+      "bytes": 263986,
+      "blobSha": "1262219d4ce5d2ed4dfdc88ff2a5e41bffd62818",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-8.jpg": {
+      "path": "assets/stories/091/091-conflicto-lunar-1-frame-8.jpg",
+      "bytes": 114452,
+      "blobSha": "3e85436a1c145c09b88dd52c97371f08c87016b6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "091"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-1.jpg": {
+      "path": "assets/stories/097/097-el-libro-misterioso-frame-1.jpg",
+      "bytes": 116755,
+      "blobSha": "5a04c9891edc1847a2af1c8547ba745a3f61dbff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "097"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-2.jpg": {
+      "path": "assets/stories/097/097-el-libro-misterioso-frame-2.jpg",
+      "bytes": 129950,
+      "blobSha": "103b3787a8ef6ae30ef135b48dac168ac2e4da6a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "097"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-2_orig.jpg": {
+      "path": "assets/avatar/media/097-el-libro-misterioso-frame-2_orig.jpg",
+      "bytes": 191366,
+      "blobSha": "783c6bbb0e013379f8ad5a4c233445b3e135f18e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "avatars"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-3.jpg": {
+      "path": "assets/stories/097/097-el-libro-misterioso-frame-3.jpg",
+      "bytes": 129672,
+      "blobSha": "540c0b93a7dfa19bc7f9d65bd3886f68d1295d58",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "097"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-4-gif.gif": {
+      "path": "assets/stories/097/097-el-libro-misterioso-frame-4-gif.gif",
+      "bytes": 5584498,
+      "blobSha": "d100834126adf0c35049b33f7b487d53bf76392d",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "097"
+      },
+      "mirroredAt": "2026-12-06T01:57:23.658795+00:00",
+      "checkedAt": "2026-12-06T01:57:23.658795+00:00",
       "source": "mirror"
     }
   },
