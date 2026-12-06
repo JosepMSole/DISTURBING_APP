@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:35:42.959526+00:00",
+  "updated": "2026-12-06T01:36:06.415601+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -625,6 +625,162 @@
       },
       "mirroredAt": "2026-12-06T01:35:42.959526+00:00",
       "checkedAt": "2026-12-06T01:35:42.959526+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/152.jpg": {
+      "path": "assets/stories/152/poster.jpg",
+      "bytes": 286792,
+      "blobSha": "b22f6abe4482cc3ea67ae9e48dbe90bf20efc6bf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "152"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/153.jpg": {
+      "path": "assets/stories/153/poster.jpg",
+      "bytes": 548388,
+      "blobSha": "4880fae3078b165217f1db9150091607b43a756d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "153"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/154.jpg": {
+      "path": "assets/stories/154/poster.jpg",
+      "bytes": 429116,
+      "blobSha": "49e36003a5c55bc08a558049633da0e22c3d8847",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/156.jpg": {
+      "path": "assets/stories/156/poster.jpg",
+      "bytes": 310582,
+      "blobSha": "c3cc5f2ee9569fa9f30ea35a41093c95dc516ed4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "156"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/157.jpg": {
+      "path": "assets/stories/157/poster.jpg",
+      "bytes": 302142,
+      "blobSha": "504457f7ed11e4ad41ca04309c53e6c38c27bdf7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "157"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/158.jpg": {
+      "path": "assets/stories/158/poster.jpg",
+      "bytes": 433431,
+      "blobSha": "39e5457d1fa6808b910df877802512e3aec85443",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "158"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/159.jpg": {
+      "path": "assets/stories/159/poster.jpg",
+      "bytes": 749903,
+      "blobSha": "d6c33c38470cb84080878c2fbfa467174571327a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "159"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/160.jpg": {
+      "path": "assets/stories/160/poster.jpg",
+      "bytes": 509943,
+      "blobSha": "0b0efd8845608ca928c50514bf0af8cd50492705",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "160"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/162.jpg": {
+      "path": "assets/stories/162/poster.jpg",
+      "bytes": 1541247,
+      "blobSha": "472eeea35f230f2db9e67d17212de9c371abbc27",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "162"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/163.jpg": {
+      "path": "assets/stories/163/poster.jpg",
+      "bytes": 329388,
+      "blobSha": "802c9767517eef73e4fb137319ca16b1e9b125fd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "163"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/167.jpg": {
+      "path": "assets/stories/167/poster.jpg",
+      "bytes": 479656,
+      "blobSha": "36df06841d5e54ec5d93a5348857b16ee2747ac9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "167"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/168.jpg": {
+      "path": "assets/stories/168/poster.jpg",
+      "bytes": 269873,
+      "blobSha": "7ee06925bbdc5a8768d0540dabe010f21541fdde",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "168"
+      },
+      "mirroredAt": "2026-12-06T01:36:06.415601+00:00",
+      "checkedAt": "2026-12-06T01:36:06.415601+00:00",
       "source": "mirror"
     }
   },
