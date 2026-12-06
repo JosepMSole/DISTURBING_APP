@@ -366,7 +366,7 @@
       ]
     },
     {
-      "id": "alienzone",
+      "id": "alien-zone",
       "name": "Alien Zone",
       "synopsis": "¿Hasta dónde llega la voluntad de sobrevivir?",
       "totalParts": 3,
@@ -392,5 +392,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T14:52:55.154242+00:00"
+  "updated": "2026-12-06T14:54:59.417963+00:00"
 }
