@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:48:53.144238+00:00",
+  "updated": "2026-12-06T16:49:13.581105+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -14353,6 +14353,162 @@
       },
       "mirroredAt": "2026-12-06T16:48:53.144238+00:00",
       "checkedAt": "2026-12-06T16:48:53.144238+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-21_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-21_orig.jpg",
+      "bytes": 236984,
+      "blobSha": "2e35e39e154dd00ab1beed9e1bdaed31f8509f65",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-25_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-25_orig.jpg",
+      "bytes": 204277,
+      "blobSha": "52479ac84d7f076160abbd04054af9bffc3359aa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-26_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-26_orig.jpg",
+      "bytes": 114840,
+      "blobSha": "7ab8e64cf7374e0f1efb7e8ec3ad311e96553b4f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-27_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-27_orig.jpg",
+      "bytes": 132428,
+      "blobSha": "9a160c4f49b6ffc87452b2acf7b5d490619fb82c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-28_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-28_orig.jpg",
+      "bytes": 180418,
+      "blobSha": "6936662892bac1256f9ca2e6665cee3191806d19",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-29_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-29_orig.jpg",
+      "bytes": 183900,
+      "blobSha": "45d153cca224023c479cc4ddc6ab56431a0a3a27",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-30_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-30_orig.jpg",
+      "bytes": 171216,
+      "blobSha": "3a979b36a1b87dea11bbbf19a763fc94009ab668",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-32_orig.jpg": {
+      "path": "assets/stories/026/026-distorsion-vendetta-frame-32_orig.jpg",
+      "bytes": 210047,
+      "blobSha": "1cc594c5fb8906465d18f62fda12ffb0d455c5eb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-2_orig.jpg": {
+      "path": "assets/stories/028/028-frames-2_orig.jpg",
+      "bytes": 86754,
+      "blobSha": "fafd868123744be6f0585e37f6d51577a298a57f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-3_orig.jpg": {
+      "path": "assets/stories/028/028-frames-3_orig.jpg",
+      "bytes": 122950,
+      "blobSha": "67cfc63b30188d37a029d44373e06429884c7cb2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-4_orig.jpg": {
+      "path": "assets/stories/028/028-frames-4_orig.jpg",
+      "bytes": 65097,
+      "blobSha": "8bafddeab7c9b17b1b42d4601fb961c0e32e4c22",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-5_orig.jpg": {
+      "path": "assets/stories/028/028-frames-5_orig.jpg",
+      "bytes": 104547,
+      "blobSha": "5104c87fcd102e15f7a7ac31044a500e9b05c6a7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "028"
+      },
+      "mirroredAt": "2026-12-06T16:49:13.581105+00:00",
+      "checkedAt": "2026-12-06T16:49:13.581105+00:00",
       "source": "mirror"
     }
   },
