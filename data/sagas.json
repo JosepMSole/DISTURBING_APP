@@ -370,9 +370,9 @@
       "name": "Alien Zone",
       "synopsis": "¿Hasta dónde llega la voluntad de sobrevivir?",
       "totalParts": 3,
-      "banner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
-      "listBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20INT.jpg",
-      "detailBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
+      "banner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20INT.jpg",
+      "listBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
+      "detailBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20INT.jpg",
       "extraText": "",
       "extraImage": "",
       "parts": [
@@ -392,5 +392,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T14:54:59.417963+00:00"
+  "updated": "2026-12-06T14:56:06.904007+00:00"
 }
