@@ -1,0 +1,57 @@
+--- app.js.original
++++ app.js
+@@ -873,10 +873,43 @@
+   // el punto guardado con posiciones intermedias del propio scroll automático.
+   if(readingRestoreIsActive(currentStory.id))return;
+   const old=storyProgress(currentStory.id),now=Date.now(),maxProgress=Math.max(old,x);if(x>old+.006){const legacy=readProgressMap();legacy[currentStory.id]=Math.round(maxProgress*1000)/1000;store.set(readProgressKey,legacy)}if(x>old+.006||now-lastReadingSaveAt>700){lastReadingSaveAt=now;saveReadingState(currentStory.id,maxProgress,x,r)}
+-  const bottomNav=$('.bottom-nav')?.getBoundingClientRect().height||72,mini=document.body.classList.contains('player-mini-visible')?($('#miniPlayer')?.getBoundingClientRect().height||58):0;const reachedBottom=r.getBoundingClientRect().bottom<=innerHeight-bottomNav-mini+18;
+   if(currentStory.access==='exclusive'&&maxProgress>=.25){markStoryOpened(currentStory.id);document.querySelectorAll('.new-story-badge').forEach(el=>el.remove())}
+-  if(reachedBottom&&!isRead(currentStory.id))markRead(currentStory.id);
++  checkStoryEndReached();
+ }
++/* v7.9 · Detección de final de lectura robusta (móvil + desktop).
++   Antes se usaba una fórmula fija (alto de barra inferior con fallback 72px + mini-player)
++   que fallaba cuando la barra no existía, tenía otro alto o había barras del navegador.
++   Ahora se mide lo que REALMENTE tapa la pantalla y se comprueba el último contenido del texto. */
++function storyVisibleBottom(){
++  let bottom=innerHeight;
++  try{const vv=window.visualViewport;if(vv&&vv.height>0)bottom=Math.min(bottom,vv.offsetTop+vv.height)}catch{}
++  for(const sel of ['.bottom-nav','#miniPlayer']){
++    const el=$(sel);if(!el||el.classList.contains('hidden'))continue;
++    const cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0)continue;
++    const rc=el.getBoundingClientRect();if(rc.height<=0||rc.width<=0)continue;
++    if(rc.top<bottom&&rc.bottom>=bottom-2)bottom=Math.min(bottom,rc.top);
++  }
++  return bottom;
++}
++function storyReaderEndY(reader){
++  const kids=[...reader.children].filter(el=>{const rc=el.getBoundingClientRect();return rc.height>0&&getComputedStyle(el).display!=='none'});
++  const last=kids[kids.length-1];return (last||reader).getBoundingClientRect().bottom;
++}
++function checkStoryEndReached(){
++  const r=$('#reader');if(!r||!currentStory||currentTab!=='read'||isRead(currentStory.id))return false;
++  if(readingRestoreIsActive(currentStory.id))return false;
++  if(currentStory.access==='exclusive'&&!r.children.length)return false;
++  const endVisible=storyReaderEndY(r)<=storyVisibleBottom()+24;
++  const doc=document.documentElement,maxScroll=Math.max(doc.scrollHeight,document.body?.scrollHeight||0)-innerHeight;
++  const atPageEnd=scrollY>40&&maxScroll>0&&scrollY>=maxScroll-48&&r.getBoundingClientRect().bottom<=innerHeight;
++  if(endVisible||atPageEnd){markRead(currentStory.id);return true}
++  return false;
++}
++let storyEndCheckRaf=0;
++function scheduleStoryEndCheck(){if(storyEndCheckRaf)return;storyEndCheckRaf=requestAnimationFrame(()=>{storyEndCheckRaf=0;try{checkStoryEndReached()}catch{}})}
++addEventListener('scrollend',scheduleStoryEndCheck,{passive:true});
++addEventListener('resize',scheduleStoryEndCheck,{passive:true});
++try{window.visualViewport?.addEventListener('resize',scheduleStoryEndCheck,{passive:true});window.visualViewport?.addEventListener('scroll',scheduleStoryEndCheck,{passive:true})}catch{}
+ function saveReadingState(id,progress,position,reader){
+   const kids=[...reader.children];let anchor=0,best=Infinity;const target=calcFixedReadingTop()+12;
+   kids.forEach((el,i)=>{const er=el.getBoundingClientRect(),d=Math.abs(er.top-target);if(er.top<=target+80&&d<best){best=d;anchor=i}});
+@@ -893,7 +926,7 @@
+   r.style.overflowAnchor='none';document.documentElement.style.overflowAnchor='none';if(document.body)document.body.style.overflowAnchor='none';
+   const targetY=()=>readingScrollForPosition(r,stored);
+   const userCancel=()=>{if(readingRestoreSession!==session)return;stopReadingRestore({keepCurrent:true})};
+-  for(const type of ['wheel','touchstart','pointerdown','keydown']){window.addEventListener(type,userCancel,{passive:true,capture:true});session.listeners.push([type,userCancel])}
++  for(const type of ['wheel','touchstart','touchmove','pointerdown','mousedown','keydown']){window.addEventListener(type,userCancel,{passive:true,capture:true});session.listeners.push([type,userCancel])}
+   if('ResizeObserver'in window){session.resizeObserver=new ResizeObserver(()=>{session.lastLayoutChange=performance.now()});session.resizeObserver.observe(r)}
+   for(const img of images.filter(i=>!i.complete)){const changed=()=>{session.lastLayoutChange=performance.now()};img.addEventListener('load',changed,{once:true});img.addEventListener('error',changed,{once:true})}
+   const finishWhenStable=()=>{

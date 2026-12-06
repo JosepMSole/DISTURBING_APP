@@ -1,15 +1,29 @@
-DISTURBING STORIES APP · DEMO VERSIÓN HORIZONTAL (DESKTOP)
+DISTURBING STORIES APP · DEMO VERSIÓN HORIZONTAL (DESKTOP) · v2
 ==========================================================
+
+NOVEDADES v2
+  · HOME: imagen destacada CUADRADA anclada a la derecha a todo el alto del hero,
+    con degradados izquierdo e inferior que ocultan sus bordes.
+    Fila 1: destacado a todo el ancho · Fila 2: Tu progreso + Próxima story.
+    Publicadas anteriormente: 5 elementos (3 stories + botón + vídeo vertical
+    homeloop.webm del mismo tamaño que el botón).
+  · COLECCIÓN: webm inferior eliminado en horizontal (sigue en vertical).
+    Subpágina de libro rehecha a todo el ancho: portada+contraportada | tráiler,
+    stats | botón Amazon, progreso, filtros y posters en filas de 8.
+  · LECTURA (app.js · afecta también a la versión móvil): detección de LEÍDA
+    reescrita. Ver "ARREGLO LEÍDA" más abajo.
 
 ARCHIVOS
   desktop-demo.html  → copia exacta de index.html + 2 líneas que cargan la capa desktop
   desktop.css        → toda la maquetación horizontal (solo actúa bajo html.ds-desk)
+  app.js             → app.js original + arreglo de detección de LEÍDA (sustituye al tuyo)
+  app_js_lectura.diff → el cambio exacto en app.js, por si lo quieres revisar/aplicar a mano
   desktop.js         → activa el modo desktop, marca la sección activa en la barra
                        lateral y abre la playlist del Player como columna
 
 CÓMO PROBARLO
-  1. Copia los 3 archivos en la RAÍZ de la carpeta DISTURBING_APP
-     (junto a index.html, app.js y styles.css). No se modifica nada existente.
+  1. Copia los archivos en la RAÍZ de la carpeta DISTURBING_APP
+     (junto a index.html y styles.css). app.js SUSTITUYE al actual.
   2. Sírvela en local como haces normalmente (Live Server de VS Code, o en una
      terminal dentro de la carpeta:  python -m http.server 8000 ).
   3. Abre:  http://localhost:8000/desktop-demo.html
@@ -35,3 +49,25 @@ QUÉ INCLUYE LA DEMO
   · Sagas a dos columnas, Extras/Games/Mis Stories/Avatares en rejillas amplias
   · Información, Tutoriales, Random y Timeline: columna centrada ampliada
   · Efectos hover y scrollbar a juego
+
+ARREGLO LEÍDA
+  Causa: la app decidía que habías llegado al final con una fórmula fija
+  (alto de la barra inferior, con 72 px por defecto, + alto del mini-player).
+  Si la barra real medía distinto, no existía, o el navegador mostraba sus
+  propias barras (Safari/Chrome móvil), el final nunca "llegaba" a esa línea
+  y la story no se marcaba. En escritorio con el mini-player activo fallaba
+  en el 100% de las stories.
+  Ahora:
+   · Se mide lo que de verdad tapa la pantalla (barra inferior, mini-player,
+     barras del navegador vía visualViewport) y se comprueba el ÚLTIMO
+     elemento del texto, no la caja completa.
+   · Red de seguridad: si estás al final de la página (no se puede bajar más)
+     y el texto ha terminado en pantalla, se marca como leída.
+   · Se comprueba también al terminar el scroll, al cambiar el tamaño de la
+     ventana y al aparecer/ocultarse las barras del navegador.
+   · La reanudación automática de lectura se cancela con cualquier gesto
+     (también arrastre táctil y clic), para que nunca bloquee la detección.
+  Probado de forma automática en las 53 stories públicas: móvil (360, 375,
+  390, 430 px), con y sin mini-player, reanudando lectura, y escritorio.
+  Resultado: 0 fallos. (Las 29 exclusivas usan el mismo lector; no pude
+  abrirlas sin sus QR.)

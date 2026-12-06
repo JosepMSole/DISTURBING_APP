@@ -90,61 +90,83 @@ html.ds-desk #view.home-view>*{grid-column:1/-1;margin:0!important;max-width:non
 /* Panel instalar: en escritorio ya está en la barra lateral */
 html.ds-desk #view.home-view>#homeInstallPanel{display:none!important}
 
-/* Hero cinematográfico a todo el ancho */
+/* ---- HERO · imagen original CUADRADA anclada a la derecha ----
+   Ocupa todo el alto del hero; degradados a la izquierda y abajo
+   ocultan los bordes de la imagen.                                   */
 html.ds-desk #view.home-view>.hero{
-  grid-column:1/-1;min-height:clamp(520px,74vh,820px)!important;height:auto!important;
+  grid-row:1;
+  --ds-hero-h:clamp(480px,min(74vh,52vw),820px);
+  grid-column:1/-1;height:var(--ds-hero-h)!important;min-height:0!important;
   margin-left:calc(-1 * var(--ds-pad))!important;margin-right:calc(-1 * var(--ds-pad))!important;
-  padding:0 var(--ds-pad) clamp(70px,10vh,110px)!important;
+  padding:0 var(--ds-pad) clamp(56px,8vh,96px)!important;
   display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-end!important;
+  background:#020507!important;overflow:hidden!important;
 }
-html.ds-desk .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(90deg,rgba(2,5,7,.94) 0%,rgba(2,5,7,.72) 30%,rgba(2,5,7,.15) 62%,rgba(2,5,7,0) 80%),linear-gradient(0deg,#020507 0%,rgba(2,5,7,.5) 24%,rgba(2,5,7,0) 48%)}
-html.ds-desk .hero .hero-content{position:relative;z-index:3!important}
-html.ds-desk .hero .home-signal-fx .signal-vignette{
-  background:linear-gradient(90deg,rgba(2,5,7,.96) 0%,rgba(2,5,7,.78) 30%,rgba(2,5,7,.18) 62%,rgba(2,5,7,0) 80%),
-             linear-gradient(0deg,#020507 0%,rgba(2,5,7,.55) 22%,rgba(2,5,7,0) 45%)!important;opacity:1!important}
-html.ds-desk .hero .hero-content{width:min(660px,52%)!important;max-width:660px!important;margin:0!important}
+html.ds-desk .hero .hero-media{background:#020507!important;overflow:hidden!important}
+html.ds-desk .hero .hero-media>.hero-backdrop{display:none!important}
+html.ds-desk .hero .hero-media>.hero-main-image,
+html.ds-desk .hero .hero-media>.hero-rgb-ghost{
+  inset:0 0 0 auto!important;left:auto!important;right:0!important;top:0!important;bottom:0!important;
+  width:auto!important;height:100%!important;max-width:none!important;aspect-ratio:1/1!important;
+  object-fit:cover!important;object-position:center!important;transform-origin:center right!important;
+}
+html.ds-desk .hero::after{content:"";position:absolute;z-index:2;pointer-events:none;
+  top:0;bottom:0;right:0;left:auto;height:100%;width:calc(var(--ds-hero-h) * 1.16);
+  /* 1.16 = margen para el zoom/animación de la imagen (escala ~1.06) */
+  background:
+    linear-gradient(90deg,#020507 0%,#020507 9%,rgba(2,5,7,.9) 15%,rgba(2,5,7,.55) 28%,rgba(2,5,7,.14) 44%,rgba(2,5,7,0) 58%),
+    linear-gradient(0deg,#020507 0%,rgba(2,5,7,.82) 10%,rgba(2,5,7,.3) 26%,rgba(2,5,7,0) 42%),
+    linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)}
+/* zona izquierda (sin imagen) + suave viñeta para el texto */
+html.ds-desk .hero::before{content:"";position:absolute;z-index:2;pointer-events:none;inset:0;
+  background:radial-gradient(ellipse 60% 70% at 18% 62%,rgba(40,90,110,.16),rgba(2,5,7,0) 70%)}
+html.ds-desk .hero .home-signal-fx{z-index:3!important}  /* scanlines por encima del degradado: sin cortes visibles */
+html.ds-desk .hero .hero-content{position:relative;z-index:4!important;width:min(660px,52%)!important;max-width:660px!important;margin:0!important}
 html.ds-desk .hero .hero-content .eyebrow{font-size:13px!important;letter-spacing:.2em!important}
-html.ds-desk .hero .hero-content h1{font-size:clamp(54px,5.4vw,92px)!important;line-height:.92!important;margin:12px 0 18px!important}
+html.ds-desk .hero .hero-content h1{font-size:clamp(54px,5.2vw,92px)!important;line-height:.92!important;margin:12px 0 18px!important}
 html.ds-desk .hero .hero-content .pill{font-size:12px!important;padding:7px 14px!important}
 html.ds-desk .hero #openLatest{width:auto!important;min-width:280px!important;padding:0 56px!important;height:64px!important;margin-top:24px!important;font-size:26px!important}
-html.ds-desk .hero .new-story-badge{top:calc(var(--ds-top) + 26px)!important;left:auto!important;right:var(--ds-gut)!important;transform:none!important;font-size:14px!important;padding:8px 18px!important}
+html.ds-desk .hero .new-story-badge{z-index:5!important;top:calc(var(--ds-top) + 26px)!important;left:auto!important;right:var(--ds-pad)!important;transform:none!important;font-size:14px!important;padding:8px 18px!important}
 
-/* Fila de tres paneles bajo el hero */
-html.ds-desk #view.home-view>.home-progress,
-html.ds-desk #view.home-view>.home-next-story,
+/* ---- FILA 1 · Destacado a todo el ancho ---- */
 html.ds-desk #view.home-view>.home-highlight{
-  min-height:190px!important;height:auto!important;align-self:stretch;margin-top:-30px!important;position:relative;z-index:3;
+  grid-column:1/-1;grid-row:2;height:auto!important;min-height:0!important;aspect-ratio:2.5/1;max-height:500px;
+  margin-top:-34px!important;position:relative;z-index:3;border-radius:16px;overflow:hidden;
 }
-html.ds-desk #view.home-view>.home-progress{grid-column:1/5}
-html.ds-desk #view.home-view>.home-next-story{grid-column:5/9}
-html.ds-desk #view.home-view>.home-highlight{grid-column:9/13}
-html.ds-desk #view.home-view>.home-progress{display:flex!important;flex-direction:column;justify-content:center;gap:16px;padding:26px 30px!important}
+html.ds-desk .home-highlight .home-highlight-media{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+html.ds-desk .home-highlight .home-highlight-shade{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+html.ds-desk .home-highlight .home-highlight-copy{position:absolute!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;padding:28px 34px!important}
+html.ds-desk .home-highlight .home-highlight-cta{font-size:15px!important;padding:12px 22px!important;height:auto!important}
+
+/* ---- FILA 2 · Tu progreso + Próxima story ---- */
+html.ds-desk #view.home-view>.home-progress,
+html.ds-desk #view.home-view>.home-next-story{min-height:170px!important;height:auto!important;align-self:stretch;position:relative;z-index:3}
+html.ds-desk #view.home-view>.home-progress{grid-column:1/7;grid-row:3;display:flex!important;flex-direction:column;justify-content:center;gap:16px;padding:26px 34px!important}
+html.ds-desk #view.home-view>.home-next-story{grid-column:7/13;grid-row:3;display:flex!important;flex-direction:column;justify-content:center;padding:22px 18px!important}
 html.ds-desk .home-progress .home-progress-copy .eyebrow{font-size:12px!important}
-html.ds-desk .home-progress .home-progress-copy strong{font-size:22px!important}
+html.ds-desk .home-progress .home-progress-copy strong{font-size:24px!important}
 html.ds-desk .home-progress .collection-progress{height:7px!important}
 html.ds-desk .home-progress .link-btn{font-size:13px!important}
-html.ds-desk #view.home-view>.home-next-story{display:flex!important;flex-direction:column;justify-content:center;padding:22px 18px!important}
 html.ds-desk .home-next-story .home-next-story-label{font-size:12px!important;letter-spacing:.2em!important;margin-bottom:12px!important}
-html.ds-desk .home-next-story-countdown b{font-size:40px!important}
+html.ds-desk .home-next-story-countdown b{font-size:44px!important}
 html.ds-desk .home-next-story-countdown small{font-size:9px!important}
-html.ds-desk .home-next-story-countdown>span{min-width:62px!important}
-html.ds-desk .home-highlight .home-highlight-media{height:100%!important;object-fit:cover!important}
+html.ds-desk .home-next-story-countdown>span{min-width:70px!important}
 
-/* Publicadas anteriormente */
-html.ds-desk #view.home-view>.home-previous{grid-column:1/-1;padding:56px 0 0!important}
-html.ds-desk .home-previous .section-title{text-align:left!important;margin-bottom:22px!important}
+/* ---- PUBLICADAS ANTERIORMENTE · 5 elementos: 3 stories + botón + vídeo vertical ---- */
+html.ds-desk #view.home-view>.home-previous{grid-column:1/-1;grid-row:4;padding:44px 0 0!important;
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 20px;align-items:stretch}
+html.ds-desk .home-previous>.section-title{grid-column:1/-1;margin:0 0 4px!important;text-align:left!important}
 html.ds-desk .home-previous .section-title h2{font-size:34px!important;text-align:left!important}
-html.ds-desk .home-previous{display:grid!important;grid-template-columns:minmax(0,3fr) minmax(0,1.15fr);gap:22px 28px;align-items:stretch}
-html.ds-desk .home-previous>.section-title{grid-column:1/-1}
-html.ds-desk .home-previous .home-previous-grid{grid-column:1;gap:22px!important;height:auto!important}
-html.ds-desk .home-previous .home-prev-story{height:auto!important;cursor:pointer;transition:transform .2s}
+html.ds-desk .home-previous .home-previous-grid{display:contents!important}
+html.ds-desk .home-previous .home-prev-story{grid-row:2;height:auto!important;width:auto!important;cursor:pointer;transition:transform .2s;display:flex!important;flex-direction:column}
 html.ds-desk .home-previous .home-prev-story:hover{transform:translateY(-6px)}
-html.ds-desk .home-previous .home-prev-poster{height:auto!important;aspect-ratio:2/3}
+html.ds-desk .home-previous .home-prev-poster{height:auto!important;width:100%!important;aspect-ratio:2/3;flex:none}
 html.ds-desk .home-previous .home-prev-readtime{font-size:12px!important;height:30px!important;line-height:30px!important}
-html.ds-desk .home-previous #openAllStories{grid-column:2;grid-row:2;height:auto!important;min-height:180px;font-size:22px!important;align-self:stretch;margin:0!important}
-html.ds-desk .home-previous .home-bottom-loop{grid-column:1/-1;height:220px!important;margin-top:10px}
-html.ds-desk .home-previous .home-bottom-loop video{height:100%!important;object-fit:cover}
+html.ds-desk .home-previous #openAllStories{grid-column:4;grid-row:2;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;
+  display:flex!important;flex-direction:column;align-items:center;justify-content:center;font-size:20px!important;line-height:1.25!important;padding:16px!important;align-self:stretch}
+html.ds-desk .home-previous .home-bottom-loop{grid-column:5;grid-row:2;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;
+  align-self:stretch;position:relative;border-radius:12px;overflow:hidden;background:#05090b;box-shadow:0 0 0 1px #1a2a31}
+html.ds-desk .home-previous .home-bottom-loop video{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important}
 
 /* =====================================================================
    TODAS LAS STORIES
@@ -193,17 +215,54 @@ html.ds-desk #view.view>.reader .reader-image{width:auto!important;margin-left:-
 html.ds-desk #view.view>.story-game-relations{max-width:760px!important}
 
 /* =====================================================================
-   COLECCIÓN
+   COLECCIÓN · listado de libros
    ===================================================================== */
-html.ds-desk .collection-section{display:grid!important;grid-template-columns:minmax(340px,1fr) minmax(0,1.55fr);grid-template-rows:auto 1fr auto;gap:26px 40px;align-items:start}
-html.ds-desk .collection-section>*{grid-column:2;margin:0!important}
-html.ds-desk .collection-section>.section-title{grid-column:1;grid-row:1}
-html.ds-desk .collection-section>.book-shelf-wrap{grid-column:1;grid-row:2;position:sticky;top:calc(var(--ds-top) + 24px)}
-html.ds-desk .collection-section>.books-grid{grid-row:1/span 2;grid-template-columns:repeat(auto-fill,minmax(370px,1fr))!important;gap:20px!important}
+html.ds-desk .collection-section:not(.book-detail-page){display:grid!important;grid-template-columns:minmax(340px,1fr) minmax(0,1.55fr);grid-template-rows:auto 1fr;gap:26px 40px;align-items:start}
+html.ds-desk .collection-section:not(.book-detail-page)>*{grid-column:2;margin:0!important}
+html.ds-desk .collection-section:not(.book-detail-page)>.section-title{grid-column:1;grid-row:1}
+html.ds-desk .collection-section:not(.book-detail-page)>.book-shelf-wrap{grid-column:1;grid-row:2;position:sticky;top:calc(var(--ds-top) + 24px)}
+html.ds-desk .collection-section:not(.book-detail-page)>.books-grid{grid-row:1/span 2;grid-template-columns:repeat(auto-fill,minmax(370px,1fr))!important;gap:20px!important}
 html.ds-desk .collection-section .book-card{transition:transform .2s,box-shadow .2s}
 html.ds-desk .collection-section .book-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.6)}
-html.ds-desk .collection-section>.collection-bibliofooter{grid-column:1/-1;grid-row:3;height:220px!important}
-html.ds-desk .collection-section>.collection-bibliofooter video{height:100%!important;width:100%!important;object-fit:cover}
+/* El webm inferior queda exclusivo de la versión vertical */
+html.ds-desk .collection-section .collection-bibliofooter{display:none!important}
+
+/* =====================================================================
+   COLECCIÓN · subpágina de un libro (aprovecha todo el ancho)
+   ┌──────────────────────── título + datos ────────────────────────┐
+   │ portada + contraportada        │ tráiler 16:9                  │
+   │ stats (3)                      │ botón Amazon                  │
+   │ barra de progreso a todo el ancho                              │
+   │ filtros · rejilla de 8 posters por fila                        │
+   ===================================================================== */
+html.ds-desk #view.view>.book-detail-page{display:grid!important;grid-template-columns:repeat(12,minmax(0,1fr));gap:22px 26px;align-items:start}
+html.ds-desk .book-detail-page>*{grid-column:1/-1;margin:0!important;width:auto!important;max-width:none!important}
+html.ds-desk .book-detail-page>.book-detail-head{display:contents!important}
+html.ds-desk .book-detail-page>#collectionBack{grid-row:1;justify-self:start;font-size:13px!important;padding:0!important}
+html.ds-desk .book-detail-page .book-detail-head>div:first-child{grid-column:1/-1;grid-row:2;margin:0!important;width:auto!important}
+html.ds-desk .book-detail-page .book-detail-head>div:first-child .eyebrow{font-size:13px!important;letter-spacing:.2em!important}
+html.ds-desk .book-detail-page .book-detail-title-row{height:auto!important;align-items:center!important;gap:24px!important;justify-content:flex-start!important}
+html.ds-desk .book-detail-page .book-detail-title-row h1,html.ds-desk .book-detail-page .book-detail-title-row h2{font-size:clamp(56px,5vw,84px)!important;line-height:1!important}
+html.ds-desk .book-detail-page .book-pages-detail{font-size:12px!important;margin-top:6px!important}
+html.ds-desk .book-detail-page .book-cover-spread{grid-column:1/6;grid-row:3;width:auto!important;height:auto!important;margin:0!important;
+  display:grid!important;grid-template-columns:1fr 1fr;gap:18px;padding:22px!important;align-self:stretch;align-content:center}
+html.ds-desk .book-detail-page .book-cover-spread .book-cover-side{width:auto!important;height:auto!important;margin:0!important}
+html.ds-desk .book-detail-page .book-cover-spread img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+html.ds-desk .book-detail-page .book-cover-spread figcaption{font-size:11px!important;margin-top:10px!important}
+html.ds-desk .book-detail-page .book-trailer{grid-column:6/13;grid-row:3;width:auto!important;height:auto!important;margin:0!important;align-self:stretch;display:flex!important;flex-direction:column;justify-content:center}
+html.ds-desk .book-detail-page .book-trailer-video{width:100%!important;height:auto!important;aspect-ratio:16/9;border-radius:14px;overflow:hidden}
+html.ds-desk .book-detail-page .book-trailer-video iframe,html.ds-desk .book-detail-page .book-trailer-video video{width:100%!important;height:100%!important}
+html.ds-desk .book-detail-page>.book-detail-stats{grid-column:1/6;grid-row:4;margin:0!important}
+html.ds-desk .book-detail-page>.book-detail-stats>div{min-height:120px!important;height:auto!important}
+html.ds-desk .book-detail-page>.amazon-buy-btn{grid-column:6/13;grid-row:4;align-self:stretch;height:auto!important;min-height:76px;display:flex!important;align-items:center;justify-content:center;font-size:18px!important}
+html.ds-desk .book-detail-page>.amazon-buy-btn .amazon-buy-copy{transform:scale(1.35)}
+html.ds-desk .book-detail-page>.collection-progress{grid-row:5;height:8px!important}
+html.ds-desk .book-detail-page>.book-story-filters{grid-row:6;display:flex!important;gap:12px!important;justify-content:flex-start!important;margin-top:18px!important}
+html.ds-desk .book-detail-page>.book-story-filters .book-story-filter{flex:0 0 auto!important;min-width:150px!important;height:42px!important;font-size:12px!important;padding:0 22px!important}
+/* 8 posters por fila */
+html.ds-desk #view .book-detail-page>#bookStoriesGrid{grid-row:7;grid-template-columns:repeat(8,minmax(0,1fr))!important;gap:16px!important}
+html.ds-desk .book-detail-page #bookStoriesGrid .story-cover-card{width:auto!important;height:auto!important}
+html.ds-desk .book-detail-page #bookStoriesGrid .story-thumb{width:100%!important;height:auto!important;aspect-ratio:2/3;object-fit:cover}
 
 /* =====================================================================
    PLAYER
