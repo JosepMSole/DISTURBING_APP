@@ -48,8 +48,10 @@
       "pages": 284,
       "publishing": true,
       "front": "./assets/books/book-6-front.jpg",
-      "spine": "./assets/books/book-6-spine.jpg"
+      "spine": "./assets/books/book-6-spine.jpg",
+      "amazon": "https://amzn.eu/d/02F5queq",
+      "back": "./assets/books/book-6-back.jpg"
     }
   },
-  "updated": "2026-10-26T01:03:49.935432+00:00"
+  "updated": "2026-12-06T12:04:17.220002+00:00"
 }
