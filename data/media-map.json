@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:57:57.129010+00:00",
+  "updated": "2026-12-06T16:58:18.685401+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -17941,6 +17941,162 @@
       },
       "mirroredAt": "2026-12-06T16:57:57.129010+00:00",
       "checkedAt": "2026-12-06T16:57:57.129010+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-8_orig.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-8_orig.jpg",
+      "bytes": 346218,
+      "blobSha": "9ace007d43a35b24c0a8acd20ec4156ef4fa0896",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/181-mas-alla-de-gideon-frame-9_orig.jpg": {
+      "path": "assets/stories/181/181-mas-alla-de-gideon-frame-9_orig.jpg",
+      "bytes": 271013,
+      "blobSha": "3de574be8a33e9b3ea53af7ec1fc1fbaa1f3ff6f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "181"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-0_orig.jpg": {
+      "path": "assets/stories/184/184-frame-0_orig.jpg",
+      "bytes": 145002,
+      "blobSha": "90d6add75e87b9dcbe5eb6272dc0ab819383dbc6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "184"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-2_orig.jpg": {
+      "path": "assets/stories/184/184-frame-2_orig.jpg",
+      "bytes": 181360,
+      "blobSha": "b1f109e43679ec55986acd1daed7c828a35a1726",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "184"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-3_orig.jpg": {
+      "path": "assets/stories/184/184-frame-3_orig.jpg",
+      "bytes": 87757,
+      "blobSha": "6783af004582a349b8b602c5bc9c98ab69633e80",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "184"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-4_orig.jpg": {
+      "path": "assets/stories/184/184-frame-4_orig.jpg",
+      "bytes": 154495,
+      "blobSha": "e5849e90d163a709ea1be322a9d4bf20e38ccc80",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "184"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-5_orig.jpg": {
+      "path": "assets/stories/184/184-frame-5_orig.jpg",
+      "bytes": 250783,
+      "blobSha": "82a177aff40e86dbce14df4803143653d2c38535",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "184"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-1_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-1_orig.jpg",
+      "bytes": 113753,
+      "blobSha": "42741d3733533da6ee359bc868e065624105a6a5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-2_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-2_orig.jpg",
+      "bytes": 165403,
+      "blobSha": "85d8de997e6facd9cfb77a379f5e1fdf45f04b70",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-3_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-3_orig.jpg",
+      "bytes": 111291,
+      "blobSha": "9768d5cfa338cf098791376cf12f258a668cf784",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-4_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-4_orig.jpg",
+      "bytes": 176401,
+      "blobSha": "f1e755aa42a10284800276eb3e704b229f932c94",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-5_orig.jpg": {
+      "path": "assets/stories/188/188-inodoro-frame-5_orig.jpg",
+      "bytes": 231802,
+      "blobSha": "1a93211db4cdbe72d8c865b100cf9ab12175e0ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "188"
+      },
+      "mirroredAt": "2026-12-06T16:58:18.685401+00:00",
+      "checkedAt": "2026-12-06T16:58:18.685401+00:00",
       "source": "mirror"
     }
   },
