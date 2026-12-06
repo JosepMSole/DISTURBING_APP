@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T13:05:55.956205+00:00",
+  "updated": "2026-12-06T13:07:46.245086+00:00",
   "stories": [
     {
       "id": "074",
@@ -131,6 +131,33 @@
       "features": [],
       "contentRelations": [],
       "readTime": 20
+    },
+    {
+      "id": "131",
+      "title": "Latencia",
+      "published": "2026-12-06",
+      "access": "exclusive",
+      "cover": "assets/stories/131/poster.jpg",
+      "featuredImage": "assets/stories/131/131-latencia-frame-4.jpg",
+      "data": "./data/stories/131.json",
+      "source": "https://www.disturbingstories.com/131.html",
+      "protected": true,
+      "book": "06",
+      "year": "2026",
+      "categories": [
+        "Ciencia Ficción"
+      ],
+      "synopsis": "Algunas voces se resisten a convertirse en recuerdo…",
+      "tabLabels": [
+        "LEER",
+        "SINGLE",
+        "TEASER"
+      ],
+      "features": [
+        "extra"
+      ],
+      "contentRelations": [],
+      "readTime": 12
     },
     {
       "id": "081",
