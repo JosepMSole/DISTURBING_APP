@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T13:09:23.429752+00:00",
+  "updated": "2026-12-06T13:11:02.155657+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12897,6 +12897,188 @@
       },
       "mirroredAt": "2026-12-06T13:09:23.429752+00:00",
       "checkedAt": "2026-12-06T13:09:23.429752+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/252.jpg": {
+      "path": "assets/stories/252/poster.jpg",
+      "bytes": 431439,
+      "blobSha": "e92e034fa4c77c629b4eb902d8d2db232a9836d9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-7.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-7.jpg",
+      "bytes": 236127,
+      "blobSha": "7abd536ba0ac754353df63100eee16cd7640dfc6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-1.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-1.jpg",
+      "bytes": 279642,
+      "blobSha": "20bcb3a51ff04d36e1cc38f91ff58f58524437cc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-2.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-2.jpg",
+      "bytes": 229912,
+      "blobSha": "57cba01f48dbe55ceb2a110f0a16591b93e26215",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-3.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-3.jpg",
+      "bytes": 307459,
+      "blobSha": "29b459816d1febbe71b64d7b7b1fb3143d124cd7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-4.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-4.jpg",
+      "bytes": 305449,
+      "blobSha": "dac679edd8dfdacb8108d1c7946e423e3f64aa40",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-5.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-5.jpg",
+      "bytes": 315041,
+      "blobSha": "4d03bf3c10941c7381240cbe32d242e3b51ae46d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-6.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-6.jpg",
+      "bytes": 291961,
+      "blobSha": "3df8b4277ea56aa8408f7138ab14b33c43358f4f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-8.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-8.jpg",
+      "bytes": 203567,
+      "blobSha": "870b5831cabec7532413f9a048d842dd71028ffe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-9.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-9.jpg",
+      "bytes": 326051,
+      "blobSha": "a1668e3e4ffa4a810208ba01b22610567ab57a9a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-10.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-10.jpg",
+      "bytes": 336130,
+      "blobSha": "eed343ff395b9a5b6d87a81c32b056ddf7394532",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-11.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-11.jpg",
+      "bytes": 182679,
+      "blobSha": "2ddcc0dd4058d99b0b1d17033087354cfa88c663",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-12.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-12.jpg",
+      "bytes": 281276,
+      "blobSha": "1b8b048e68e7b8f50a95b06fd218905d89306bc2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/alien-zone-saga-v1_orig.jpg": {
+      "path": "assets/stories/252/alien-zone-saga-v1_orig.jpg",
+      "bytes": 180516,
+      "blobSha": "0a4fd32819d511c0916a62d1a6d1cb2b70aa3b7f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
+      "checkedAt": "2026-12-06T13:11:02.155657+00:00",
       "source": "mirror"
     }
   },
