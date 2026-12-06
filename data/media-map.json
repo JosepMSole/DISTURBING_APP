@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:07:09.329234+00:00",
+  "updated": "2026-12-06T02:07:29.077622+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9049,6 +9049,162 @@
       },
       "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
       "checkedAt": "2026-12-06T02:07:09.329234+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap9-v1_orig.jpg": {
+      "path": "assets/stories/016/banner-distorsion-cap9-v1_orig.jpg",
+      "bytes": 140146,
+      "blobSha": "031d6ac225951fdb83281fbb9183c38b8303f99d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-saga-blackborder_orig.jpg": {
+      "path": "assets/stories/016/banner-distorsion-saga-blackborder_orig.jpg",
+      "bytes": 131039,
+      "blobSha": "b7fda798c630ff9920701cd138164a86d02aea78",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-a_orig.jpg": {
+      "path": "assets/stories/029/banner-ninera-blog-a_orig.jpg",
+      "bytes": 61591,
+      "blobSha": "e4a9c16f911a0d3cd45e279a8ea5e6c4b25ef682",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-b_orig.jpg": {
+      "path": "assets/stories/029/banner-ninera-blog-b_orig.jpg",
+      "bytes": 80034,
+      "blobSha": "8edd0f1715d7b042c6c188c406ffd5e6c9ee198e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-c_orig.jpg": {
+      "path": "assets/stories/029/banner-ninera-blog-c_orig.jpg",
+      "bytes": 73452,
+      "blobSha": "683cf0c4b07e5db23eb615fb47790a6c5a6bba38",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "029"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag0-tapa-v2.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag0-tapa-v2.jpg",
+      "bytes": 187512,
+      "blobSha": "2970d000ccfd5d875563cfdd5effde47846bcb5c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag1.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag1.jpg",
+      "bytes": 148070,
+      "blobSha": "25a49cf2cf1db12b074ac94cea7dd98bcca70c12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag2.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag2.jpg",
+      "bytes": 155843,
+      "blobSha": "4ef198b215f9c94467d70f945892c8f73bbb01c7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag3.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag3.jpg",
+      "bytes": 147538,
+      "blobSha": "d715bbe9d36cf96b80195e380747d9b1f5dce39b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag4.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag4.jpg",
+      "bytes": 167757,
+      "blobSha": "fbd58e534c2db1b1e8635fef1e10650796859d87",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag5.jpg": {
+      "path": "assets/stories/251/bestiario-alien-park-1-pag5.jpg",
+      "bytes": 177419,
+      "blobSha": "08a904101a178379dd5c3a4894345aadabd5b20a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-1.jpg": {
+      "path": "assets/stories/040/bolo-charanga-1.jpg",
+      "bytes": 165935,
+      "blobSha": "49e32b13b2b1e6be8784139607c0786758b922c4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "040"
+      },
+      "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
+      "checkedAt": "2026-12-06T02:07:29.077622+00:00",
       "source": "mirror"
     }
   },
