@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T15:05:47.286207+00:00",
+  "updated": "2026-12-06T15:18:27.697922+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -13092,6 +13092,19 @@
       },
       "mirroredAt": "2026-12-06T15:05:47.286207+00:00",
       "checkedAt": "2026-12-06T15:05:47.286207+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-06-micropesadillas-v4_orig.jpg": {
+      "path": "assets/extras/extra-06-micropesadillas-v4_orig.jpg",
+      "bytes": 47967,
+      "blobSha": "f319c034fd3ae2ca9f8ea574b6ae8d9fe7d99b63",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "extras"
+      },
+      "mirroredAt": "2026-12-06T15:18:27.697922+00:00",
+      "checkedAt": "2026-12-06T15:18:27.697922+00:00",
       "source": "mirror"
     }
   },
