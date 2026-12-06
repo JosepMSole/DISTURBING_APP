@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:52:07.394175+00:00",
+  "updated": "2026-12-06T16:52:30.508686+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -15757,6 +15757,162 @@
       },
       "mirroredAt": "2026-12-06T16:52:07.394175+00:00",
       "checkedAt": "2026-12-06T16:52:07.394175+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-2_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-2_orig.jpg",
+      "bytes": 165061,
+      "blobSha": "799a01a4d36e6ca5dccd8b0e945b35587515e3aa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-4_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-4_orig.jpg",
+      "bytes": 302507,
+      "blobSha": "d343cc3eed8eb699fa0b99fdc231328d092bc940",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-5_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-5_orig.jpg",
+      "bytes": 341243,
+      "blobSha": "b7cc68f8ee78277dbeb86eb1dbbde0023487d455",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-6_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-6_orig.jpg",
+      "bytes": 229675,
+      "blobSha": "ffd941ae45fc6b54ea728a789e69050cd625d829",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-7_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-7_orig.jpg",
+      "bytes": 259126,
+      "blobSha": "418bd202ab7fdfdc626cf3b5e6abefceb65a4267",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-8_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-8_orig.jpg",
+      "bytes": 288583,
+      "blobSha": "0226fb71cb3b1bf7ace1124994c552a4353a497f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-9_orig.jpg": {
+      "path": "assets/stories/099/099-2099-frame-9_orig.jpg",
+      "bytes": 309644,
+      "blobSha": "a2162fd20c53e127f5a99208ca328b7ed38cc725",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "099"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/09_orig.jpg": {
+      "path": "assets/stories/211/09_orig.jpg",
+      "bytes": 283184,
+      "blobSha": "99d5669c0b39a61daf1e8ca602e2a010decfa705",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-1_orig.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-1_orig.jpg",
+      "bytes": 186303,
+      "blobSha": "42dad11bdc4c7153c84b90bbbcc12f50af8009fa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-2_orig.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-2_orig.jpg",
+      "bytes": 159701,
+      "blobSha": "5900558c7728f5552e9513946f2a08aa2d69e05d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-3_orig.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-3_orig.jpg",
+      "bytes": 168508,
+      "blobSha": "8cef174807fbca7f4bc68a510d81e90e2a360f23",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-4_orig.jpg": {
+      "path": "assets/stories/105/105-motel-lockwood-frame-4_orig.jpg",
+      "bytes": 269951,
+      "blobSha": "0432422cb7bc844df0dcc7b226c0952ae7e4f805",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "105"
+      },
+      "mirroredAt": "2026-12-06T16:52:30.508686+00:00",
+      "checkedAt": "2026-12-06T16:52:30.508686+00:00",
       "source": "mirror"
     }
   },
