@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:59:47.287108+00:00",
+  "updated": "2026-12-06T17:00:23.875832+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -18721,6 +18721,162 @@
       },
       "mirroredAt": "2026-12-06T16:59:47.287108+00:00",
       "checkedAt": "2026-12-06T16:59:47.287108+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-4_orig.jpg": {
+      "path": "assets/stories/240/240-las-sillas-frame-4_orig.jpg",
+      "bytes": 189994,
+      "blobSha": "1565fc7ebab55c5f7f8e828062c23b6a3aac1251",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "240"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/24_orig.jpg": {
+      "path": "assets/stories/211/24_orig.jpg",
+      "bytes": 164450,
+      "blobSha": "b306f575c39b22507d5327ddd894937272b54ce0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-1_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-1_orig.jpg",
+      "bytes": 188468,
+      "blobSha": "142c5bb60be6db2fc480acacdbcb37b31167aee3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-2_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-2_orig.jpg",
+      "bytes": 215850,
+      "blobSha": "e3d617db9266bb02e23401f3d4205c8c64e680fe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-3_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-3_orig.jpg",
+      "bytes": 224081,
+      "blobSha": "bb564c9c9a10274fec9a7c5c7eb1a5608f024bea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-4_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-4_orig.jpg",
+      "bytes": 239383,
+      "blobSha": "cc33086540e478b67a96a74dc83dd81ab1556bca",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-5_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-5_orig.jpg",
+      "bytes": 243663,
+      "blobSha": "6ddce0013296f668a40b0fac1b5df55534b42230",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-6_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-6_orig.jpg",
+      "bytes": 249065,
+      "blobSha": "4a11a5ee0ddba0d1c0c04c59bfe4ddfaf683f256",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-7_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-7_orig.jpg",
+      "bytes": 204426,
+      "blobSha": "3d2739f93ea57e548b4d61c3d23fef984fdb266c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-8_orig.jpg": {
+      "path": "assets/stories/251/251-alien-park-frame-8_orig.jpg",
+      "bytes": 104285,
+      "blobSha": "8ec95c01b390918e9e2a53790d535e6ca3cf2082",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "251"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-10_orig.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-10_orig.jpg",
+      "bytes": 336130,
+      "blobSha": "eed343ff395b9a5b6d87a81c32b056ddf7394532",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/252-alien-ark-frame-11_orig.jpg": {
+      "path": "assets/stories/252/252-alien-ark-frame-11_orig.jpg",
+      "bytes": 182679,
+      "blobSha": "2ddcc0dd4058d99b0b1d17033087354cfa88c663",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "252"
+      },
+      "mirroredAt": "2026-12-06T17:00:23.875832+00:00",
+      "checkedAt": "2026-12-06T17:00:23.875832+00:00",
       "source": "mirror"
     }
   },
