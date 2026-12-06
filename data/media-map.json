@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:39:16.575721+00:00",
+  "updated": "2026-12-06T01:39:37.580289+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -1873,6 +1873,162 @@
       },
       "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
       "checkedAt": "2026-12-06T01:39:16.575721+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-6.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-6.jpg",
+      "bytes": 248979,
+      "blobSha": "a71029220dbb0c2fda7865526b44c1639492fc0b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-7.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-7.jpg",
+      "bytes": 163859,
+      "blobSha": "20fe798c44545762920a79ab9e44852d82abd2ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-8.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-8.jpg",
+      "bytes": 255824,
+      "blobSha": "c9fcd93d3729d6e8ff671a167475a2db7b0f5741",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-9_1.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-9_1.jpg",
+      "bytes": 173710,
+      "blobSha": "8decb531d66d59d91326f53509deda1b34330be0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-1.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-1.jpg",
+      "bytes": 130888,
+      "blobSha": "db71c3dc91f75ec854b8fc73c418bd7db034db71",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-2.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-2.jpg",
+      "bytes": 202494,
+      "blobSha": "9cf78740541e5f84cb216740b99a45bd7339a504",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-3.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-3.jpg",
+      "bytes": 136754,
+      "blobSha": "706d86711fdce95913c673bb00de7f87a8581a84",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-4-v2.jpg": {
+      "path": "assets/stories/015/015-el-ultimo-tren-frame-4-v2.jpg",
+      "bytes": 119952,
+      "blobSha": "c237040daa6ea4cec42f5ff02996e0fbd221024f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "015"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-01.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-01.jpg",
+      "bytes": 130759,
+      "blobSha": "7b914dcf7dbd96bf6e005ef6d9320b684e60d2d1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-01_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-01_orig.jpg",
+      "bytes": 130759,
+      "blobSha": "7b914dcf7dbd96bf6e005ef6d9320b684e60d2d1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-02.jpg": {
+      "path": "assets/stories/016/016-distorsion-virus-frame-02.jpg",
+      "bytes": 63914,
+      "blobSha": "bac1382ae5321f7e7c6d73fa6ce43d12d2ad9f12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "016"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-02_orig.jpg": {
+      "path": "assets/player/images/016-distorsion-virus-frame-02_orig.jpg",
+      "bytes": 63914,
+      "blobSha": "bac1382ae5321f7e7c6d73fa6ce43d12d2ad9f12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:39:37.580289+00:00",
+      "checkedAt": "2026-12-06T01:39:37.580289+00:00",
       "source": "mirror"
     }
   },
