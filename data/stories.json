@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-06T12:44:46.981938+00:00",
+  "updated": "2026-12-06T12:50:08.609820+00:00",
   "stories": [
     {
       "id": "074",
@@ -8,7 +8,7 @@
       "published": "2026-12-06",
       "access": "exclusive",
       "cover": "assets/stories/074/poster.jpg",
-      "featuredImage": "assets/stories/074/074-la-armadura-definitiva-frame-2.jpg",
+      "featuredImage": "assets/stories/074/074-la-armadura-definitiva-frame-6.jpg",
       "data": "./data/stories/074.json",
       "source": "https://www.disturbingstories.com/074.html",
       "protected": true,
