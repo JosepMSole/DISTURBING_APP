@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:06:06.112494+00:00",
+  "updated": "2026-12-06T02:06:27.129713+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -8581,6 +8581,162 @@
       },
       "mirroredAt": "2026-12-06T02:06:06.112494+00:00",
       "checkedAt": "2026-12-06T02:06:06.112494+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-12.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-12.jpg",
+      "bytes": 254513,
+      "blobSha": "9f4b108d0af72d49b1a30680c2218dd46595626f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-13.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-13.jpg",
+      "bytes": 266928,
+      "blobSha": "044c2723d713ea2ae23b65fc0d95067d024870e1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-14.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-14.jpg",
+      "bytes": 203834,
+      "blobSha": "a44595210bc685abf38f69818478c0468cc2a9b0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-2.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-2.jpg",
+      "bytes": 299800,
+      "blobSha": "38f6840c6acad7b8e9fc123cc6302da6dfc8fcbd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-3.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-3.jpg",
+      "bytes": 221540,
+      "blobSha": "8bb142a44aa18ba2ba27fcb57fba8a3f8a428807",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-4.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-4.jpg",
+      "bytes": 178721,
+      "blobSha": "a16d31946ec5be9fb56be393e65f6e799e9bd686",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-5.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-5.jpg",
+      "bytes": 297618,
+      "blobSha": "6a951303c0bab972f7bc201ff3e542ded859c076",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-6.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-6.jpg",
+      "bytes": 232377,
+      "blobSha": "22d242639294bb214f08a92977a0cc39ae619177",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-7.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-7.jpg",
+      "bytes": 233804,
+      "blobSha": "c049a812f3a922b044d4f158463dec4343f53e04",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-8.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-8.jpg",
+      "bytes": 222643,
+      "blobSha": "f8c566afa7c01cc4a62d74dddd093fb7d7e04233",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-9.jpg": {
+      "path": "assets/stories/287/287-dark-limits-1-frame-9.jpg",
+      "bytes": 214305,
+      "blobSha": "cfb36660e8011eab84215eccd8cae18c315702ae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "287"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/4-proyectorr_orig.jpg": {
+      "path": "assets/stories/020/4-proyectorr_orig.jpg",
+      "bytes": 103371,
+      "blobSha": "ce6fc887aaa15737a7248cbed946c972d84e9f93",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "020"
+      },
+      "mirroredAt": "2026-12-06T02:06:27.129713+00:00",
+      "checkedAt": "2026-12-06T02:06:27.129713+00:00",
       "source": "mirror"
     }
   },
