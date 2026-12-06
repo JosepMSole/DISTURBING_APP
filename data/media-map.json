@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:50:42.979059+00:00",
+  "updated": "2026-12-06T16:51:02.946198+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -15133,6 +15133,162 @@
       },
       "mirroredAt": "2026-12-06T16:50:42.979059+00:00",
       "checkedAt": "2026-12-06T16:50:42.979059+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-3_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-3_orig.jpg",
+      "bytes": 275417,
+      "blobSha": "c9cb3ef81a1f208bb4e424e85c08747fd29c82bf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-4_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-4_orig.jpg",
+      "bytes": 300576,
+      "blobSha": "054c1dc413eef349cf76a65cabb6a705f3f67f81",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-5_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-5_orig.jpg",
+      "bytes": 298764,
+      "blobSha": "326366c733d315890b549145c611ee5ab9c5bcc7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-6_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-6_orig.jpg",
+      "bytes": 270925,
+      "blobSha": "2d1b80ff7c84cc069e998128ae31ead577d8e075",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-7_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-7_orig.jpg",
+      "bytes": 267404,
+      "blobSha": "4d4b4f99c48bdd3830ece609459a6a9be6099850",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-8_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-8_orig.jpg",
+      "bytes": 318616,
+      "blobSha": "e242159ac888d4744a16b44267dec96d133fa1f9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/074-la-armadura-definitiva-frame-9_orig.jpg": {
+      "path": "assets/stories/074/074-la-armadura-definitiva-frame-9_orig.jpg",
+      "bytes": 230533,
+      "blobSha": "2629e1baf5941f6fc92542e1716e2429ea35f99f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "074"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/07_orig.jpg": {
+      "path": "assets/stories/211/07_orig.jpg",
+      "bytes": 152286,
+      "blobSha": "77a908a8faa6bed876d0279cb62455f36f739522",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-1_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-1_orig.jpg",
+      "bytes": 328645,
+      "blobSha": "d9c9012de17616103fa528256570c142a3c802b0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-2_orig.jpg",
+      "bytes": 325901,
+      "blobSha": "bf0a84d03a0f99b7b0fdffc4d219f11ede69cc32",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-3_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-3_orig.jpg",
+      "bytes": 319939,
+      "blobSha": "d0f0d75a61c820037186fbcdb9f568631d87b512",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-4_orig.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-4_orig.jpg",
+      "bytes": 325994,
+      "blobSha": "13fe088da5e5fe60959d866356aad679f6d8e9e3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T16:51:02.946198+00:00",
+      "checkedAt": "2026-12-06T16:51:02.946198+00:00",
       "source": "mirror"
     }
   },
