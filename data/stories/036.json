@@ -108,14 +108,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/036/coleccion-3.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-3_orig.jpg",
+          "href": "assets/stories/036/coleccion-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/036/coleccion-4.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-4_orig.jpg",
+          "href": "assets/stories/036/coleccion-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -202,14 +202,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/036/openart-image-i17eo90f-1739111195488-raw-psdb.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-i17eo90f-1739111195488-raw-psdb_orig.jpg",
+          "href": "assets/stories/036/openart-image-i17eo90f-1739111195488-raw-psdb_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/036/openart-image-rrumgnyf-1739111440225-raw.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-rrumgnyf-1739111440225-raw_orig.jpg",
+          "href": "assets/stories/036/openart-image-rrumgnyf-1739111440225-raw_orig.jpg",
           "alt": "",
           "caption": ""
         }

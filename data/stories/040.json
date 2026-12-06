@@ -164,14 +164,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/040/bolo-charanga-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-1_orig.jpg",
+          "href": "assets/stories/040/bolo-charanga-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/040/bolo-charanga-3.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-3_orig.jpg",
+          "href": "assets/stories/040/bolo-charanga-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -318,14 +318,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/040/bolo-charanga-2.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-2_orig.jpg",
+          "href": "assets/stories/040/bolo-charanga-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/040/bolo-charanga-4.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4_orig.jpg",
+          "href": "assets/stories/040/bolo-charanga-4_orig.jpg",
           "alt": "",
           "caption": ""
         }

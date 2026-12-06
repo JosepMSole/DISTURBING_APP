@@ -108,14 +108,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/154/relato-robado-4.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-4_orig.jpg",
+          "href": "assets/stories/154/relato-robado-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/154/relato-robado-3b.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-3b_orig.jpg",
+          "href": "assets/stories/154/relato-robado-3b_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -210,14 +210,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/154/relato-robado-2_1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-2_1_orig.jpg",
+          "href": "assets/stories/154/relato-robado-2_1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/154/relato-robado-1_1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-1_1_orig.jpg",
+          "href": "assets/stories/154/relato-robado-1_1_orig.jpg",
           "alt": "",
           "caption": ""
         }

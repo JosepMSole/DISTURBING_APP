@@ -40,7 +40,7 @@
         {
           "type": "image_link",
           "src": "assets/stories/097/097-el-libro-misterioso-frame-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-1_orig.jpg",
+          "href": "assets/stories/097/097-el-libro-misterioso-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -162,14 +162,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/097/097-el-libro-misterioso-frame-3.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-3_orig.jpg",
+          "href": "assets/stories/097/097-el-libro-misterioso-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/097/097-el-libro-misterioso-frame-4-gif.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-4-gif_orig.gif",
+          "href": "assets/stories/097/097-el-libro-misterioso-frame-4-gif_orig.gif",
           "alt": "",
           "caption": ""
         },

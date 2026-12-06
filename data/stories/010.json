@@ -101,14 +101,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/010/dissonant-christmas-ais-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dissonant-christmas-ais-1_orig.jpg",
+          "href": "assets/stories/010/dissonant-christmas-ais-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/010/dissonant-christmas-ais-2.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dissonant-christmas-ais-2_orig.jpg",
+          "href": "assets/stories/010/dissonant-christmas-ais-2_orig.jpg",
           "alt": "",
           "caption": ""
         }

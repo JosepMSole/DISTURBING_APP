@@ -44,14 +44,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/012/icarus-3.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-3_orig.jpg",
+          "href": "assets/stories/012/icarus-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/012/icarus-gif.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-gif_orig.gif",
+          "href": "assets/stories/012/icarus-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -166,14 +166,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/012/icarus-1_1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-1_1_orig.jpg",
+          "href": "assets/stories/012/icarus-1_1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/012/icarus-2_1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-2_1_orig.jpg",
+          "href": "assets/stories/012/icarus-2_1_orig.jpg",
           "alt": "",
           "caption": ""
         }

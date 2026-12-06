@@ -36,7 +36,7 @@
         {
           "type": "image_link",
           "src": "assets/stories/003/003-93d-gif-1.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-1_orig.gif",
+          "href": "assets/stories/003/003-93d-gif-1_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -255,7 +255,7 @@
         {
           "type": "image_link",
           "src": "assets/stories/003/003-93d-gif-10.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-10_orig.gif",
+          "href": "assets/stories/003/003-93d-gif-10_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -274,7 +274,7 @@
         {
           "type": "image_link",
           "src": "assets/stories/003/plano-93d-final-explode-gif.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-explode-gif_orig.gif",
+          "href": "assets/stories/003/plano-93d-final-explode-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -332,7 +332,7 @@
         {
           "type": "image_link",
           "src": "assets/stories/003/93d-2007.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/93d-2007_orig.jpg",
+          "href": "assets/stories/003/93d-2007_orig.jpg",
           "alt": "Picture",
           "caption": ""
         },

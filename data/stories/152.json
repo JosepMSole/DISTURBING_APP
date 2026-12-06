@@ -258,14 +258,14 @@
         {
           "type": "image_link",
           "src": "assets/stories/152/ultimo-marciano-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1_orig.jpg",
+          "href": "assets/stories/152/ultimo-marciano-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
           "src": "assets/stories/152/ultimo-marciano-2.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-2_orig.jpg",
+          "href": "assets/stories/152/ultimo-marciano-2_orig.jpg",
           "alt": "",
           "caption": ""
         }
