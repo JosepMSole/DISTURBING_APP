@@ -5,8 +5,8 @@
   "published": "2026-02-15",
   "access": "public",
   "source": "https://www.disturbingstories.com/049.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/049.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2.gif",
+  "cover": "assets/stories/049/poster.jpg",
+  "featuredImage": "assets/stories/049/far-far-west-gif-2.gif",
   "book": "04",
   "year": "1886",
   "categories": [
@@ -27,14 +27,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1_orig.gif",
+          "src": "assets/stories/049/far-far-west-gif-1.gif",
+          "href": "assets/player/images/far-far-west-gif-1_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-1.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
@@ -93,15 +93,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-2_1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-2_1_orig.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-2_1.jpg",
+          "href": "assets/player/images/049-far-far-west-frame-2_1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2_orig.gif",
+          "src": "assets/stories/049/far-far-west-gif-2.gif",
+          "href": "assets/player/images/far-far-west-gif-2_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -135,14 +135,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-3.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-4.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -193,15 +193,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-5.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-5_orig.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-5.jpg",
+          "href": "assets/player/images/049-far-far-west-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-6.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-6_orig.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-6.jpg",
+          "href": "assets/player/images/049-far-far-west-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -247,7 +247,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-7.jpg",
+          "src": "assets/stories/049/049-far-far-west-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-7_orig.jpg",
           "alt": "",
           "caption": ""

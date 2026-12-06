@@ -5,8 +5,8 @@
   "published": "2026-10-25",
   "access": "public",
   "source": "https://www.disturbingstories.com/270.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/270.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-1.jpg",
+  "cover": "assets/stories/270/poster.jpg",
+  "featuredImage": "assets/stories/270/270-reinsertada-frame-1.jpg",
   "book": "06",
   "year": "2777",
   "categories": [
@@ -31,14 +31,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-1.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-2.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -221,14 +221,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-3.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-4.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -535,14 +535,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-5.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-6.jpg",
+          "src": "assets/stories/270/270-reinsertada-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/270-reinsertada-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -562,7 +562,7 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/extra-reinsertada-amalgam-evolve-v1.jpg?1792858431",
+          "src": "assets/stories/270/extra-reinsertada-amalgam-evolve-v1.jpg",
           "alt": "Picture",
           "caption": ""
         }

@@ -4,25 +4,25 @@
       "file": "93DELTA - BSO 2007.mp3",
       "durationSeconds": 637,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-2_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-3_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-4_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-5_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-6_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-7_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-8_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-9_orig.gif"
+        "assets/player/images/003-93d-gif-2_orig.gif",
+        "assets/player/images/003-93d-gif-3_orig.gif",
+        "assets/player/images/003-93d-gif-4_orig.gif",
+        "assets/player/images/003-93d-gif-5_orig.gif",
+        "assets/player/images/003-93d-gif-6_orig.gif",
+        "assets/player/images/003-93d-gif-7_orig.gif",
+        "assets/player/images/003-93d-gif-8_orig.gif",
+        "assets/player/images/003-93d-gif-9_orig.gif"
       ]
     },
     {
       "file": "95DELTA - Special Theme 2026.mp3",
       "durationSeconds": 160,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-1_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-4_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-3_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-5_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-spaceship-gif_orig.gif"
+        "assets/player/images/017-plan-95-delta-frame-1_orig.jpg",
+        "assets/player/images/017-plan-95-delta-frame-4_orig.jpg",
+        "assets/player/images/017-plan-95-delta-frame-3_orig.jpg",
+        "assets/player/images/017-plan-95-delta-frame-5_orig.jpg",
+        "assets/player/images/plano-93d-final-spaceship-gif_orig.gif"
       ]
     },
     {
@@ -44,9 +44,9 @@
       "file": "DARK LIMITS - COAST STORM.mp3",
       "durationSeconds": 215,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-3_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-2_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-1_orig.jpg"
+        "assets/player/images/153-frame-3_orig.jpg",
+        "assets/player/images/153-frame-2_orig.jpg",
+        "assets/player/images/153-frame-1_orig.jpg"
       ]
     },
     {
@@ -58,132 +58,132 @@
       "file": "DARK LIMITS - PUZZLES - Main Theme.mp3",
       "durationSeconds": 88,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-momento-cero-gif-2_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-2_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-3_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-4_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-5-gif_orig.gif"
+        "assets/player/images/dark-limits-momento-cero-gif-2_orig.gif",
+        "assets/player/images/153-frame-2_orig.jpg",
+        "assets/player/images/153-frame-3_orig.jpg",
+        "assets/player/images/046-dark-limits-activation-frame-4_orig.jpg",
+        "assets/player/images/046-dark-limits-activation-frame-5-gif_orig.gif"
       ]
     },
     {
       "file": "DARK LIMITS - ZERO MOMENT.mp3",
       "durationSeconds": 190,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-momento-cero-gif-2_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dark-limits-momento-cero-gif-3.gif?1742572887",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-5_orig.jpg"
+        "assets/player/images/dark-limits-momento-cero-gif-2_orig.gif",
+        "assets/stories/004/dark-limits-momento-cero-gif-3.gif",
+        "assets/player/images/momento-cero-5_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VENDETTA 1 - Owen Phelps.mp3",
       "durationSeconds": 183,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-1_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-6_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-19_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-21_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-07_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-10_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-22_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-23_orig.jpg"
+        "assets/stories/069/069-frame-1_orig.jpg",
+        "assets/stories/069/069-frame-6_orig.jpg",
+        "assets/stories/069/069-frame-19_orig.jpg",
+        "assets/stories/069/069-frame-21_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-07_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-08_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-10_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-22_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-23_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VENDETTA 2 - CODA Finale.mp3",
       "durationSeconds": 123,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-02_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-05_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-07_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-08_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-13_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-16_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-18_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-24_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-31_orig.jpg"
+        "assets/player/images/026-distorsion-vendetta-frame-02_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-05_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-07_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-08_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-13_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-16_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-18_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-24_orig.jpg",
+        "assets/player/images/026-distorsion-vendetta-frame-31_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VIRUS 1 - Tumba.mp3",
       "durationSeconds": 317,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-01_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-02_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-04_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-05_orig.jpg"
+        "assets/player/images/016-distorsion-virus-frame-01_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-02_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-04_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-05_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VIRUS 2 - Otro Phelps.mp3",
       "durationSeconds": 305,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-09_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-10_orig.jpg"
+        "assets/player/images/016-distorsion-virus-frame-08_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-09_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-10_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VIRUS 3 - Refinamiento.mp3",
       "durationSeconds": 216,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-11_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-14_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-13_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-15_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-16_orig.jpg"
+        "assets/player/images/016-distorsion-virus-frame-11_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-14_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-13_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-15_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-16_orig.jpg"
       ]
     },
     {
       "file": "DISTORSION VIRUS 4 - Aldea.mp3",
       "durationSeconds": 309,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-17_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-20_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-19_orig.jpg"
+        "assets/player/images/016-distorsion-virus-frame-17_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-20_orig.jpg",
+        "assets/player/images/016-distorsion-virus-frame-19_orig.jpg"
       ]
     },
     {
       "file": "DISTURBING THEME - BOOK 5.mp3",
       "durationSeconds": 121,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-5-wideimage1_orig.jpg"
+        "assets/avatar/media/book-5-wideimage1_orig.jpg"
       ]
     },
     {
       "file": "DISTURBING THEME - EPIC LUX OPENING.mp3",
       "durationSeconds": 140,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-13-sept-2026-00-54-13_orig.png"
+        "assets/player/images/chatgpt-image-13-sept-2026-00-54-13_orig.png"
       ]
     },
     {
       "file": "DISTURBING THEME - FORGOTTEN ISLAND.mp3",
       "durationSeconds": 130,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-13-sept-2026-00-51-08_3.png"
+        "assets/player/images/chatgpt-image-13-sept-2026-00-51-08_3.png"
       ]
     },
     {
       "file": "DISTURBING THEME - NIHILIST.mp3",
       "durationSeconds": 93,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/chatgpt-image-13-sept-2026-01-11-42_orig.png"
+        "assets/player/images/chatgpt-image-13-sept-2026-01-11-42_orig.png"
       ]
     },
     {
       "file": "FAR FAR WEST - Complete Score 2025.mp3",
       "durationSeconds": 647,
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-2_orig.gif",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-2_1_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-5_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/049-far-far-west-frame-6_orig.jpg"
+        "assets/player/images/far-far-west-gif-1_orig.gif",
+        "assets/player/images/far-far-west-gif-2_orig.gif",
+        "assets/player/images/049-far-far-west-frame-2_1_orig.jpg",
+        "assets/player/images/049-far-far-west-frame-5_orig.jpg",
+        "assets/player/images/049-far-far-west-frame-6_orig.jpg"
       ]
     }
   ],
   "schema": 3,
   "source": "assets/player/audio",
-  "updated": "2026-09-21T00:25:14.727858+00:00"
+  "updated": "2026-12-06T02:24:33.402733+00:00"
 }

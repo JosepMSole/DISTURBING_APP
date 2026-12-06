@@ -5,8 +5,8 @@
   "published": "2025-04-20",
   "access": "public",
   "source": "https://www.disturbingstories.com/012.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/012.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-1_1.jpg",
+  "cover": "assets/stories/012/poster.jpg",
+  "featuredImage": "assets/stories/012/icarus-1_1.jpg",
   "book": "01",
   "year": "2073",
   "categories": [
@@ -43,14 +43,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-3.jpg",
+          "src": "assets/stories/012/icarus-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-gif.gif",
+          "src": "assets/stories/012/icarus-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-gif_orig.gif",
           "alt": "",
           "caption": ""
@@ -165,14 +165,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-1_1.jpg",
+          "src": "assets/stories/012/icarus-1_1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-1_1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-2_1.jpg",
+          "src": "assets/stories/012/icarus-2_1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/icarus-2_1_orig.jpg",
           "alt": "",
           "caption": ""

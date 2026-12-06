@@ -5,8 +5,8 @@
   "published": "2026-10-18",
   "access": "public",
   "source": "https://www.disturbingstories.com/044.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/044.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-12.jpg",
+  "cover": "assets/stories/044/poster.jpg",
+  "featuredImage": "assets/stories/044/044-carnaval-en-venecia-frame-12.jpg",
   "book": "06",
   "year": "1988",
   "categories": [
@@ -31,14 +31,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-1.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-2.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -69,14 +69,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-3.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-4.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -155,14 +155,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-5.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-6.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -205,14 +205,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-7.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-8.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
@@ -243,14 +243,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-9.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-9_orig.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-9.jpg",
+          "href": "assets/stories/044/044-carnaval-en-venecia-frame-9_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-10.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-10_orig.jpg",
           "alt": "",
           "caption": ""
@@ -309,14 +309,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-11.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-11.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-11_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-12.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-12.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-12_orig.jpg",
           "alt": "",
           "caption": ""
@@ -374,7 +374,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-9_orig.jpg",
+          "src": "assets/stories/044/044-carnaval-en-venecia-frame-9_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -388,13 +388,13 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mapa-atlantis-1_orig.jpg",
+          "src": "assets/stories/044/mapa-atlantis-1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mapa-abyssara-1_orig.jpg",
+          "src": "assets/stories/044/mapa-abyssara-1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -416,7 +416,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ciudad-atlantea-de-m-rmol-y-oro_orig.png",
+          "src": "assets/stories/044/ciudad-atlantea-de-m-rmol-y-oro_orig.png",
           "alt": "Foto",
           "caption": ""
         },
@@ -466,28 +466,28 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-1.jpg",
+          "src": "assets/stories/044/links-atlantis-1.jpg",
           "href": "https://www.worldhistory.org/trans/es/1-754/la-atlantida/",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-2.jpg",
+          "src": "assets/stories/044/links-atlantis-2.jpg",
           "href": "https://historia.nationalgeographic.com.es/a/tartessos-ciudad-iberica-oro-plata-comercio-misteriosa_20480",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-3.jpg",
+          "src": "assets/stories/044/links-atlantis-3.jpg",
           "href": "https://es.wikipedia.org/wiki/Atl%C3%A1ntida",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/links-atlantis-4.jpg",
+          "src": "assets/stories/044/links-atlantis-4.jpg",
           "href": "https://www.uhu.es/publicaciones/ojs/index.php/erebea/article/view/2969",
           "alt": "",
           "caption": ""

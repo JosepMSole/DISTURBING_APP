@@ -5,8 +5,8 @@
   "published": "2026-11-15",
   "access": "public",
   "source": "https://www.disturbingstories.com/287.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/287.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-7.jpg",
+  "cover": "assets/stories/287/poster.jpg",
+  "featuredImage": "assets/stories/287/287-dark-limits-1-frame-7.jpg",
   "book": "06",
   "year": "2020",
   "categories": [
@@ -19,7 +19,7 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-1_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -101,21 +101,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-1.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-2.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-2_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-2_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -201,21 +201,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-3.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-4.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-3_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-3_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -337,28 +337,28 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-5.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-6.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-7.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-4_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-4_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -520,28 +520,28 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-8.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-9.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-9.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-9_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-10.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-10_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-5_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-5_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -591,21 +591,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-11.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-11.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-11_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-12.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-12.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-12_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits1-banner-6_orig.jpg",
+          "src": "assets/stories/287/darklimits1-banner-6_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -671,21 +671,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-13.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-13.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-13_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-14.jpg",
+          "src": "assets/stories/287/287-dark-limits-1-frame-14.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/287-dark-limits-1-frame-14_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/continuara.png?1791764409",
+          "src": "assets/stories/287/continuara.png",
           "alt": "Foto",
           "caption": ""
         }
@@ -704,7 +704,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-prelude-4_orig.jpg",
+          "src": "assets/stories/287/dark-limits-prelude-4_orig.jpg",
           "href": "https://www.disturbingstories.com/dark-limits-prelude.html",
           "alt": "Foto",
           "caption": ""

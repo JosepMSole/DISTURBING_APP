@@ -5,8 +5,8 @@
   "published": "2026-03-01",
   "access": "public",
   "source": "https://www.disturbingstories.com/023.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/023.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04.jpg",
+  "cover": "assets/stories/023/poster.jpg",
+  "featuredImage": "assets/stories/023/023-dark-limits-otro-lado-frame-04.jpg",
   "book": "04",
   "year": "2020",
   "categories": [
@@ -20,7 +20,7 @@
       "blocks": [
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-4-final-saga-dark-limits-prelude-v4.jpg?1769738963",
+          "src": "assets/stories/023/book-4-final-saga-dark-limits-prelude-v4.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -30,7 +30,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-prelude-1_orig.jpg",
+          "src": "assets/stories/023/dark-limits-prelude-1_orig.jpg",
           "href": "https://www.disturbingstories.com/dark-limits-prelude.html",
           "alt": "Foto",
           "caption": ""
@@ -53,14 +53,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-01.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-01.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-01_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-02.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-02.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-02_orig.jpg",
           "alt": "",
           "caption": ""
@@ -91,15 +91,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-03.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-03.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-03_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04_orig.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-04.jpg",
+          "href": "assets/sagas/media/023-dark-limits-otro-lado-frame-04_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -117,14 +117,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-05.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-05.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-05_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-06.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-06.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-06_orig.jpg",
           "alt": "",
           "caption": ""
@@ -147,14 +147,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-07.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-07.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-07_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-08.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-08.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-08_orig.jpg",
           "alt": "",
           "caption": ""
@@ -173,14 +173,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-09.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-09.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-09_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-10.jpg",
+          "src": "assets/stories/023/023-dark-limits-otro-lado-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-10_orig.jpg",
           "alt": "",
           "caption": ""
@@ -212,7 +212,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/darklimitspuzzles-cartridge-2_1.png?1769739797",
+          "src": "assets/stories/023/darklimitspuzzles-cartridge-2_1.png",
           "href": "https://www.disturbingstories.com/darklimitspuzzles.html",
           "alt": "Foto",
           "caption": ""

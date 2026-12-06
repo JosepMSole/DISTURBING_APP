@@ -5,8 +5,8 @@
   "published": "2026-03-08",
   "access": "public",
   "source": "https://www.disturbingstories.com/016.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/016.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-16.jpg",
+  "cover": "assets/stories/016/poster.jpg",
+  "featuredImage": "assets/stories/016/016-distorsion-virus-frame-16.jpg",
   "book": "04",
   "year": "2023",
   "categories": [
@@ -23,7 +23,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-saga-blackborder_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-saga-blackborder_orig.jpg",
           "href": "https://www.disturbingstories.com/distorsion-saga.html",
           "alt": "Foto",
           "caption": ""
@@ -34,7 +34,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap7-v1_2.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap7-v1_2.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -48,15 +48,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-01.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-01_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-01.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-01_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-02.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-02_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-02.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-02_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -150,15 +150,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-03.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-03.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-03_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-04.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-04_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-04.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-04_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -232,21 +232,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-05.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-05_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-05.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-05_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-06.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-06.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-06_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap8-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap8-v1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -268,15 +268,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-07.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-07_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-07.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-07_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-08_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-08.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-08_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -422,15 +422,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-09.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-09_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-09.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-09_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-10.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-10_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-10.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-10_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -448,7 +448,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap9-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap9-v1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -466,14 +466,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-11.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-11_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-11.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-11_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-12.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-12.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-12_orig.jpg",
           "alt": "",
           "caption": ""
@@ -496,15 +496,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-13.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-13_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-13.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-13_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-14.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-14_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-14.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-14_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -570,15 +570,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-15.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-15_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-15.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-15_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-16.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-16_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-16.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-16_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -596,7 +596,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap10-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap10-v1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -642,14 +642,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-17.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-17_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-17.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-17_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-18.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-18.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-18_orig.jpg",
           "alt": "",
           "caption": ""
@@ -716,15 +716,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-19.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-19_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-19.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-19_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-20.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-distorsion-virus-frame-20_orig.jpg",
+          "src": "assets/stories/016/016-distorsion-virus-frame-20.jpg",
+          "href": "assets/player/images/016-distorsion-virus-frame-20_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -746,7 +746,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/concluira-1_orig.png",
+          "src": "assets/stories/016/concluira-1_orig.png",
           "alt": "Foto",
           "caption": ""
         }
@@ -770,28 +770,28 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap7-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap7-v1_orig.jpg",
           "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=11s",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap8-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap8-v1_orig.jpg",
           "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=327s",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap9-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap9-v1_orig.jpg",
           "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=632s",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap10-v1_orig.jpg",
+          "src": "assets/stories/016/banner-distorsion-cap10-v1_orig.jpg",
           "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=848s",
           "alt": "Foto",
           "caption": ""

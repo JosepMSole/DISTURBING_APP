@@ -5,8 +5,8 @@
   "published": "2025-10-25",
   "access": "public",
   "source": "https://www.disturbingstories.com/097.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/097.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-3.jpg",
+  "cover": "assets/stories/097/poster.jpg",
+  "featuredImage": "assets/stories/097/097-el-libro-misterioso-frame-3.jpg",
   "book": "03",
   "year": "2018",
   "categories": [
@@ -39,15 +39,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-1.jpg",
+          "src": "assets/stories/097/097-el-libro-misterioso-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-2.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-2_orig.jpg",
+          "src": "assets/stories/097/097-el-libro-misterioso-frame-2.jpg",
+          "href": "assets/avatar/media/097-el-libro-misterioso-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -161,14 +161,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-3.jpg",
+          "src": "assets/stories/097/097-el-libro-misterioso-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-4-gif.gif",
+          "src": "assets/stories/097/097-el-libro-misterioso-frame-4-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-4-gif_orig.gif",
           "alt": "",
           "caption": ""
@@ -292,7 +292,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/libromisterioso-michel_orig.jpg",
+          "src": "assets/stories/097/libromisterioso-michel_orig.jpg",
           "alt": "Picture",
           "caption": ""
         }

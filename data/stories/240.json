@@ -5,8 +5,8 @@
   "published": "2026-06-28",
   "access": "public",
   "source": "https://www.disturbingstories.com/240.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/240.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-2.jpg",
+  "cover": "assets/stories/240/poster.jpg",
+  "featuredImage": "assets/stories/240/240-las-sillas-frame-2.jpg",
   "book": "05",
   "year": "2003",
   "categories": [
@@ -31,14 +31,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-1.jpg",
+          "src": "assets/stories/240/240-las-sillas-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-2.jpg",
+          "src": "assets/stories/240/240-las-sillas-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -93,14 +93,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-3.jpg",
+          "src": "assets/stories/240/240-las-sillas-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-4.jpg",
+          "src": "assets/stories/240/240-las-sillas-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/240-las-sillas-frame-4_orig.jpg",
           "alt": "",
           "caption": ""

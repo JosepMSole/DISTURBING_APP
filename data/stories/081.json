@@ -5,8 +5,8 @@
   "published": "2026-11-29",
   "access": "public",
   "source": "https://www.disturbingstories.com/081.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/081.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2.jpg",
+  "cover": "assets/stories/081/poster.jpg",
+  "featuredImage": "assets/stories/081/081-la-navidad-del-grumblin-frame-2.jpg",
   "book": "06",
   "year": "2026",
   "categories": [
@@ -35,14 +35,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-1.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -73,14 +73,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-3.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-4.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -143,14 +143,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-5.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-6.jpg",
+          "src": "assets/stories/081/081-la-navidad-del-grumblin-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -202,7 +202,7 @@
       "blocks": [
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/game-05-fechorias-navidenas.png?1795963451",
+          "src": "assets/stories/081/game-05-fechorias-navidenas.png",
           "href": "https://www.disturbingstories.com/fechoriasnavidenas.html",
           "alt": "Foto",
           "caption": ""

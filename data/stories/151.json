@@ -5,8 +5,8 @@
   "published": "2025-04-06",
   "access": "public",
   "source": "https://www.disturbingstories.com/151.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/151.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-3.jpg",
+  "cover": "assets/stories/151/poster.jpg",
+  "featuredImage": "assets/stories/151/lost-creature-3.jpg",
   "book": "01",
   "year": "2006",
   "categories": [
@@ -71,14 +71,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-1.jpg",
+          "src": "assets/stories/151/lost-creature-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-2.jpg",
+          "src": "assets/stories/151/lost-creature-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -173,14 +173,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-3.jpg",
+          "src": "assets/stories/151/lost-creature-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-4.jpg",
+          "src": "assets/stories/151/lost-creature-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lost-creature-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -191,7 +191,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/la-trilogia-de-atlas-3_3.jpg",
+          "src": "assets/stories/151/la-trilogia-de-atlas-3_3.jpg",
           "href": "https://www.disturbingstories.com/trilogia-de-atlas.html",
           "alt": "Foto",
           "caption": ""
@@ -207,7 +207,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/4-copia_1.jpg",
+          "src": "assets/stories/151/4-copia_1.jpg",
           "alt": "Picture",
           "caption": ""
         }
@@ -222,68 +222,68 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-anunci-1_orig.jpg",
+          "src": "assets/stories/151/metanimals-anunci-1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-1.jpg",
+          "src": "assets/stories/151/metanimals-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-cover-2.jpg",
+          "src": "assets/stories/151/metanimals-cover-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-cover-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-2-cover-1.jpg",
+          "src": "assets/stories/151/metanimals-2-cover-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-2-cover-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-3-cover-1.jpg",
+          "src": "assets/stories/151/metanimals-3-cover-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-3-cover-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-cover-6.jpg",
+          "src": "assets/stories/151/metanimals-cover-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-cover-6_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-side-1.jpg",
+          "src": "assets/stories/151/metanimals-side-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-side-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/banner-tff-12.jpg?1741804834",
+          "src": "assets/stories/151/banner-tff-12.jpg",
           "href": "https://thefakesfactory.blogspot.com/2022/05/240-metanimals-quest.html",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-2025-01_orig.jpg",
+          "src": "assets/stories/151/metanimals-2025-01_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/metanimals-2025-02_orig.jpg",
+          "src": "assets/stories/151/metanimals-2025-02_orig.jpg",
           "alt": "Foto",
           "caption": ""
         }

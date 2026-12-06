@@ -5,8 +5,8 @@
   "published": "2026-02-08",
   "access": "public",
   "source": "https://www.disturbingstories.com/251.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/251.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-2.jpg",
+  "cover": "assets/stories/251/poster.jpg",
+  "featuredImage": "assets/stories/251/251-alien-park-frame-2.jpg",
   "book": "04",
   "year": "2356",
   "categories": [
@@ -27,14 +27,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-1.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-2.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -69,14 +69,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-3.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-4.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -127,14 +127,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-5.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-6.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -189,14 +189,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-7.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-8.jpg",
+          "src": "assets/stories/251/251-alien-park-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/251-alien-park-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
@@ -236,42 +236,42 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag0-tapa-v2.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag0-tapa-v2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag0-tapa-v2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag1.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag2.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag3.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag4.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag5.jpg",
+          "src": "assets/stories/251/bestiario-alien-park-1-pag5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bestiario-alien-park-1-pag5_orig.jpg",
           "alt": "",
           "caption": ""

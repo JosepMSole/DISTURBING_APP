@@ -5,8 +5,8 @@
   "published": "2025-03-30",
   "access": "public",
   "source": "https://www.disturbingstories.com/004.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/004.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-momento-cero-gif-2.gif",
+  "cover": "assets/stories/004/poster.jpg",
+  "featuredImage": "assets/stories/004/dark-limits-momento-cero-gif-2.gif",
   "book": "01",
   "year": "2020",
   "categories": [
@@ -73,15 +73,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-3.jpg",
+          "src": "assets/stories/004/momento-cero-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-momento-cero-gif-2.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-momento-cero-gif-2_orig.gif",
+          "src": "assets/stories/004/dark-limits-momento-cero-gif-2.gif",
+          "href": "assets/player/images/dark-limits-momento-cero-gif-2_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -159,7 +159,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dark-limits-momento-cero-gif-3.gif?1742572887",
+          "src": "assets/stories/004/dark-limits-momento-cero-gif-3.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -241,15 +241,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-4.jpg",
+          "src": "assets/stories/004/momento-cero-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-5.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/momento-cero-5_orig.jpg",
+          "src": "assets/stories/004/momento-cero-5.jpg",
+          "href": "assets/player/images/momento-cero-5_orig.jpg",
           "alt": "",
           "caption": ""
         }
@@ -288,7 +288,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/darklimits-trailer1-poster2-finalista_1.jpg",
+          "src": "assets/stories/004/darklimits-trailer1-poster2-finalista_1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/darklimits-trailer1-poster2-finalista_1.jpg",
           "alt": "Picture",
           "caption": ""

@@ -5,8 +5,8 @@
   "published": "2025-08-03",
   "access": "public",
   "source": "https://www.disturbingstories.com/153.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/153.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-3.jpg",
+  "cover": "assets/stories/153/poster.jpg",
+  "featuredImage": "assets/stories/153/153-frame-3.jpg",
   "book": "02",
   "year": "2020",
   "categories": [
@@ -71,15 +71,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-1_orig.jpg",
+          "src": "assets/stories/153/153-frame-1.jpg",
+          "href": "assets/player/images/153-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-2.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-2_orig.jpg",
+          "src": "assets/stories/153/153-frame-2.jpg",
+          "href": "assets/player/images/153-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
@@ -141,21 +141,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-3.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-3_orig.jpg",
+          "src": "assets/stories/153/153-frame-3.jpg",
+          "href": "assets/player/images/153-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-4.jpg",
+          "src": "assets/stories/153/153-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-prelude-1_orig.jpg",
+          "src": "assets/stories/023/dark-limits-prelude-1_orig.jpg",
           "href": "https://www.disturbingstories.com/dark-limits-prelude.html",
           "alt": "",
           "caption": ""
@@ -171,7 +171,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lighthouse-v3b_orig.jpg",
+          "src": "assets/stories/153/lighthouse-v3b_orig.jpg",
           "alt": "Picture",
           "caption": ""
         }

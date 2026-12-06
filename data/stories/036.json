@@ -5,8 +5,8 @@
   "published": "2025-03-23",
   "access": "public",
   "source": "https://www.disturbingstories.com/036.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/036.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-4.jpg",
+  "cover": "assets/stories/036/poster.jpg",
+  "featuredImage": "assets/stories/036/coleccion-4.jpg",
   "book": "01",
   "year": "2186",
   "categories": [
@@ -107,14 +107,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-3.jpg",
+          "src": "assets/stories/036/coleccion-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-4.jpg",
+          "src": "assets/stories/036/coleccion-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/coleccion-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -201,14 +201,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-i17eo90f-1739111195488-raw-psdb.jpg",
+          "src": "assets/stories/036/openart-image-i17eo90f-1739111195488-raw-psdb.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-i17eo90f-1739111195488-raw-psdb_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-rrumgnyf-1739111440225-raw.jpg",
+          "src": "assets/stories/036/openart-image-rrumgnyf-1739111440225-raw.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-rrumgnyf-1739111440225-raw_orig.jpg",
           "alt": "",
           "caption": ""

@@ -5,8 +5,8 @@
   "published": "2026-11-22",
   "access": "public",
   "source": "https://www.disturbingstories.com/237.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/237.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-2.jpg",
+  "cover": "assets/stories/237/poster.jpg",
+  "featuredImage": "assets/stories/237/237-la-ultima-discusion-frame-2.jpg",
   "book": "06",
   "year": "2030",
   "categories": [
@@ -35,14 +35,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-1.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-2.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -101,14 +101,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-3.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-4.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -151,14 +151,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-5.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-6.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -305,14 +305,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-7.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-8.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
@@ -355,14 +355,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-9.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-9.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-9_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-10.jpg",
+          "src": "assets/stories/237/237-la-ultima-discusion-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/237-la-ultima-discusion-frame-10_orig.jpg",
           "alt": "",
           "caption": ""

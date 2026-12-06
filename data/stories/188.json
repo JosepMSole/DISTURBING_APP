@@ -5,8 +5,8 @@
   "published": "2026-06-07",
   "access": "public",
   "source": "https://www.disturbingstories.com/188.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/188.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-2.jpg",
+  "cover": "assets/stories/188/poster.jpg",
+  "featuredImage": "assets/stories/188/188-inodoro-frame-2.jpg",
   "book": "05",
   "year": "2027",
   "categories": [
@@ -72,14 +72,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-1.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-2.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -134,14 +134,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-3.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-4.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -280,14 +280,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-5.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-6.jpg",
+          "src": "assets/stories/188/188-inodoro-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/188-inodoro-frame-6_orig.jpg",
           "alt": "",
           "caption": ""

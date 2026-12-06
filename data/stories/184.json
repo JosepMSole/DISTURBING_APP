@@ -5,8 +5,8 @@
   "published": "2025-06-30",
   "access": "public",
   "source": "https://www.disturbingstories.com/184.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/184.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-5.jpg",
+  "cover": "assets/stories/184/poster.jpg",
+  "featuredImage": "assets/stories/184/184-frame-5.jpg",
   "book": "02",
   "year": "2637",
   "categories": [
@@ -51,14 +51,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-1_orig.jpg",
+          "src": "assets/stories/184/184-frame-1.jpg",
+          "href": "assets/avatar/media/184-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-2.jpg",
+          "src": "assets/stories/184/184-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -81,14 +81,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-0.jpg",
+          "src": "assets/stories/184/184-frame-0.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-0_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-3.jpg",
+          "src": "assets/stories/184/184-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
@@ -203,14 +203,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-4.jpg",
+          "src": "assets/stories/184/184-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-5.jpg",
+          "src": "assets/stories/184/184-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-5_orig.jpg",
           "alt": "",
           "caption": ""

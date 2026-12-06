@@ -5,8 +5,8 @@
   "published": "2025-11-23",
   "access": "public",
   "source": "https://www.disturbingstories.com/160.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/160.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-2-gif.gif",
+  "cover": "assets/stories/160/poster.jpg",
+  "featuredImage": "assets/stories/160/160-brainstorming-frame-2-gif.gif",
   "book": "03",
   "year": "2025",
   "categories": [
@@ -60,14 +60,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-1.jpg",
+          "src": "assets/stories/160/160-brainstorming-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-2-gif.gif",
+          "src": "assets/stories/160/160-brainstorming-frame-2-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-2-gif_orig.gif",
           "alt": "",
           "caption": ""
@@ -90,14 +90,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-3-gif.gif",
+          "src": "assets/stories/160/160-brainstorming-frame-3-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-3-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-4.jpg",
+          "src": "assets/stories/160/160-brainstorming-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -208,14 +208,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-5.jpg",
+          "src": "assets/stories/160/160-brainstorming-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-6.jpg",
+          "src": "assets/stories/160/160-brainstorming-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/160-brainstorming-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -271,7 +271,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/mcsuzan-classic-trilogy.jpg?1760290457",
+          "src": "assets/stories/160/mcsuzan-classic-trilogy.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mcsuzan-classic-trilogy_orig.jpg",
           "alt": "Picture",
           "caption": ""
@@ -287,14 +287,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/006-v2-blocked.jpg",
+          "src": "assets/stories/160/006-v2-blocked.jpg",
           "href": "https://www.disturbingstories.com/006.html",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/006-frame-2.jpg",
+          "src": "assets/stories/006/006-frame-2.jpg",
           "href": "https://www.disturbingstories.com/006.html",
           "alt": "",
           "caption": ""

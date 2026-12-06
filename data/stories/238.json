@@ -5,8 +5,8 @@
   "published": "2025-11-30",
   "access": "public",
   "source": "https://www.disturbingstories.com/238.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/238.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-2.jpg",
+  "cover": "assets/stories/238/poster.jpg",
+  "featuredImage": "assets/stories/238/238-acueducto-maldito-frame-2.jpg",
   "book": "03",
   "year": "2009",
   "categories": [
@@ -36,14 +36,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-1.jpg",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-2.jpg",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -162,14 +162,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-3-gif.gif",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-3-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-3-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-4.jpg",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -264,14 +264,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-5-gif.gif",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-5-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-5-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-6-gif.gif",
+          "src": "assets/stories/238/238-acueducto-maldito-frame-6-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/238-acueducto-maldito-frame-6-gif_orig.gif",
           "alt": "",
           "caption": ""
@@ -303,7 +303,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/acueductetgn.jpg?1760291963",
+          "src": "assets/stories/238/acueductetgn.jpg",
           "href": "https://www.tarragonaturisme.cat/es/monumento/acueducto-de-les-ferreres-o-pont-del-diablemht",
           "alt": "Picture",
           "caption": ""

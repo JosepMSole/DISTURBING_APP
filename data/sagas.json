@@ -9,7 +9,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_ATLAS%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_ATLAS%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/interno-3_orig.jpg",
+      "extraImage": "assets/sagas/media/interno-3_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -34,7 +34,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_DELTAFILES%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_DELTAFILES%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/017-plan-95-delta-frame-1_orig.jpg",
+      "extraImage": "assets/player/images/017-plan-95-delta-frame-1_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -63,7 +63,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_AZEL%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_AZEL%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/005-frame-1_orig.jpg",
+      "extraImage": "assets/sagas/media/005-frame-1_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -100,7 +100,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_DARKLIMITSPRELUDE%20-%20EXT2.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_DARKLIMITSPRELUDE%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/023-dark-limits-otro-lado-frame-04_orig.jpg",
+      "extraImage": "assets/sagas/media/023-dark-limits-otro-lado-frame-04_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -129,7 +129,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_HERMANOS%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_HERMANOS%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-1_orig.jpg",
+      "extraImage": "assets/sagas/media/028-frames-1_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -158,7 +158,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_GIDEON%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_GIDEON%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/157-frame-3_orig.jpg",
+      "extraImage": "assets/sagas/media/157-frame-3_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -187,7 +187,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_BLACKZODIAK%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_BLACKZODIAK%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/274-frame-1_orig.jpg",
+      "extraImage": "assets/sagas/media/274-frame-1_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -220,7 +220,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_DISTORSION%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_DISTORSION%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-distorsion-vendetta-frame-08_orig.jpg",
+      "extraImage": "assets/player/images/026-distorsion-vendetta-frame-08_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -249,7 +249,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_RAVEN%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_RAVEN%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/163-frame-2_orig.jpg",
+      "extraImage": "assets/sagas/media/163-frame-2_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -274,7 +274,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_TARRACOFILES%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_TARRACO%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-2_orig.jpg",
+      "extraImage": "assets/sagas/media/209-guardian-pretorio-frame-2_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -299,7 +299,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_DOLOR%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_DOLOR%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/180-dolor-por-caida-frame-3_orig.jpg",
+      "extraImage": "assets/sagas/media/180-dolor-por-caida-frame-3_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -324,7 +324,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_McSUZAN%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_McSUZAN%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-6_orig.jpg",
+      "extraImage": "assets/sagas/media/174-cabezas-perdidas-frame-6_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -349,7 +349,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_COLECCIONISTA%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_COLECCIONISTA%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/136-coleccion-frame-12_orig.jpg",
+      "extraImage": "assets/sagas/media/136-coleccion-frame-12_orig.jpg",
       "parts": [
         {
           "order": 1,
@@ -367,5 +367,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-09-12T22:14:03.798639+00:00"
+  "updated": "2026-12-06T02:24:33.402733+00:00"
 }

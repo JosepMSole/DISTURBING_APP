@@ -5,8 +5,8 @@
   "published": "2025-04-06",
   "access": "public",
   "source": "https://www.disturbingstories.com/040.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/040.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4.jpg",
+  "cover": "assets/stories/040/poster.jpg",
+  "featuredImage": "assets/stories/040/bolo-charanga-4.jpg",
   "book": "01",
   "year": "2024",
   "categories": [
@@ -163,14 +163,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-1.jpg",
+          "src": "assets/stories/040/bolo-charanga-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-3.jpg",
+          "src": "assets/stories/040/bolo-charanga-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-3_orig.jpg",
           "alt": "",
           "caption": ""
@@ -317,14 +317,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-2.jpg",
+          "src": "assets/stories/040/bolo-charanga-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-2_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4.jpg",
+          "src": "assets/stories/040/bolo-charanga-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/bolo-charanga-4_orig.jpg",
           "alt": "",
           "caption": ""

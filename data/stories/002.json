@@ -5,8 +5,8 @@
   "published": "2025-03-23",
   "access": "public",
   "source": "https://www.disturbingstories.com/002.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/002.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/3b.jpg?1742003114",
+  "cover": "assets/stories/002/poster.jpg",
+  "featuredImage": "assets/stories/002/3b.jpg",
   "book": "01",
   "year": "2051",
   "categories": [
@@ -23,7 +23,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/3b.jpg?1742003114",
+          "src": "assets/stories/002/3b.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -97,14 +97,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-ao8e2mrp-1739117875493-raw-psd.jpg",
+          "src": "assets/stories/002/openart-image-ao8e2mrp-1739117875493-raw-psd.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-ao8e2mrp-1739117875493-raw-psd_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-p3vctgpd-1739116898827-raw-psd.jpg",
+          "src": "assets/stories/002/openart-image-p3vctgpd-1739116898827-raw-psd.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/openart-image-p3vctgpd-1739116898827-raw-psd_orig.jpg",
           "alt": "",
           "caption": ""

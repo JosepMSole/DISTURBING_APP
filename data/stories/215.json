@@ -5,8 +5,8 @@
   "published": "2026-02-22",
   "access": "public",
   "source": "https://www.disturbingstories.com/215.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/215.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-8.jpg",
+  "cover": "assets/stories/215/poster.jpg",
+  "featuredImage": "assets/stories/215/215-skincare-frame-8.jpg",
   "book": "04",
   "year": "2036",
   "categories": [
@@ -31,14 +31,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-1.jpg",
+          "src": "assets/stories/215/215-skincare-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-2.jpg",
+          "src": "assets/stories/215/215-skincare-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -89,14 +89,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-4.jpg",
+          "src": "assets/stories/215/215-skincare-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-3.jpg",
+          "src": "assets/stories/215/215-skincare-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
@@ -187,14 +187,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-5.jpg",
+          "src": "assets/stories/215/215-skincare-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-6.jpg",
+          "src": "assets/stories/215/215-skincare-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -329,14 +329,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-7.jpg",
+          "src": "assets/stories/215/215-skincare-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-8.jpg",
+          "src": "assets/stories/215/215-skincare-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/215-skincare-frame-8_orig.jpg",
           "alt": "",
           "caption": ""

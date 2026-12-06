@@ -5,8 +5,8 @@
   "published": "2025-10-19",
   "access": "public",
   "source": "https://www.disturbingstories.com/015.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/015.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-2.jpg",
+  "cover": "assets/stories/015/poster.jpg",
+  "featuredImage": "assets/stories/015/015-el-ultimo-tren-frame-2.jpg",
   "book": "03",
   "year": "2109",
   "categories": [
@@ -63,14 +63,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-1.jpg",
+          "src": "assets/stories/015/015-el-ultimo-tren-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-2.jpg",
+          "src": "assets/stories/015/015-el-ultimo-tren-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -277,14 +277,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-3.jpg",
+          "src": "assets/stories/015/015-el-ultimo-tren-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-4-v2.jpg",
+          "src": "assets/stories/015/015-el-ultimo-tren-frame-4-v2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/015-el-ultimo-tren-frame-4-v2_orig.jpg",
           "alt": "",
           "caption": ""

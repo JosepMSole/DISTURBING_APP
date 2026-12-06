@@ -5,8 +5,8 @@
   "published": "2025-04-13",
   "access": "public",
   "source": "https://www.disturbingstories.com/020.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/020.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4b.jpg",
+  "cover": "assets/stories/020/poster.jpg",
+  "featuredImage": "assets/stories/020/proyector-4b.jpg",
   "book": "01",
   "year": "2023",
   "categories": [
@@ -195,14 +195,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-3.jpg",
+          "src": "assets/stories/020/proyector-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4c.jpg",
+          "src": "assets/stories/020/proyector-4c.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4c_orig.jpg",
           "alt": "",
           "caption": ""
@@ -293,14 +293,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/brain-projector-a.jpg",
+          "src": "assets/stories/020/brain-projector-a.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/brain-projector-a_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4b.jpg",
+          "src": "assets/stories/020/proyector-4b.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/proyector-4b_orig.jpg",
           "alt": "",
           "caption": ""
@@ -316,7 +316,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/4-proyectorr_orig.jpg",
+          "src": "assets/stories/020/4-proyectorr_orig.jpg",
           "alt": "Picture",
           "caption": ""
         }

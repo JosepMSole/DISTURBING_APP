@@ -6,7 +6,7 @@
       "free": true,
       "requirement": null,
       "name": "Charchar",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/aquatika-3_orig.jpg"
+      "heroBackground": "assets/avatar/media/aquatika-3_orig.jpg"
     },
     {
       "id": "avatar2",
@@ -14,7 +14,7 @@
       "free": true,
       "requirement": null,
       "name": "Eve",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/184-frame-1_orig.jpg"
+      "heroBackground": "assets/avatar/media/184-frame-1_orig.jpg"
     },
     {
       "id": "avatar3",
@@ -22,7 +22,7 @@
       "free": true,
       "requirement": null,
       "name": "Virgilius",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/021-frame-2.jpg"
+      "heroBackground": "assets/stories/021/021-frame-2.jpg"
     },
     {
       "id": "avatar4",
@@ -30,7 +30,7 @@
       "free": true,
       "requirement": null,
       "name": "Gideon",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-frame-8_orig.jpg"
+      "heroBackground": "assets/avatar/media/168-jason-gideon-frame-8_orig.jpg"
     },
     {
       "id": "avatar5",
@@ -38,7 +38,7 @@
       "free": true,
       "requirement": null,
       "name": "Raven",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/163-frame-1.jpg"
+      "heroBackground": "assets/stories/163/163-frame-1.jpg"
     },
     {
       "id": "avatar6",
@@ -49,13 +49,13 @@
         "storyId": "025"
       },
       "name": "ORG.419",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/025-raven-frame-08_orig.jpg"
+      "heroBackground": "assets/avatar/media/025-raven-frame-08_orig.jpg"
     },
     {
       "id": "avatar7",
       "name": "Zenito",
       "file": "assets/avatar/avatar7.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-4_orig.jpg",
+      "heroBackground": "assets/avatar/media/178-zenito-frame-4_orig.jpg",
       "free": false,
       "requirement": {
         "type": "external"
@@ -65,7 +65,7 @@
       "id": "avatar8",
       "name": "Book#1",
       "file": "assets/avatar/avatar8.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-1-wideimage1_orig.jpg",
+      "heroBackground": "assets/avatar/media/book-1-wideimage1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_book",
@@ -76,7 +76,7 @@
       "id": "avatar9",
       "name": "Book#2",
       "file": "assets/avatar/avatar9.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-2-wideimage1_orig.jpg",
+      "heroBackground": "assets/avatar/media/book-2-wideimage1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_book",
@@ -87,7 +87,7 @@
       "id": "avatar10",
       "name": "Book#3",
       "file": "assets/avatar/avatar10.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-3-wideimage1_orig.jpg",
+      "heroBackground": "assets/avatar/media/book-3-wideimage1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_book",
@@ -98,7 +98,7 @@
       "id": "avatar11",
       "name": "Book#4",
       "file": "assets/avatar/avatar11.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-4-wideimage1_orig.jpg",
+      "heroBackground": "assets/avatar/media/book-4-wideimage1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_book",
@@ -109,7 +109,7 @@
       "id": "avatar12",
       "name": "Book#5",
       "file": "assets/avatar/avatar12.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/book-5-wideimage1_orig.jpg",
+      "heroBackground": "assets/avatar/media/book-5-wideimage1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_book",
@@ -120,7 +120,7 @@
       "id": "avatar13",
       "name": "Exterior",
       "file": "assets/avatar/avatar13.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-7_orig.jpg",
+      "heroBackground": "assets/avatar/media/091-conflicto-lunar-1-frame-7_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_story",
@@ -131,7 +131,7 @@
       "id": "avatar14",
       "name": "Libro",
       "file": "assets/avatar/avatar14.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/097-el-libro-misterioso-frame-2_orig.jpg",
+      "heroBackground": "assets/avatar/media/097-el-libro-misterioso-frame-2_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_story",
@@ -142,7 +142,7 @@
       "id": "avatar15",
       "name": "Neuro",
       "file": "assets/avatar/avatar15.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/006-frame-1_orig.jpg",
+      "heroBackground": "assets/avatar/media/006-frame-1_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_story",
@@ -153,7 +153,7 @@
       "id": "avatar16",
       "name": "Guardián",
       "file": "assets/avatar/avatar16.jpg",
-      "heroBackground": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/209-guardian-pretorio-frame-6_orig.jpg",
+      "heroBackground": "assets/avatar/media/209-guardian-pretorio-frame-6_orig.jpg",
       "free": false,
       "requirement": {
         "type": "read_story",
@@ -162,5 +162,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-10-26T02:05:55.376159+00:00"
+  "updated": "2026-12-06T02:24:33.401736+00:00"
 }

@@ -5,8 +5,8 @@
   "published": "2025-07-20",
   "access": "public",
   "source": "https://www.disturbingstories.com/069.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/069.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-15_orig.jpg",
+  "cover": "assets/stories/069/poster.jpg",
+  "featuredImage": "assets/stories/069/069-frame-15_orig.jpg",
   "book": "02",
   "year": "2010",
   "categories": [
@@ -39,7 +39,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-1_orig.jpg",
+          "src": "assets/stories/069/069-frame-1_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -61,7 +61,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-2_orig.jpg",
+          "src": "assets/stories/069/069-frame-2_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -83,7 +83,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-3_1.jpg",
+          "src": "assets/stories/069/069-frame-3_1.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -109,7 +109,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-4_orig.jpg",
+          "src": "assets/stories/069/069-frame-4_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -119,7 +119,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-5_orig.jpg",
+          "src": "assets/stories/069/069-frame-5_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -173,7 +173,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-6_orig.jpg",
+          "src": "assets/stories/069/069-frame-6_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -203,7 +203,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-7_orig.jpg",
+          "src": "assets/stories/069/069-frame-7_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -225,7 +225,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-8_orig.jpg",
+          "src": "assets/stories/069/069-frame-8_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -247,7 +247,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-9_orig.jpg",
+          "src": "assets/stories/069/069-frame-9_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -273,7 +273,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-10_orig.jpg",
+          "src": "assets/stories/069/069-frame-10_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -323,7 +323,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-11_orig.jpg",
+          "src": "assets/stories/069/069-frame-11_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -341,7 +341,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-12_orig.jpg",
+          "src": "assets/stories/069/069-frame-12_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -359,7 +359,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-13_orig.jpg",
+          "src": "assets/stories/069/069-frame-13_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -393,7 +393,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-14_orig.jpg",
+          "src": "assets/stories/069/069-frame-14_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -435,7 +435,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-15_orig.jpg",
+          "src": "assets/stories/069/069-frame-15_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -457,7 +457,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-16_orig.jpg",
+          "src": "assets/stories/069/069-frame-16_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -487,7 +487,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-17_orig.jpg",
+          "src": "assets/stories/069/069-frame-17_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -537,7 +537,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-18_orig.jpg",
+          "src": "assets/stories/069/069-frame-18_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -631,7 +631,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-19_orig.jpg",
+          "src": "assets/stories/069/069-frame-19_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -665,7 +665,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-20_orig.jpg",
+          "src": "assets/stories/069/069-frame-20_orig.jpg",
           "alt": "Foto",
           "caption": ""
         },
@@ -687,7 +687,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-21_orig.jpg",
+          "src": "assets/stories/069/069-frame-21_orig.jpg",
           "alt": "Foto",
           "caption": ""
         }
@@ -706,14 +706,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/generic-webserie_orig.jpg",
+          "src": "assets/stories/069/generic-webserie_orig.jpg",
           "href": "https://www.disturbingstories.com/distorsion-webserie.html",
           "alt": "Picture",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/disturbing-stories-distorsion-webserie-2010-13.jpg?1748958787",
+          "src": "assets/stories/069/disturbing-stories-distorsion-webserie-2010-13.jpg",
           "href": "https://www.disturbingstories.com/distorsion-webserie.html",
           "alt": "Picture",
           "caption": ""

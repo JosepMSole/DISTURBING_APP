@@ -5,8 +5,8 @@
   "published": "2025-11-09",
   "access": "public",
   "source": "https://www.disturbingstories.com/007.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/007.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-4b.jpg",
+  "cover": "assets/stories/007/poster.jpg",
+  "featuredImage": "assets/stories/007/007-infection-frame-4b.jpg",
   "book": "03",
   "year": "2023",
   "categories": [
@@ -60,14 +60,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-1.jpg",
+          "src": "assets/stories/007/007-infection-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-2.jpg",
+          "src": "assets/stories/007/007-infection-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -122,14 +122,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-3.jpg",
+          "src": "assets/stories/007/007-infection-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-4b.jpg",
+          "src": "assets/stories/007/007-infection-frame-4b.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-4b_orig.jpg",
           "alt": "",
           "caption": ""
@@ -168,14 +168,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-5b.jpg",
+          "src": "assets/stories/007/007-infection-frame-5b.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-5b_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-6b.jpg",
+          "src": "assets/stories/007/007-infection-frame-6b.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-infection-frame-6b_orig.jpg",
           "alt": "",
           "caption": ""
@@ -218,7 +218,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/007-infection-gif-1.gif?1760269704",
+          "src": "assets/stories/007/007-infection-gif-1.gif",
           "alt": "Foto",
           "caption": ""
         }
@@ -257,7 +257,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-full-saga-v0-temp-1.jpg?1760267151",
+          "src": "assets/stories/007/distorsion-full-saga-v0-temp-1.jpg",
           "href": "https://www.disturbingstories.com/distorsion-webserie.html",
           "alt": "Picture",
           "caption": ""
@@ -268,7 +268,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2.jpg?1760267157",
+          "src": "assets/stories/007/distorsion-2.jpg",
           "href": "https://www.disturbingstories.com/distorsion-saga.html",
           "alt": "Picture",
           "caption": ""

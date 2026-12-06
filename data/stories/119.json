@@ -5,8 +5,8 @@
   "published": "2026-07-12",
   "access": "public",
   "source": "https://www.disturbingstories.com/119.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/119.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-4.jpg",
+  "cover": "assets/stories/119/poster.jpg",
+  "featuredImage": "assets/stories/119/119-aula-de-repaso-frame-4.jpg",
   "book": "05",
   "year": "2014",
   "categories": [
@@ -43,14 +43,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-1.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-2.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -69,14 +69,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-3.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-4.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -259,14 +259,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-5.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-6.jpg",
+          "src": "assets/stories/119/119-aula-de-repaso-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/119-aula-de-repaso-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -285,7 +285,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/atrevete-epilogo-nora-web.png?1779666349",
+          "src": "assets/stories/119/atrevete-epilogo-nora-web.png",
           "href": "https://www.disturbingstories.com/epilogonora.html",
           "alt": "",
           "caption": ""

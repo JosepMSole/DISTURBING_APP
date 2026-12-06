@@ -5,8 +5,8 @@
   "published": "2025-11-02",
   "access": "public",
   "source": "https://www.disturbingstories.com/029.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/029.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-5_orig.gif",
+  "cover": "assets/stories/029/poster.jpg",
+  "featuredImage": "assets/stories/029/029-se-busca-ni-era-gif-5_orig.gif",
   "book": "03",
   "year": "2032",
   "categories": [
@@ -35,7 +35,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/029-se-busca-ni-era-gif-1.gif?1760237088",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-1.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -65,7 +65,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-2_orig.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-2_orig.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -119,7 +119,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-3_orig.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-3_orig.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -189,7 +189,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-4_orig.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-4_orig.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -227,7 +227,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-5_orig.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-5_orig.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -253,7 +253,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-gif-6_orig.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-gif-6_orig.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -323,14 +323,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-1.jpg",
+          "src": "assets/stories/029/029-se-busca-ni-era-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-2-gif.gif",
+          "src": "assets/stories/029/029-se-busca-ni-era-frame-2-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/029-se-busca-ni-era-frame-2-gif_orig.gif",
           "alt": "",
           "caption": ""
@@ -341,7 +341,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/una-historia-de-hermanos-1.jpg?1760374621",
+          "src": "assets/stories/029/una-historia-de-hermanos-1.jpg",
           "href": "https://www.disturbingstories.com/historia-hermanos.html",
           "alt": "Foto",
           "caption": ""
@@ -379,7 +379,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-b_orig.jpg",
+          "src": "assets/stories/029/banner-ninera-blog-b_orig.jpg",
           "href": "https://viandagrafica.blogspot.com/2013/09/cortometraje-se-busca-ninera.html",
           "alt": "Picture",
           "caption": ""
@@ -390,7 +390,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-a_orig.jpg",
+          "src": "assets/stories/029/banner-ninera-blog-a_orig.jpg",
           "href": "https://viandagrafica.blogspot.com/search?q=ni%C3%B1era",
           "alt": "Picture",
           "caption": ""
@@ -401,8 +401,8 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-c_orig.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-c_orig.jpg",
+          "src": "assets/stories/029/banner-ninera-blog-c_orig.jpg",
+          "href": "assets/stories/029/banner-ninera-blog-c_orig.jpg",
           "alt": "Picture",
           "caption": ""
         }

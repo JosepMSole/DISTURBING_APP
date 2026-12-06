@@ -5,8 +5,8 @@
   "published": "2026-03-15",
   "access": "public",
   "source": "https://www.disturbingstories.com/148.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/148.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-6.jpg",
+  "cover": "assets/stories/148/poster.jpg",
+  "featuredImage": "assets/stories/148/148-cristal-trombon-frame-6.jpg",
   "book": "04",
   "year": "2018",
   "categories": [
@@ -28,14 +28,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-1.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-2.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -70,14 +70,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-3.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-4.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -92,14 +92,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-5.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-6.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -114,7 +114,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/notas-cristal-trombon.png?1769715769",
+          "src": "assets/stories/148/notas-cristal-trombon.png",
           "alt": "Foto",
           "caption": ""
         },
@@ -140,14 +140,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-7.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-8.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
@@ -166,14 +166,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-9.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-9.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-9_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-10.jpg",
+          "src": "assets/stories/148/148-cristal-trombon-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-10_orig.jpg",
           "alt": "",
           "caption": ""
@@ -189,7 +189,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/cristall-trombo-link1_orig.jpg",
+          "src": "assets/stories/148/cristall-trombo-link1_orig.jpg",
           "href": "https://caticat.cat/heritageobject/mdmb-11204--cristall-trombo-membranofon-baschet-francois-2007--2007/",
           "alt": "Picture",
           "caption": ""

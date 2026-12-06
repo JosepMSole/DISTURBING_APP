@@ -5,7 +5,7 @@
       "number": 1,
       "title": "Presentación del Proyecto",
       "book": "1",
-      "poster": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-01-presentacion-del-proyecto-v1_orig.jpg",
+      "poster": "assets/extras/extra-01-presentacion-del-proyecto-v1_orig.jpg",
       "image": "",
       "text": "Descubre qué es Disturbing Stories",
       "link": "https://www.disturbingstories.com/extra-01.html",
@@ -16,7 +16,7 @@
       "number": 2,
       "title": "Los Supuestos de Virgilius",
       "book": "2",
-      "poster": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-02-los-supuestos-de-virgilius-v2_orig.jpg",
+      "poster": "assets/extras/extra-02-los-supuestos-de-virgilius-v2_orig.jpg",
       "image": "",
       "text": "Compara tu ética con la del androide Virgilius mediante un test de 15 cuestiones...",
       "link": "",
@@ -27,7 +27,7 @@
       "number": 3,
       "title": "AB INITIO: The Disturbing Origin",
       "book": "3",
-      "poster": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-03-333-ab-initio-the-disturbing-origin-v9_orig.jpg",
+      "poster": "assets/extras/extra-03-333-ab-initio-the-disturbing-origin-v9_orig.jpg",
       "image": "",
       "text": "Disturbing Stories es un proyecto que se ha fraguado a lo largo de más de 25 años hasta llegar a su actual versión, y tuvo algunas iteraciones previas que vale la pena explicar.",
       "link": "https://www.disturbingstories.com/extra-03.html",
@@ -38,7 +38,7 @@
       "number": 4,
       "title": "Disturbing Timeline: Primer Fragmento",
       "book": "4",
-      "poster": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-04-disturbing-timeline-1-v3_orig.jpg",
+      "poster": "assets/extras/extra-04-disturbing-timeline-1-v3_orig.jpg",
       "image": "",
       "text": "Explora la línea de tiempo y ubica las primeras 50 stories publicadas.",
       "link": "",
@@ -49,7 +49,7 @@
       "number": 5,
       "title": "Distorsion: CODA",
       "book": "5",
-      "poster": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-05-distorsion-coda-v4_orig.jpg",
+      "poster": "assets/stories/026/extra-05-distorsion-coda-v4_orig.jpg",
       "image": "",
       "text": "Aclara todas tus dudas sobre la saga Distorsion con esta experiencia interactiva.",
       "link": "",
@@ -57,5 +57,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-09-12T00:56:14.956222+00:00"
+  "updated": "2026-12-06T02:24:33.401736+00:00"
 }

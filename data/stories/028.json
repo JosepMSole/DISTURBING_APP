@@ -5,8 +5,8 @@
   "published": "2025-08-10",
   "access": "public",
   "source": "https://www.disturbingstories.com/028.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/028.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-3.jpg",
+  "cover": "assets/stories/028/poster.jpg",
+  "featuredImage": "assets/stories/028/028-frames-3.jpg",
   "book": "02",
   "year": "2002",
   "categories": [
@@ -63,14 +63,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-1.jpg",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-1_orig.jpg",
+          "src": "assets/stories/028/028-frames-1.jpg",
+          "href": "assets/sagas/media/028-frames-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-2.jpg",
+          "src": "assets/stories/028/028-frames-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -137,14 +137,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-3.jpg",
+          "src": "assets/stories/028/028-frames-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-4.jpg",
+          "src": "assets/stories/028/028-frames-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -191,21 +191,21 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-5.jpg",
+          "src": "assets/stories/028/028-frames-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-6.jpg",
+          "src": "assets/stories/028/028-frames-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/028-frames-6_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/una-historia-de-hermanos-1_orig.jpg",
+          "src": "assets/stories/028/una-historia-de-hermanos-1_orig.jpg",
           "href": "https://www.disturbingstories.com/historia-hermanos.html",
           "alt": "",
           "caption": ""

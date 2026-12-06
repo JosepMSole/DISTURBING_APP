@@ -5,8 +5,8 @@
   "published": "2025-04-20",
   "access": "public",
   "source": "https://www.disturbingstories.com/152.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/152.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/last-martian-loop-1.gif?1739217170",
+  "cover": "assets/stories/152/poster.jpg",
+  "featuredImage": "assets/stories/152/last-martian-loop-1.gif",
   "book": "01",
   "year": "2099",
   "categories": [
@@ -111,7 +111,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/last-martian-loop-1.gif?1739217170",
+          "src": "assets/stories/152/last-martian-loop-1.gif",
           "alt": "Foto",
           "caption": ""
         },
@@ -257,14 +257,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1.jpg",
+          "src": "assets/stories/152/ultimo-marciano-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-2.jpg",
+          "src": "assets/stories/152/ultimo-marciano-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -280,7 +280,7 @@
         },
         {
           "type": "image",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/portadalastmartian_orig.jpg",
+          "src": "assets/stories/152/portadalastmartian_orig.jpg",
           "alt": "Picture",
           "caption": ""
         }

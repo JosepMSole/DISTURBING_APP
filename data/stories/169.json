@@ -5,8 +5,8 @@
   "published": "2026-11-01",
   "access": "public",
   "source": "https://www.disturbingstories.com/169.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/169.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-2.jpg",
+  "cover": "assets/stories/169/poster.jpg",
+  "featuredImage": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-2.jpg",
   "book": "06",
   "year": "1964",
   "categories": [
@@ -35,14 +35,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-1.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-1.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-1_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-2.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-2.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-2_orig.jpg",
           "alt": "",
           "caption": ""
@@ -77,14 +77,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-3.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-3.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-3_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-4.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-4.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-4_orig.jpg",
           "alt": "",
           "caption": ""
@@ -123,14 +123,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-5.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-5.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-5_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-6.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-6.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-6_orig.jpg",
           "alt": "",
           "caption": ""
@@ -193,14 +193,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-7.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-7.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-7_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-8.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-8.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-8_orig.jpg",
           "alt": "",
           "caption": ""
@@ -255,14 +255,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-9.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-9.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-9_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-10.jpg",
+          "src": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-10.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-10_orig.jpg",
           "alt": "",
           "caption": ""

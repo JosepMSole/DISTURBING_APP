@@ -5,8 +5,8 @@
   "published": "2025-12-07",
   "access": "public",
   "source": "https://www.disturbingstories.com/003.html",
-  "cover": "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/003.jpg",
-  "featuredImage": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-9.gif",
+  "cover": "assets/stories/003/poster.jpg",
+  "featuredImage": "assets/stories/003/003-93d-gif-9.gif",
   "book": "03",
   "year": "2099",
   "categories": [
@@ -35,15 +35,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-1.gif",
+          "src": "assets/stories/003/003-93d-gif-1.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-1_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-2.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-2_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-2.gif",
+          "href": "assets/player/images/003-93d-gif-2_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -81,15 +81,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-3.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-3_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-3.gif",
+          "href": "assets/player/images/003-93d-gif-3_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-4.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-4_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-4.gif",
+          "href": "assets/player/images/003-93d-gif-4_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -163,15 +163,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-5.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-5_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-5.gif",
+          "href": "assets/player/images/003-93d-gif-5_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-6.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-6_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-6.gif",
+          "href": "assets/player/images/003-93d-gif-6_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -213,15 +213,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-7.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-7_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-7.gif",
+          "href": "assets/player/images/003-93d-gif-7_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-8.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-8_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-8.gif",
+          "href": "assets/player/images/003-93d-gif-8_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -247,14 +247,14 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-9.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-9_orig.gif",
+          "src": "assets/stories/003/003-93d-gif-9.gif",
+          "href": "assets/player/images/003-93d-gif-9_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-10.gif",
+          "src": "assets/stories/003/003-93d-gif-10.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/003-93d-gif-10_orig.gif",
           "alt": "",
           "caption": ""
@@ -273,15 +273,15 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-explode-gif.gif",
+          "src": "assets/stories/003/plano-93d-final-explode-gif.gif",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-explode-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-spaceship-gif.gif",
-          "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/plano-93d-final-spaceship-gif_orig.gif",
+          "src": "assets/stories/003/plano-93d-final-spaceship-gif.gif",
+          "href": "assets/player/images/plano-93d-final-spaceship-gif_orig.gif",
           "alt": "",
           "caption": ""
         },
@@ -291,7 +291,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/the-delta-files-2.jpg?1760293543",
+          "src": "assets/stories/003/the-delta-files-2.jpg",
           "href": "https://www.disturbingstories.com/the-delta-files.html",
           "alt": "Foto",
           "caption": ""
@@ -331,7 +331,7 @@
         },
         {
           "type": "image_link",
-          "src": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/93d-2007.jpg?1760294530",
+          "src": "assets/stories/003/93d-2007.jpg",
           "href": "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/93d-2007_orig.jpg",
           "alt": "Picture",
           "caption": ""
