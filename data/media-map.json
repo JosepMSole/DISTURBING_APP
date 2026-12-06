@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:01:57.135612+00:00",
+  "updated": "2026-12-06T02:02:18.192851+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -6865,6 +6865,162 @@
       },
       "mirroredAt": "2026-12-06T02:01:57.135612+00:00",
       "checkedAt": "2026-12-06T02:01:57.135612+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-5.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-5.jpg",
+      "bytes": 208953,
+      "blobSha": "faafcc4115d77877bb99a71409a56a83c0858f48",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-6b.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-6b.jpg",
+      "bytes": 99590,
+      "blobSha": "27c9fc3dafb219de72b41ca480f99d8d2bdf8be7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-7.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-7.jpg",
+      "bytes": 109405,
+      "blobSha": "aacb805c219b79757c3b730d7ba2bfdff84df284",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/171-feliz-horror-nuevo-frame-8.jpg": {
+      "path": "assets/stories/171/171-feliz-horror-nuevo-frame-8.jpg",
+      "bytes": 155604,
+      "blobSha": "a2b6abd1ab1409c5df717142da746770f88ccb63",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "171"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-1.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-1.jpg",
+      "bytes": 153241,
+      "blobSha": "4a67bfd4b862551af221995236a8603efaef4868",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-2.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-2.jpg",
+      "bytes": 145911,
+      "blobSha": "ce5946ced7a7eccebdf0ca27f20cf241383976cc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-3.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-3.jpg",
+      "bytes": 149028,
+      "blobSha": "f31eecb87c387f7ea676f5972d7ae8b4f2938bbf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-4.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-4.jpg",
+      "bytes": 141660,
+      "blobSha": "4eb3781affa594194664276dc3586dbca91b049a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-5.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-5.jpg",
+      "bytes": 215287,
+      "blobSha": "1c4de0db5afd234eeeb5b8d850af0fa1b5c703c6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-6.jpg": {
+      "path": "assets/stories/174/174-cabezas-perdidas-frame-6.jpg",
+      "bytes": 265319,
+      "blobSha": "76f21a3404102b3efc897910a1eebf21cc18aca3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "174"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/174-cabezas-perdidas-frame-6_orig.jpg": {
+      "path": "assets/sagas/media/174-cabezas-perdidas-frame-6_orig.jpg",
+      "bytes": 265319,
+      "blobSha": "76f21a3404102b3efc897910a1eebf21cc18aca3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "sagas"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/178-zenito-frame-1.jpg": {
+      "path": "assets/stories/178/178-zenito-frame-1.jpg",
+      "bytes": 137259,
+      "blobSha": "ae23083c967837a087ddec5b6ec2efb9e67e5fe9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "178"
+      },
+      "mirroredAt": "2026-12-06T02:02:18.192851+00:00",
+      "checkedAt": "2026-12-06T02:02:18.192851+00:00",
       "source": "mirror"
     }
   },
