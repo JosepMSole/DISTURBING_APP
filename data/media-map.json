@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:46:47.846032+00:00",
+  "updated": "2026-12-06T16:47:08.287199+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -13417,6 +13417,162 @@
       },
       "mirroredAt": "2026-12-06T16:46:47.846032+00:00",
       "checkedAt": "2026-12-06T16:46:47.846032+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-07_orig.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-07_orig.jpg",
+      "bytes": 161615,
+      "blobSha": "dc4aa032d2a197781cb078490fbd1526323c7a8c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-08_orig.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-08_orig.jpg",
+      "bytes": 227451,
+      "blobSha": "942e6bbb1b111f164718f59aa52dbdb31c1d805f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-09_orig.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-09_orig.jpg",
+      "bytes": 174518,
+      "blobSha": "4c2541b6e1f55feb9f19d5286b727e25beca8075",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/008-rugidos-en-la-lluvia-frame-10_orig.jpg": {
+      "path": "assets/stories/008/008-rugidos-en-la-lluvia-frame-10_orig.jpg",
+      "bytes": 132120,
+      "blobSha": "b3d2a8205123e4a67dbefb5741eceb0ecbac876e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "008"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-1_orig.jpg": {
+      "path": "assets/stories/009/009-frame-1_orig.jpg",
+      "bytes": 87977,
+      "blobSha": "046e74cb06b4ab9e09e5196aad3e5666b8922183",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-2_orig.jpg": {
+      "path": "assets/stories/009/009-frame-2_orig.jpg",
+      "bytes": 95082,
+      "blobSha": "8414f918484f95dfdc8aa996b1c3e87c3a529292",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-3_orig.jpg": {
+      "path": "assets/stories/009/009-frame-3_orig.jpg",
+      "bytes": 105851,
+      "blobSha": "d5c4a9b361f59936a7741f9836868c55aec1da24",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-4_orig.jpg": {
+      "path": "assets/stories/009/009-frame-4_orig.jpg",
+      "bytes": 75322,
+      "blobSha": "f8cd1aaa89a6ac7135be39e9d517913d16ef8766",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-5_orig.jpg": {
+      "path": "assets/stories/009/009-frame-5_orig.jpg",
+      "bytes": 107169,
+      "blobSha": "4ff07a21341a7a3c41e9a785838cc4001270b6f2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/009-frame-6_orig.jpg": {
+      "path": "assets/stories/009/009-frame-6_orig.jpg",
+      "bytes": 108351,
+      "blobSha": "9c207db1c2d8fc8a536db660acc28f21e823dcda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "009"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-10_1_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-10_1_orig.jpg",
+      "bytes": 304087,
+      "blobSha": "df69948d08ce096846ef320b29d5a157d236e67a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-1_orig.jpg": {
+      "path": "assets/stories/013/013-growl-island-frame-1_orig.jpg",
+      "bytes": 166479,
+      "blobSha": "ee23324b617fae54a26857489437303174fe6389",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "013"
+      },
+      "mirroredAt": "2026-12-06T16:47:08.287199+00:00",
+      "checkedAt": "2026-12-06T16:47:08.287199+00:00",
       "source": "mirror"
     }
   },
