@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:52:52.838230+00:00",
+  "updated": "2026-12-06T16:53:33.659628+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -16069,6 +16069,162 @@
       },
       "mirroredAt": "2026-12-06T16:52:52.838230+00:00",
       "checkedAt": "2026-12-06T16:52:52.838230+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/10_orig.jpg": {
+      "path": "assets/stories/211/10_orig.jpg",
+      "bytes": 296667,
+      "blobSha": "de911a1ee88c82622a6536540ba736a0be195237",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-10_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-10_orig.jpg",
+      "bytes": 260932,
+      "blobSha": "c3c0bd3abc4cd62c46b47d150a25208507090d12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-11_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-11_orig.jpg",
+      "bytes": 304914,
+      "blobSha": "010167c6585a604b3352ae84e92c8ad73a1b6456",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-12_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-12_orig.jpg",
+      "bytes": 116571,
+      "blobSha": "91844c77181b369e45600c25fc066907cb0b5cfa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-1_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-1_orig.jpg",
+      "bytes": 251734,
+      "blobSha": "1b98c7ac71d51aac867979dadc5f2afd914f3663",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-2_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-2_orig.jpg",
+      "bytes": 269137,
+      "blobSha": "a253993fcfc099ddd7a41b70bbdd286710ff1666",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-3_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-3_orig.jpg",
+      "bytes": 247418,
+      "blobSha": "bea065796020575304712c50c768075e4036acce",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-4_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-4_orig.jpg",
+      "bytes": 205220,
+      "blobSha": "4d1e0d4f533497a477a9ebe96154232b4ac9dbb7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-5_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-5_orig.jpg",
+      "bytes": 208905,
+      "blobSha": "2d06c1884b27c14e4db187baad59e7dab9ef5c85",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-6_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-6_orig.jpg",
+      "bytes": 274723,
+      "blobSha": "fb2fcafefe430a83fe337c22891a79e07cb6a3c7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-7_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-7_orig.jpg",
+      "bytes": 221916,
+      "blobSha": "29d58a51b31208526503043685f1d47d2e29b63c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/118-ubermamut-frame-8_orig.jpg": {
+      "path": "assets/stories/118/118-ubermamut-frame-8_orig.jpg",
+      "bytes": 250228,
+      "blobSha": "0413ffe55e71e5324b6842717223c9417188a8b0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "118"
+      },
+      "mirroredAt": "2026-12-06T16:53:33.659628+00:00",
+      "checkedAt": "2026-12-06T16:53:33.659628+00:00",
       "source": "mirror"
     }
   },
