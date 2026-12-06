@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:13:13.691524+00:00",
+  "updated": "2026-12-06T02:13:52.487742+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11389,6 +11389,162 @@
       },
       "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
       "checkedAt": "2026-12-06T02:13:13.691524+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/notas-cristal-trombon.png?1769715769": {
+      "path": "assets/stories/148/notas-cristal-trombon.png",
+      "bytes": 20272,
+      "blobSha": "c3f4b20eb942ede9aea7ab62cab14fa0d060823b",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/simbols-reis-obscurs-3-part-1.jpg?1748683796": {
+      "path": "assets/stories/274/simbols-reis-obscurs-3-part-1.jpg",
+      "bytes": 59754,
+      "blobSha": "562ab503b566733683bb11aef7dba4a7b93e2f37",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "274"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/titol-exclusivo-libro-x.png?1741803462": {
+      "path": "assets/stories/018/titol-exclusivo-libro-x.png",
+      "bytes": 27594,
+      "blobSha": "5e0f23f9e819d7fb41187ec18fb2336621b4b048",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "018"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/una-vampira-diferente-v4-image.jpg?1748996024": {
+      "path": "assets/stories/167/una-vampira-diferente-v4-image.jpg",
+      "bytes": 15029,
+      "blobSha": "b1c2c3f1e8edb2e2d09e681e1035ff46174374a1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "167"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/viktorrelato-6.jpg?1748998059": {
+      "path": "assets/stories/005/viktorrelato-6.jpg",
+      "bytes": 12115,
+      "blobSha": "92e64fffa0cbedd0e3875e3ee525c8651f07bb35",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "005"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-1_1.jpg": {
+      "path": "assets/stories/154/relato-robado-1_1.jpg",
+      "bytes": 142464,
+      "blobSha": "9baef5d65c23dd91b66fb8e237c3782eec425401",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-2_1.jpg": {
+      "path": "assets/stories/154/relato-robado-2_1.jpg",
+      "bytes": 63023,
+      "blobSha": "09b06d0524b206178c2888caebd8cdf14ae0d67d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-3b.jpg": {
+      "path": "assets/stories/154/relato-robado-3b.jpg",
+      "bytes": 57732,
+      "blobSha": "51c2499728e1fe1f3c8444e7ca354e195599a5fd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/relato-robado-4.jpg": {
+      "path": "assets/stories/154/relato-robado-4.jpg",
+      "bytes": 36163,
+      "blobSha": "1056b762846d145d45c479b83276bfa219488981",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-1.jpg": {
+      "path": "assets/stories/014/selena-1.jpg",
+      "bytes": 73398,
+      "blobSha": "580e8d6f140ee317bd4701b7e7fe49f9824c36ff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-2.jpg": {
+      "path": "assets/stories/014/selena-2.jpg",
+      "bytes": 222811,
+      "blobSha": "793b4587247be99883159b6f597dc02c9ff4b953",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/selena-3.jpg": {
+      "path": "assets/stories/014/selena-3.jpg",
+      "bytes": 148168,
+      "blobSha": "e922bb7ff0b538e607909be8d42cfb8634975a17",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "014"
+      },
+      "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
+      "checkedAt": "2026-12-06T02:13:52.487742+00:00",
       "source": "mirror"
     }
   },
