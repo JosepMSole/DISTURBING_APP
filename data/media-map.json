@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:56:22.573598+00:00",
+  "updated": "2026-12-06T01:56:42.588268+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4681,6 +4681,162 @@
       },
       "mirroredAt": "2026-12-06T01:56:22.573598+00:00",
       "checkedAt": "2026-12-06T01:56:22.573598+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-7_orig.jpg": {
+      "path": "assets/stories/069/069-frame-7_orig.jpg",
+      "bytes": 171186,
+      "blobSha": "bc29860a8f33141eace5af080106a27394c1b8c9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "069"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-8_orig.jpg": {
+      "path": "assets/stories/069/069-frame-8_orig.jpg",
+      "bytes": 94639,
+      "blobSha": "faca780679dbcecbef2865a6b55850559755bd37",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "069"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-9_orig.jpg": {
+      "path": "assets/stories/069/069-frame-9_orig.jpg",
+      "bytes": 194823,
+      "blobSha": "1590c2b9933cf0dcfdfd6a2df2238c903cb59a7f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "069"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/06_orig.jpg": {
+      "path": "assets/stories/154/06_orig.jpg",
+      "bytes": 289061,
+      "blobSha": "e8b80b9af2b83a52e524bcc63196ac689e28a72a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "154"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/07.jpg": {
+      "path": "assets/stories/211/07.jpg",
+      "bytes": 87749,
+      "blobSha": "d205a5180ca9d7abfe2ac2464e9bfa7b192e476a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-1.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-1.jpg",
+      "bytes": 328645,
+      "blobSha": "d9c9012de17616103fa528256570c142a3c802b0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-2.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-2.jpg",
+      "bytes": 325901,
+      "blobSha": "bf0a84d03a0f99b7b0fdffc4d219f11ede69cc32",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-3.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-3.jpg",
+      "bytes": 319939,
+      "blobSha": "d0f0d75a61c820037186fbcdb9f568631d87b512",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-4.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-4.jpg",
+      "bytes": 325994,
+      "blobSha": "13fe088da5e5fe60959d866356aad679f6d8e9e3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-5.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-5.jpg",
+      "bytes": 348376,
+      "blobSha": "0630478c6f58387b8be36ee9e57a867cc762fb1d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/081-la-navidad-del-grumblin-frame-6.jpg": {
+      "path": "assets/stories/081/081-la-navidad-del-grumblin-frame-6.jpg",
+      "bytes": 268602,
+      "blobSha": "af549511b1538c7fb4e116e175140b2b346ac45a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "081"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/085-frame-1.jpg": {
+      "path": "assets/stories/085/085-frame-1.jpg",
+      "bytes": 175421,
+      "blobSha": "df893f14c48005f6dbef39bb8172df7d8f5d460d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "085"
+      },
+      "mirroredAt": "2026-12-06T01:56:42.588268+00:00",
+      "checkedAt": "2026-12-06T01:56:42.588268+00:00",
       "source": "mirror"
     }
   },
