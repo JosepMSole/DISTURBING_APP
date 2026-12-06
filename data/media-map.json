@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T01:54:45.895087+00:00",
+  "updated": "2026-12-06T01:55:07.195803+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4057,6 +4057,162 @@
       },
       "mirroredAt": "2026-12-06T01:54:45.895087+00:00",
       "checkedAt": "2026-12-06T01:54:45.895087+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-6.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-6.jpg",
+      "bytes": 253777,
+      "blobSha": "76a0f3a1ee139acde8ac0f7d784d07488dafc8bf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-7.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-7.jpg",
+      "bytes": 263102,
+      "blobSha": "df2260610449f2a6fed9dd8c3eb31bf14940afaf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-8.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-8.jpg",
+      "bytes": 268346,
+      "blobSha": "6786ba2cbe1a7688876dbd333c7a739bdd0fdd74",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-9.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-9.jpg",
+      "bytes": 256408,
+      "blobSha": "1085340376a7f207ae7909392fb3b9d71c2442d7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/044-carnaval-en-venecia-frame-9_orig.jpg": {
+      "path": "assets/stories/044/044-carnaval-en-venecia-frame-9_orig.jpg",
+      "bytes": 256408,
+      "blobSha": "1085340376a7f207ae7909392fb3b9d71c2442d7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "044"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-1.jpg": {
+      "path": "assets/stories/046/046-dark-limits-activation-frame-1.jpg",
+      "bytes": 82930,
+      "blobSha": "d8852238c09e55568766ed88cb956e783239946c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "046"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-2.jpg": {
+      "path": "assets/stories/046/046-dark-limits-activation-frame-2.jpg",
+      "bytes": 125019,
+      "blobSha": "0476bce68c21fe83bd234076903c5299ca4eeae9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "046"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-3.jpg": {
+      "path": "assets/stories/046/046-dark-limits-activation-frame-3.jpg",
+      "bytes": 193805,
+      "blobSha": "98605cf1bfef9ae800d4d59a014c73ead57a0de4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "046"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-4.jpg": {
+      "path": "assets/stories/046/046-dark-limits-activation-frame-4.jpg",
+      "bytes": 114223,
+      "blobSha": "76cff6d869da5f24b243695e84879d1646c53085",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "046"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-4_orig.jpg": {
+      "path": "assets/player/images/046-dark-limits-activation-frame-4_orig.jpg",
+      "bytes": 160782,
+      "blobSha": "bb854ec80eb7d1f51426e0b2d85e841711345da5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-5-gif.gif": {
+      "path": "assets/stories/046/046-dark-limits-activation-frame-5-gif.gif",
+      "bytes": 8667331,
+      "blobSha": "108614828565826f5153d679ff1128edc04c7077",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "story",
+        "id": "046"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/046-dark-limits-activation-frame-5-gif_orig.gif": {
+      "path": "assets/player/images/046-dark-limits-activation-frame-5-gif_orig.gif",
+      "bytes": 8667331,
+      "blobSha": "108614828565826f5153d679ff1128edc04c7077",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "section",
+        "id": "player"
+      },
+      "mirroredAt": "2026-12-06T01:55:07.195803+00:00",
+      "checkedAt": "2026-12-06T01:55:07.195803+00:00",
       "source": "mirror"
     }
   },
