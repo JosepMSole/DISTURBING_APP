@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T02:12:12.872909+00:00",
+  "updated": "2026-12-06T02:12:53.905341+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11077,6 +11077,162 @@
       },
       "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
       "checkedAt": "2026-12-06T02:12:12.872909+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/4-copia_1.jpg": {
+      "path": "assets/stories/151/4-copia_1.jpg",
+      "bytes": 27392,
+      "blobSha": "42547ae16d82e697967549fe7c683732c77b7a60",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "151"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/7.jpg?1749057032": {
+      "path": "assets/stories/157/7.jpg",
+      "bytes": 13422,
+      "blobSha": "f24fbf95d9cb117098ddb0e7d2bad76030f92326",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "157"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/93d-2007.jpg?1760294530": {
+      "path": "assets/stories/003/93d-2007.jpg",
+      "bytes": 23091,
+      "blobSha": "b3ac977f768d35c73d7788ee653fb3bda11336e6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "003"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/acueductetgn.jpg?1760291963": {
+      "path": "assets/stories/238/acueductetgn.jpg",
+      "bytes": 19719,
+      "blobSha": "af4f4068e225c399d494f7c73f4d2536984cc63c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "238"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/atrevete-epilogo-nora-web.png?1779666349": {
+      "path": "assets/stories/119/atrevete-epilogo-nora-web.png",
+      "bytes": 27973,
+      "blobSha": "45e7a9a67722a6ea97d9ddd546cdd3be055273c7",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "119"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-saga-blackborder_1.jpg?1781215486": {
+      "path": "assets/stories/026/banner-distorsion-saga-blackborder_1.jpg",
+      "bytes": 27177,
+      "blobSha": "11038f8df81769b4cfb54b25541c501e8060a7b5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/black-zodiak-2_2.jpg": {
+      "path": "assets/stories/276/black-zodiak-2_2.jpg",
+      "bytes": 48587,
+      "blobSha": "173c6d4298d2168bc565739bb2891159ecfa3cda",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-4-final-saga-dark-limits-prelude-v4.jpg?1769738963": {
+      "path": "assets/stories/023/book-4-final-saga-dark-limits-prelude-v4.jpg",
+      "bytes": 119049,
+      "blobSha": "065a5f4276318cbc1e940f4abf5c754d5110e0c9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "023"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-4-final-saga-hermanos-v2.jpg?1769742799": {
+      "path": "assets/stories/041/book-4-final-saga-hermanos-v2.jpg",
+      "bytes": 78818,
+      "blobSha": "09a4a7d09bbf277bb5457e2d4ce4fe7b1235d8c9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "041"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-4-final-saga-trilogia-raven-v2.jpg?1769741752": {
+      "path": "assets/stories/025/book-4-final-saga-trilogia-raven-v2.jpg",
+      "bytes": 115663,
+      "blobSha": "f5548372af98b2249c1a83e3c51c3c733be6add0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "025"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-5-final-saga-distorsion-v2.jpg?1781186213": {
+      "path": "assets/stories/026/book-5-final-saga-distorsion-v2.jpg",
+      "bytes": 70921,
+      "blobSha": "a585001337e1d8fd7eb60d0d332e97e17e2fd10e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "026"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/bz-all-symbols-02-acuario.png?1769683573": {
+      "path": "assets/stories/276/bz-all-symbols-02-acuario.png",
+      "bytes": 46298,
+      "blobSha": "190caae93d3e2e378fc7276c5638476f8e2f0038",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "story",
+        "id": "276"
+      },
+      "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
+      "checkedAt": "2026-12-06T02:12:53.905341+00:00",
       "source": "mirror"
     }
   },
