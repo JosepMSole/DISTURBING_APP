@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T16:54:37.863976+00:00",
+  "updated": "2026-12-06T16:54:58.217793+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -16693,6 +16693,162 @@
       },
       "mirroredAt": "2026-12-06T16:54:37.863976+00:00",
       "checkedAt": "2026-12-06T16:54:37.863976+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/13_orig.jpg": {
+      "path": "assets/stories/211/13_orig.jpg",
+      "bytes": 212765,
+      "blobSha": "14582ad897bae129ee54282f65c4354dba331bae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "211"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-10_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-10_orig.jpg",
+      "bytes": 119482,
+      "blobSha": "e5bbfd3fbaed5adb2127dd0a67f5432f4afdc892",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-1_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-1_orig.jpg",
+      "bytes": 59372,
+      "blobSha": "dbf147fad7d92c4af1bcffd320056dc57ff4c443",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-2_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-2_orig.jpg",
+      "bytes": 100933,
+      "blobSha": "a3fb6a7900bb2b373913eb01cc6b43746dbb22ba",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-3_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-3_orig.jpg",
+      "bytes": 25105,
+      "blobSha": "a3b47ede44c95143754fedfe2ca51efa89b236a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-4_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-4_orig.jpg",
+      "bytes": 132313,
+      "blobSha": "112d18848551aad332756b34b2327058beaa88c8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-5_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-5_orig.jpg",
+      "bytes": 165219,
+      "blobSha": "92affefa7ee14bd7013c0ca66ffda218e650c695",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-6_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-6_orig.jpg",
+      "bytes": 144602,
+      "blobSha": "0f92c7378799935e2ed99d64ebd2aeff2a266c30",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-7_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-7_orig.jpg",
+      "bytes": 149476,
+      "blobSha": "c7e47799d59f78483c0681e0980766128e0725f5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-8_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-8_orig.jpg",
+      "bytes": 72830,
+      "blobSha": "bb03bf384032743f68318cda56d4ec6078662d02",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/148-cristal-trombon-frame-9_orig.jpg": {
+      "path": "assets/stories/148/148-cristal-trombon-frame-9_orig.jpg",
+      "bytes": 86229,
+      "blobSha": "9125520eb536089856ed7f749778b47399899faa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "148"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/153-frame-4_orig.jpg": {
+      "path": "assets/stories/153/153-frame-4_orig.jpg",
+      "bytes": 120232,
+      "blobSha": "af4918bc716241ddc0099b5279b1a31df4a467af",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "153"
+      },
+      "mirroredAt": "2026-12-06T16:54:58.217793+00:00",
+      "checkedAt": "2026-12-06T16:54:58.217793+00:00",
       "source": "mirror"
     }
   },
