@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T13:05:36.371060+00:00",
+  "updated": "2026-12-06T13:07:24.659200+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12572,6 +12572,175 @@
       },
       "mirroredAt": "2026-12-06T13:05:36.371060+00:00",
       "checkedAt": "2026-12-06T13:05:36.371060+00:00",
+      "source": "mirror"
+    },
+    "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/131.jpg": {
+      "path": "assets/stories/131/poster.jpg",
+      "bytes": 637433,
+      "blobSha": "525b59c8ae0c1328099700a617b51f2a7dc52d56",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-4.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-4.jpg",
+      "bytes": 281191,
+      "blobSha": "660700134c76bf8fa2a9609dbd987d21867c0588",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-1.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-1.jpg",
+      "bytes": 325837,
+      "blobSha": "abc80069e244cf2ac7973059e14a2973a4196bdc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-2.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-2.jpg",
+      "bytes": 255119,
+      "blobSha": "07b953cd30c64cf74a99832a08c158e57870acf3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-3.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-3.jpg",
+      "bytes": 256602,
+      "blobSha": "345e3ebc4fddb323c62e49438170fdd984fde76b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-5.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-5.jpg",
+      "bytes": 217267,
+      "blobSha": "7666d517ca27c1d88cb9d37ecd42742e9b013549",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/131-latencia-frame-6.jpg": {
+      "path": "assets/stories/131/131-latencia-frame-6.jpg",
+      "bytes": 159844,
+      "blobSha": "da9c299efe03e9be4cab8e2224c6a809b60e1b8e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-alex-sq.jpg": {
+      "path": "assets/stories/131/hl-alex-sq.jpg",
+      "bytes": 158209,
+      "blobSha": "8adfbfdc66e34b539af139a8a8ea54acdb3fa51f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-mara-sq2.jpg": {
+      "path": "assets/stories/131/hl-mara-sq2.jpg",
+      "bytes": 227425,
+      "blobSha": "e6da975dfce5a337e39cc7f9b2f78835667dc2e4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-jay-sq.jpg": {
+      "path": "assets/stories/131/hl-jay-sq.jpg",
+      "bytes": 164853,
+      "blobSha": "64d80a9ff660306617753e6bb052d68f8230cf86",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-bob-sq2.jpg": {
+      "path": "assets/stories/131/hl-bob-sq2.jpg",
+      "bytes": 179319,
+      "blobSha": "377a113c4c8ee3c4a17f0681a5c6ec7ba118a6ff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-dave-sq.jpg": {
+      "path": "assets/stories/131/hl-dave-sq.jpg",
+      "bytes": 203245,
+      "blobSha": "2be26f3639a813abcf98185a7eb2455d99eb2a68",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/hl-colin-sq2.jpg": {
+      "path": "assets/stories/131/hl-colin-sq2.jpg",
+      "bytes": 209064,
+      "blobSha": "54d9534500bf2e0d23b24c84227c19428567c697",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "story",
+        "id": "131"
+      },
+      "mirroredAt": "2026-12-06T13:07:24.659200+00:00",
+      "checkedAt": "2026-12-06T13:07:24.659200+00:00",
       "source": "mirror"
     }
   },
