@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T14:52:26.374477+00:00",
+  "updated": "2026-12-07T15:56:28.601551+00:00",
   "items": [
     {
       "id": "highlight-001",
@@ -62,8 +62,8 @@
       "title": "LIBRO#6 YA DISPONIBLE",
       "showTitle": false,
       "text": "",
-      "targetType": "other",
-      "targetId": "",
+      "targetType": "collection",
+      "targetId": "6",
       "buttonText": "¡PÍLLALO!",
       "url": "",
       "startAt": "",
@@ -72,7 +72,7 @@
       "video": "",
       "audio": "",
       "createdAt": "2026-12-07T14:23:27.450475+00:00",
-      "updatedAt": "2026-12-07T14:52:25.963973+00:00",
+      "updatedAt": "2026-12-07T15:56:28.196632+00:00",
       "mediaVersion": "1796655146374",
       "imageBytes": 469538
     }
