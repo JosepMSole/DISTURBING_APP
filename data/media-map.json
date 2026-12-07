@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:05:18.678835+00:00",
+  "updated": "2026-12-07T01:41:01.253417+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -1785,9 +1785,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/01.jpg": {
-      "path": "assets/stories/211/01.jpg",
-      "bytes": 299765,
-      "blobSha": "d0bdc31ad060cd23df33c7865bc23cc7c3de89f9",
+      "path": "assets/stories/211/01-2.jpg",
+      "bytes": 3469490,
+      "blobSha": "e23b67415827cfb360a5701a85f080298c56c28f",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -1795,7 +1795,9 @@
       },
       "mirroredAt": "2026-12-06T01:39:16.575721+00:00",
       "checkedAt": "2026-12-06T01:39:16.575721+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-07T01:41:01.249428+00:00",
+      "previousPath": "assets/stories/211/01.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/013-growl-island-frame-1.jpg": {
       "path": "assets/stories/013/013-growl-island-frame-1.jpg",
