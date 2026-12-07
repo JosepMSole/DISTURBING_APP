@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T02:00:53.206510+00:00",
+  "updated": "2026-12-07T02:01:08.659208+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -5160,9 +5160,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/10.jpg": {
-      "path": "assets/stories/211/10.jpg",
-      "bytes": 284637,
-      "blobSha": "f76b9018e4e32f3dccf05d195882afee9508c614",
+      "path": "assets/stories/211/10-2.jpg",
+      "bytes": 3117215,
+      "blobSha": "087d42834baefb0b06bb4c459931a321468c24ca",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -5170,7 +5170,9 @@
       },
       "mirroredAt": "2026-12-06T01:57:47.582362+00:00",
       "checkedAt": "2026-12-06T01:57:47.582362+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-07T02:01:08.656216+00:00",
+      "previousPath": "assets/stories/211/10.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/105-motel-lockwood-frame-1.jpg": {
       "path": "assets/stories/105/105-motel-lockwood-frame-1.jpg",
