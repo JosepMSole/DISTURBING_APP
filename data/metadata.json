@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T01:41:39.328166+00:00",
+  "updated": "2026-12-07T02:01:41.587242+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -1272,7 +1272,7 @@
       "title": "Michi",
       "synopsis": "El gato notaba un zumbido que nadie más escuchaba…",
       "cover": "assets/stories/211/poster.jpg",
-      "featuredImage": "assets/stories/211/09.jpg",
+      "featuredImage": "assets/stories/211/09-2.jpg",
       "published": "2026-06-21",
       "access": "public",
       "book": "05",
@@ -1281,7 +1281,7 @@
         "Ciencia Ficción"
       ],
       "status": "published",
-      "updated": "2026-12-07T01:41:39.328166+00:00",
+      "updated": "2026-12-07T02:01:41.587242+00:00",
       "draftPending": false
     },
     "215": {

@@ -6,7 +6,7 @@
   "access": "public",
   "source": "https://www.disturbingstories.com/211.html",
   "cover": "assets/stories/211/poster.jpg",
-  "featuredImage": "assets/stories/211/09.jpg",
+  "featuredImage": "assets/stories/211/09-2.jpg",
   "book": "05",
   "year": "2099",
   "categories": [
@@ -53,7 +53,7 @@
         },
         {
           "type": "image_link",
-          "src": "assets/stories/211/06.jpg",
+          "src": "assets/stories/211/06-2.jpg",
           "href": "assets/stories/154/06_orig.jpg",
           "alt": "",
           "caption": ""
@@ -75,14 +75,14 @@
         },
         {
           "type": "image_link",
-          "src": "assets/stories/211/09.jpg",
+          "src": "assets/stories/211/09-2.jpg",
           "href": "assets/stories/211/09_orig.jpg",
           "alt": "",
           "caption": ""
         },
         {
           "type": "image_link",
-          "src": "assets/stories/211/10.jpg",
+          "src": "assets/stories/211/10-2.jpg",
           "href": "assets/stories/211/10_orig.jpg",
           "alt": "",
           "caption": ""

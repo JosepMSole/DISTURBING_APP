@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-07T01:43:02.565401+00:00",
+  "updated": "2026-12-07T02:01:41.158444+00:00",
   "stories": [
     {
       "id": "074",
@@ -891,7 +891,7 @@
       "published": "2026-06-21",
       "access": "public",
       "cover": "assets/stories/211/poster.jpg",
-      "featuredImage": "assets/stories/211/09.jpg",
+      "featuredImage": "assets/stories/211/09-2.jpg",
       "data": "./data/stories/211.json",
       "source": "https://www.disturbingstories.com/211.html",
       "protected": false,
@@ -928,7 +928,7 @@
         "video": "youtube"
       },
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=WGR6CFG1qRg",
+      "publicTeaser": "https://www.youtube.com/embed/WGR6CFG1qRg",
       "mediaAssetTags": [
         {
           "mediaId": "gbElt_W_GWA",
