@@ -73,14 +73,40 @@
       "type": "Librería",
       "address": "Santiago Russiñol, 2",
       "city": "L'Ametlla de Mar",
-      "region": "",
+      "region": "Tarragona",
       "phone": "",
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/q8SevC87mvYS2hGj6",
       "note": "",
       "image": "assets/store/11.jpg"
+    },
+    {
+      "id": "llibreria-sant-jordi",
+      "name": "LLIBRERIA SANT JORDI",
+      "type": "Librería",
+      "address": "Plaça Nova, 12",
+      "city": "L'Ametlla de Mar",
+      "region": "Tarragona",
+      "phone": "",
+      "website": "",
+      "mapsUrl": "https://maps.app.goo.gl/yPUi1X4SBUZeXgLd9",
+      "note": "",
+      "image": ""
+    },
+    {
+      "id": "papereria-cipri",
+      "name": "PAPERERIA CIPRI",
+      "type": "Librería",
+      "address": "Cala Joanet, 4",
+      "city": "L'Ametlla de Mar",
+      "region": "Tarragona",
+      "phone": "",
+      "website": "",
+      "mapsUrl": "https://maps.app.goo.gl/pTj8kNF2CDDZNhDY7",
+      "note": "",
+      "image": ""
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T01:52:01.364968+00:00"
+  "updated": "2026-12-07T01:59:08.097610+00:00"
 }
