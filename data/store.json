@@ -9,7 +9,7 @@
       "id": "book-1",
       "title": "BOOK 01",
       "subtitle": "",
-      "image": "assets/store/book-1_.png",
+      "image": "assets/store/imatge-portada-book-1---v13c---hq.jpg",
       "url": "https://amzn.eu/d/6fH61MD",
       "buttonLabel": "",
       "badge": "",
@@ -108,5 +108,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T16:20:12.263936+00:00"
+  "updated": "2026-12-07T18:57:58.627906+00:00"
 }
