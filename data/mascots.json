@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "opacity": 50,
+  "items": [
+    {
+      "id": "mascota-01",
+      "name": "Mascota 01",
+      "image": "assets/mascots/mascota-01.webp",
+      "active": true
+    }
+  ],
+  "schema": 1,
+  "updated": "2026-12-07T12:14:15.293210+00:00"
+}
