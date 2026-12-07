@@ -118,7 +118,7 @@ html.ds-desk .hero::after{content:"";position:absolute;z-index:2;pointer-events:
     linear-gradient(0deg,#020507 0%,rgba(2,5,7,.82) 10%,rgba(2,5,7,.3) 26%,rgba(2,5,7,0) 42%),
     linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)}
 /* zona izquierda (sin imagen) + suave viñeta para el texto */
-html.ds-desk .hero::before{content:"";position:absolute;z-index:2;pointer-events:none;inset:0;
+html.ds-desk .hero::before{content:"";position:absolute;z-index:3;pointer-events:none;inset:0;
   background:radial-gradient(ellipse 60% 70% at 18% 62%,rgba(40,90,110,.16),rgba(2,5,7,0) 70%)}
 html.ds-desk .hero .home-signal-fx{z-index:3!important}  /* scanlines por encima del degradado: sin cortes visibles */
 html.ds-desk .hero .hero-content{position:relative;z-index:4!important;width:min(660px,52%)!important;max-width:660px!important;margin:0!important}
@@ -325,3 +325,18 @@ html.ds-desk .contact-form{max-width:720px}
 html.ds-desk .sagas-tools{height:34px}
 html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
 html.ds-desk .sagas-tool-filter select{font-size:11px}
+
+/* ---------- v8.7 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
+   Antes la capa oscura solo cubría una franja fija a la derecha; cuando la imagen destacada
+   (o sus copias del efecto glitch) hacía zoom y salía de esa franja, su borde quedaba a la vista.
+   Ahora la misma capa es negra sólida desde donde empieza el degradado hasta el lado izquierdo. */
+html.ds-desk .hero::after{
+  left:0!important;right:0!important;width:auto!important;
+  background:
+    linear-gradient(90deg,#020507 0%,#020507 9%,rgba(2,5,7,.9) 15%,rgba(2,5,7,.55) 28%,rgba(2,5,7,.14) 44%,rgba(2,5,7,0) 58%)
+      right top / calc(var(--ds-hero-h) * 1.16) 100% no-repeat,
+    linear-gradient(#020507,#020507)
+      left top / calc(100% - var(--ds-hero-h) * 1.16 + 2px) 100% no-repeat,
+    linear-gradient(0deg,#020507 0%,rgba(2,5,7,.82) 10%,rgba(2,5,7,.3) 26%,rgba(2,5,7,0) 42%),
+    linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)!important;
+}

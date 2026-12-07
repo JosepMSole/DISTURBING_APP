@@ -1,5 +1,5 @@
-const APP_VERSION = '8.6.0';
-// v8.6 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
+const APP_VERSION = '8.7.0';
+// v8.7 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
 const DEFAULT_APP_CONFIG={schema:1,publicUrl:'',spotifyPlaylistUrl:'https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW',creditLabel:'Vianda Visual 2026',contact:{enabled:true,provider:'appsscript',endpointUrl:'',token:'',title:'CONTACTO',intro:'¿Tienes alguna pregunta, sugerencia o problema con la App? Escríbenos y te responderemos lo antes posible.',subjects:['Consulta general','Problema técnico','Sugerencia','Colaboración','Otro'],successText:'Mensaje enviado. ¡Gracias por escribirnos!'}};
 let appConfig=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),storeData={schema:1,books:[],stores:[]};
 function normaliseAppConfig(raw){const d=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),r=raw&&typeof raw==='object'?raw:{};for(const k of ['publicUrl','spotifyPlaylistUrl','creditLabel'])if(typeof r[k]==='string')d[k]=r[k].trim();if(r.contact&&typeof r.contact==='object'){for(const k of ['provider','endpointUrl','token','title','intro','successText'])if(typeof r.contact[k]==='string')d.contact[k]=r.contact[k].trim();if(typeof r.contact.enabled==='boolean')d.contact.enabled=r.contact.enabled;if(Array.isArray(r.contact.subjects)){const s=r.contact.subjects.map(x=>String(x||'').trim()).filter(Boolean);if(s.length)d.contact.subjects=s}}return d}
@@ -35,7 +35,7 @@ const newAcquiredKey='disturbing_new_acquired_v2';
 const firstOpenedKey='disturbing_first_opened_v2';
 const newBaselineKey='disturbing_new_baseline_v2';
 const newV21InitKey='disturbing_new_v21_init';
-// v8.6: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
+// v8.7: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
 const APP_BASE_URL=(()=>{try{return new URL('./',location.href).href}catch{return './'}})();
 const PLAYER_LOCAL_BASE=APP_BASE_URL+'assets/player/audio/';
 let playerTracks=[],playerIndex=0,playerShuffle=false,playerRepeatMode='off',playerActivated=false,playerManifestLoading=null,playerDurationLoading=null,playerWasPlayingBeforeMedia=false,playerArtworkTimer=0,playerArtworkTrack='',playerArtworkIndex=0,playerWaveRaf=0,playerWaveCtx=null,playerWaveAnalyser=null,playerWaveSource=null,playerWaveData=null,playerArtworkMotionRaf=0;
@@ -487,7 +487,7 @@ function homePreviousStoryCard(s){
 }
 function renderHome(){
   currentStory=null;
-  // v8.6: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
+  // v8.7: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
   const pinnedId=String(homeData?.featuredStoryId||'').trim(),latest=(pinnedId&&indexData.stories.find(s=>String(s.id)===pinnedId))||indexData.stories[0],latestIsPinned=!!latest&&latest!==indexData.stories[0];
   if(!latest){view.innerHTML='<div class="empty">Todavía no hay Stories publicadas.</div>';return}
   const reading=latestInProgress(),readCount=publishedReadCount(),total=indexData.stories.length,global=total?readCount/total:0;
@@ -657,7 +657,7 @@ async function ensurePlayerManifest(){
     if(managed){
       playerTracks=saved.filter(x=>x&&/\.mp3$/i.test(String(x.file||''))).map(cfg=>{const file=String(cfg.file||'').trim(),encoded=file.split('/').map(encodeURIComponent).join('/');return{file,name:String(cfg.name||trackNameFromFile(file)),src:PLAYER_LOCAL_BASE+encoded,images:Array.isArray(cfg.images)?cfg.images.map(String).map(x=>x.trim()).filter(Boolean):[]}});
     }else{
-      // v8.6: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
+      // v8.7: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
       playerTracks=[];
     }
     const st=playerState();playerIndex=Math.min(Math.max(0,Number(st.index)||0),Math.max(0,playerTracks.length-1));playerShuffle=!!st.shuffle;playerRepeatMode=['off','one','all'].includes(st.repeatMode)?st.repeatMode:'off';playerActivated=false;return playerTracks;
@@ -852,7 +852,7 @@ function bindYoutubeStoryTracking(iframes,mediaType,fallbackLocale){
 }
 function storyBlockRelationLinksHtml(b){const links=[];if(b?.sagaId&&sagaById(b.sagaId))links.push(`<button type="button" data-story-media-saga="${escAttr(b.sagaId)}">SAGA RELACIONADA</button>`);if(b?.gameId&&gameById(b.gameId))links.push(`<button type="button" data-story-media-game="${escAttr(b.gameId)}">GAME RELACIONADO</button>`);if(b?.microId&&microMeta(b.microId))links.push(`<button type="button" data-story-media-micro="${escAttr(String(b.microId).padStart(3,'0'))}">MICRO RELACIONADA</button>`);return links.length?`<div class="story-block-relations">${links.join('')}</div>`:''}
 function bindStoryBlockRelations(){$$('[data-story-media-saga]').forEach(b=>b.onclick=()=>go(`saga/${encodeURIComponent(b.dataset.storyMediaSaga)}`));$$('[data-story-media-game]').forEach(b=>b.onclick=()=>go(`game/${encodeURIComponent(b.dataset.storyMediaGame)}`));$$('[data-story-media-micro]').forEach(b=>b.onclick=()=>go(`micro/${encodeURIComponent(b.dataset.storyMediaMicro)}`))}
-function renderBlock(b){if(b.type==='p')return `<p>${escapeHtml(b.text)}</p>`;if(b.type==='image_link'||b.type==='image')return `<figure class="reader-image${b.type==='image_link'?' linked':''}"><img src="${escAttr(b.src)}" alt="${escAttr(b.alt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer">${b.caption?`<figcaption>${escapeHtml(b.caption)}</figcaption>`:''}</figure>${storyBlockRelationLinksHtml(b)}`;if(b.type==='iframe'){const src=youtubeStoryEmbedUrl(b.src);return `<div class="reader-media"><iframe src="${escAttr(src)}" title="${escAttr(b.title||'Contenido multimedia')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>${storyBlockRelationLinksHtml(b)}`}if(b.type==='video')return `<div class="reader-media"><video controls playsinline preload="metadata" src="${escAttr(b.src)}"></video></div>${storyBlockRelationLinksHtml(b)}`;if(b.type==='audio')return `<div class="reader-media"><audio controls preload="metadata" src="${escAttr(b.src)}"></audio></div>${storyBlockRelationLinksHtml(b)}`;if(b.type==='note')return `<p class="note">${escapeHtml(b.text)}</p>`;if(b.type==='heading')return `<h2>${escapeHtml(b.text)}</h2>`;if(b.type==='quote')return `<blockquote>${escapeHtml(b.text)}</blockquote>`;if(b.type==='link')return `<p><a href="${escAttr(b.href)}" target="_blank" rel="noopener">${escapeHtml(b.text||'Abrir contenido')} ↗</a></p>`;return ''}
+function renderBlock(b){if(b.type==='p')return `<p>${escapeHtml(b.text)}</p>`;if(b.type==='image_link'||b.type==='image')return `<figure class="reader-image${b.type==='image_link'?' linked':''}"><img src="${escAttr(b.src)}" alt="${escAttr(b.alt||'')}" loading="lazy" decoding="async" referrerpolicy="no-referrer">${b.caption?`<figcaption>${escapeHtml(b.caption)}</figcaption>`:''}</figure>${storyBlockRelationLinksHtml(b)}`;if(b.type==='iframe'){const src=youtubeStoryEmbedUrl(b.src),sz=storyEmbedSizeAttrs(b);return `<div class="reader-media${sz.cls}"${sz.style}><iframe src="${escAttr(src)}" title="${escAttr(b.title||'Contenido multimedia')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>${storyBlockRelationLinksHtml(b)}`}if(b.type==='video')return `<div class="reader-media"><video controls playsinline preload="metadata" src="${escAttr(b.src)}"></video></div>${storyBlockRelationLinksHtml(b)}`;if(b.type==='audio')return `<div class="reader-media"><audio controls preload="metadata" src="${escAttr(b.src)}"></audio></div>${storyBlockRelationLinksHtml(b)}`;if(b.type==='note')return `<p class="note">${escapeHtml(b.text)}</p>`;if(b.type==='heading')return `<h2>${escapeHtml(b.text)}</h2>`;if(b.type==='quote')return `<blockquote>${escapeHtml(b.text)}</blockquote>`;if(b.type==='link')return `<p><a href="${escAttr(b.href)}" target="_blank" rel="noopener">${escapeHtml(b.text||'Abrir contenido')} ↗</a></p>`;return ''}
 function bindReaderMedia(){
   bindBrokenImages();destroyStoryYoutubePlayers();bindStoryBlockRelations();
   const mediaType=storyMediaTypeFromCurrentTab(),fallbackLocale=mediaType?currentStoryMediaLocale(mediaType):'es';
@@ -1915,7 +1915,7 @@ function renderContact(){
     finally{btn.disabled=false}}
 }
 function registeredUserLabelForContact(){try{if(!registeredUser)return 'No Registrado';const n=registeredDisplayName()||String(registeredUser?.user_metadata?.display_name||'').trim();return n?n.slice(0,60):'Registrado (sin nombre)'}catch{return 'No Registrado'}}
-// v8.6 · STORE (solo desde el menú lateral)
+// v8.7 · STORE (solo desde el menú lateral)
 function storeImg(src){src=String(src||'').trim();return src?escAttr(src):''}
 function storeMapsUrl(s){if(/^https?:\/\//i.test(String(s.mapsUrl||'')))return s.mapsUrl;const q=[s.name,s.address,s.city,s.region].filter(Boolean).join(', ');return q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:''}
 function renderStore(){
@@ -1929,6 +1929,15 @@ function renderStore(){
   <h2 class="store-title">${escapeHtml(d.storesTitle||'PUNTOS DE VENTA AUTORIZADOS')}</h2>${d.storesIntro?`<p class="store-intro">${escapeHtml(d.storesIntro)}</p>`:''}
   ${stores.length?`<div class="store-points">${stores.map(point).join('')}</div>`:'<div class="empty">Próximamente.</div>'}
   </section>`;
+}
+// v8.7 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
+// Sin tamaño guardado se mantiene el comportamiento de siempre (16:9; 9:16 en las pestañas TEASER).
+function storyEmbedSizeAttrs(b){
+  const r=String(b?.ratio||'').trim();let w=0,h=0,max='100%';
+  if(r==='16:9'){w=16;h=9}else if(r==='9:16'){w=9;h=16;max='320px'}else if(r==='1:1'){w=h=1;max='560px'}
+  else if(r==='custom'){w=Math.round(Number(b.width)||0);h=Math.round(Number(b.height)||0);if(w>=50&&w<=4000&&h>=50&&h<=4000)max=`${w}px`;else w=h=0}
+  if(!w||!h)return {cls:'',style:''};
+  return {cls:' rm-sized',style:` style="--rm-ar:${w}/${h};--rm-w:${max}"`};
 }
 function renderFaq(){currentStory=null;const d=legalData?.faq||{},items=Array.isArray(d.items)?d.items:[];view.innerHTML=`<section class="section information-detail faq-page"><div class="information-detail-head"><div class="eyebrow">${escapeHtml(d.eyebrow||'INFORMACIÓN')}</div><h1>${escapeHtml(d.title||'FAQ')}</h1>${d.subtitle?`<p>${escapeHtml(d.subtitle)}</p>`:''}</div><div class="faq-list">${items.map((x,i)=>`<details class="faq-item" ${i===0?'open':''}><summary><span>${escapeHtml(x.question||`PREGUNTA ${i+1}`)}</span><b aria-hidden="true">${i===0?'−':'+'}</b></summary><div class="faq-answer">${infoParagraphs(x.answer||'')}</div></details>`).join('')||'<div class="empty">No hay preguntas configuradas.</div>'}</div></section>`;$$('.faq-item').forEach(el=>el.addEventListener('toggle',()=>{const b=el.querySelector('summary b');if(b)b.textContent=el.open?'−':'+'}))}
 function renderAgeRating(){currentStory=null;const d=legalData?.age||{};view.innerHTML=`<section class="section information-detail age-page"><div class="age-hero"><div class="age-main-badge">${escapeHtml(d.badge||'+13')}</div><div><div class="eyebrow">${escapeHtml(d.eyebrow||'INFORMACIÓN DE CONTENIDO')}</div><h1>${escapeHtml(d.heading||'CONTENIDO RECOMENDADO PARA MAYORES DE 13 AÑOS')}</h1></div></div><div class="information-copy">${infoParagraphs(d.body||'')}</div>${d.accountHeading||d.accountText?`<div class="age-account-box"><strong>${escapeHtml(d.accountHeading||'CUENTAS DE USUARIO')}</strong>${infoParagraphs(d.accountText||'')}</div>`:''}</section>`}
@@ -2102,5 +2111,5 @@ function startIntroMedia(layer,video,resolve){
   const p=video.play();if(p&&typeof p.catch==='function')p.catch(()=>done(false))
 }
 bindGlobalStormMediaStop();
-async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.6.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
+async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.7.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
 boot();
