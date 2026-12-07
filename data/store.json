@@ -69,18 +69,18 @@
   "stores": [
     {
       "id": "llibreria-k-nigo",
-      "name": "Llibreria K-nigó",
+      "name": "LLIBRERIA KNIGÓ",
       "type": "Librería",
-      "address": "",
-      "city": "La Cala",
+      "address": "Santiago Russiñol, 2",
+      "city": "L'Ametlla de Mar",
       "region": "",
       "phone": "",
       "website": "",
-      "mapsUrl": "",
+      "mapsUrl": "https://maps.app.goo.gl/q8SevC87mvYS2hGj6",
       "note": "",
-      "image": ""
+      "image": "assets/store/11.jpg"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T01:45:05.138916+00:00"
+  "updated": "2026-12-07T01:52:01.364968+00:00"
 }
