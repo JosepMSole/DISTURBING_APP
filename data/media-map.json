@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T01:41:01.253417+00:00",
+  "updated": "2026-12-07T01:41:21.084293+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -3737,9 +3737,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/03.jpg": {
-      "path": "assets/stories/211/03.jpg",
-      "bytes": 224017,
-      "blobSha": "6945112a27a4691071cc72244a67d06fef191147",
+      "path": "assets/stories/211/03-2.jpg",
+      "bytes": 3165083,
+      "blobSha": "027aa0ffff2af0d78e68ec7f08ac480c71d64d30",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -3747,7 +3747,9 @@
       },
       "mirroredAt": "2026-12-06T01:53:53.929164+00:00",
       "checkedAt": "2026-12-06T01:53:53.929164+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-07T01:41:21.080304+00:00",
+      "previousPath": "assets/stories/211/03.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/032-metodo-32-frame-1.jpg": {
       "path": "assets/stories/032/032-metodo-32-frame-1.jpg",
