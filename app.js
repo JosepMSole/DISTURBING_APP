@@ -1,5 +1,5 @@
-const APP_VERSION = '8.9.0';
-// v8.9 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
+const APP_VERSION = '8.10.0';
+// v8.10 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
 const DEFAULT_APP_CONFIG={schema:1,publicUrl:'',spotifyPlaylistUrl:'https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW',creditLabel:'Vianda Visual 2026',contact:{enabled:true,provider:'appsscript',endpointUrl:'',token:'',title:'CONTACTO',intro:'¿Tienes alguna pregunta, sugerencia o problema con la App? Escríbenos y te responderemos lo antes posible.',subjects:['Consulta general','Problema técnico','Sugerencia','Colaboración','Otro'],successText:'Mensaje enviado. ¡Gracias por escribirnos!'}};
 let appConfig=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),storeData={schema:1,books:[],stores:[]};
 function normaliseAppConfig(raw){const d=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),r=raw&&typeof raw==='object'?raw:{};for(const k of ['publicUrl','spotifyPlaylistUrl','creditLabel'])if(typeof r[k]==='string')d[k]=r[k].trim();if(r.contact&&typeof r.contact==='object'){for(const k of ['provider','endpointUrl','token','title','intro','successText'])if(typeof r.contact[k]==='string')d.contact[k]=r.contact[k].trim();if(typeof r.contact.enabled==='boolean')d.contact.enabled=r.contact.enabled;if(Array.isArray(r.contact.subjects)){const s=r.contact.subjects.map(x=>String(x||'').trim()).filter(Boolean);if(s.length)d.contact.subjects=s}}return d}
@@ -35,7 +35,7 @@ const newAcquiredKey='disturbing_new_acquired_v2';
 const firstOpenedKey='disturbing_first_opened_v2';
 const newBaselineKey='disturbing_new_baseline_v2';
 const newV21InitKey='disturbing_new_v21_init';
-// v8.9: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
+// v8.10: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
 const APP_BASE_URL=(()=>{try{return new URL('./',location.href).href}catch{return './'}})();
 const PLAYER_LOCAL_BASE=APP_BASE_URL+'assets/player/audio/';
 let playerTracks=[],playerIndex=0,playerShuffle=false,playerRepeatMode='off',playerActivated=false,playerManifestLoading=null,playerDurationLoading=null,playerWasPlayingBeforeMedia=false,playerArtworkTimer=0,playerArtworkTrack='',playerArtworkIndex=0,playerWaveRaf=0,playerWaveCtx=null,playerWaveAnalyser=null,playerWaveSource=null,playerWaveData=null,playerArtworkMotionRaf=0;
@@ -443,7 +443,7 @@ function updateHomeNextStoryCountdown(){
   el.innerHTML=`<span><b>${String(days).padStart(2,'0')}</b><small>DÍAS</small></span><i>:</i><span><b>${String(hours).padStart(2,'0')}</b><small>HORAS</small></span><i>:</i><span><b>${String(minutes).padStart(2,'0')}</b><small>MIN</small></span><i>:</i><span><b>${String(seconds).padStart(2,'0')}</b><small>SEG</small></span>`
 }
 function startHomeNextStoryCountdown(){clearInterval(homeCountdownTimer);homeCountdownTimer=0;updateHomeNextStoryCountdown();if(nextStoryTargetDate())homeCountdownTimer=setInterval(updateHomeNextStoryCountdown,1000)}
-function setupHomeNextStoryReveal(){const box=$('.home-next-story');if(!box)return;const reveal=()=>{box.classList.add('home-next-story-visible');setTimeout(()=>box.classList.add('home-next-story-steady'),900)};if(motionReduced()||!('IntersectionObserver'in window)){reveal();return}box.classList.remove('home-next-story-visible','home-next-story-steady');const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -10% 0px',threshold:.22});io.observe(box)}
+function setupHomeNextStoryReveal(){/* v8.10 · misma entrada que TU PROGRESO */const box=$('.home-next-story');if(!box)return;box.classList.remove('home-next-story-visible','home-next-story-steady','hnx-in');box.classList.add('hnx-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('hnx-in')))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('hnx-in');return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 function setupHomeProgressReveal(){const box=$('.home-progress');if(!box)return;const fill=box.querySelector('.collection-progress>span'),target=fill?.style.width||'0%';if(fill){fill.dataset.targetWidth=target;fill.style.width='0%';fill.style.transform='none'}box.classList.add('home-progress-reveal-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>{box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=fill.dataset.targetWidth||target}))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=target;return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 
 function homeHighlightStatus(item,now=Date.now()){
@@ -476,6 +476,7 @@ function openHomeHighlight(h=activeHomeHighlight()){
   if(type==='game'&&id){go(`game/${encodeURIComponent(id)}`);return}
   if(type==='saga'&&id){go(`saga/${encodeURIComponent(id)}`);return}
   if(type==='games'){go('games');return}
+  if(type==='collection'){const b=id&&Number(id)?String(Number(id)):id;go(b?`collection/${encodeURIComponent(b)}`:'collection');return}
   if(type==='micros'){go('micro-pesadillas');return}
   if(type==='url'&&/^https?:\/\//i.test(String(h.url||''))){window.open(String(h.url),'_blank','noopener');return}
   go('stories');
@@ -487,7 +488,7 @@ function homePreviousStoryCard(s){
 }
 function renderHome(){
   currentStory=null;
-  // v8.9: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
+  // v8.10: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
   const pinnedId=String(homeData?.featuredStoryId||'').trim(),latest=(pinnedId&&indexData.stories.find(s=>String(s.id)===pinnedId))||indexData.stories[0],latestIsPinned=!!latest&&latest!==indexData.stories[0];
   if(!latest){view.innerHTML='<div class="empty">Todavía no hay Stories publicadas.</div>';return}
   const reading=latestInProgress(),readCount=publishedReadCount(),total=indexData.stories.length,global=total?readCount/total:0;
@@ -575,7 +576,7 @@ function renderMyStories(){
   $('#myStoriesAvatar')?.addEventListener('click',()=>go('user'));
   syncMyStoriesHeaderAvatar();
   setupMyStoriesReadCounter(readCount);
-  const draw=(mode='unread')=>{ $$('.my-filter').forEach(b=>b.classList.toggle('active',b.dataset.my===mode));let a=[];if(mode==='read')a=indexData.stories.filter(s=>accessibleStory(s)&&readIds.has(s.id));if(mode==='unlocked')a=unlocked;if(mode==='unread')a=unreadAccessible;if(mode==='blocked')a=blocked;a.sort((x,y)=>new Date(y.published)-new Date(x.published));$('#myStoriesGrid').innerHTML=a.length?a.map(s=>storyCard(s,'covers')).join(''):'<div class="empty my-empty">Todavía no hay Stories en esta sección.</div>';bindStoryCards();bindBrokenImages();};
+  const draw=(mode='unread')=>{ $$('.my-filter').forEach(b=>b.classList.toggle('active',b.dataset.my===mode));let a=[];if(mode==='read')a=indexData.stories.filter(s=>accessibleStory(s)&&readIds.has(s.id));if(mode==='unlocked')a=unlocked;if(mode==='unread')a=unreadAccessible;if(mode==='blocked')a=blocked;a.sort((x,y)=>new Date(y.published)-new Date(x.published));$('#myStoriesGrid').innerHTML=a.length?a.map(s=>storyCard(s,'covers')).join(''):'<div class="empty my-empty">Todavía no hay Stories en esta sección.</div>';bindStoryCards();bindBrokenImages();myFilterSnakeSync();};
   const scrollResultsToHeader=()=>requestAnimationFrame(()=>{const bar=$('#myFilterBar');if(!bar)return;const headerH=$('.topbar')?.getBoundingClientRect().height||70;const y=Math.max(0,scrollY+bar.getBoundingClientRect().top-headerH-18);scrollTo({top:y,behavior:'smooth'})});
   const jumpToResults=mode=>{draw(mode);scrollResultsToHeader()};
   $$('.my-filter').forEach(b=>b.onclick=()=>draw(b.dataset.my));
@@ -584,6 +585,23 @@ function renderMyStories(){
   const more=$('#continueMoreBtn'),extra=$('#continueExtra'),collapse=$('#continueCollapseBtn');if(more&&extra&&collapse){more.onclick=()=>{more.classList.add('hidden');extra.classList.remove('hidden');collapse.classList.remove('hidden')};collapse.onclick=()=>{extra.classList.add('hidden');collapse.classList.add('hidden');more.classList.remove('hidden');$('#myContinueGroup')?.scrollIntoView({behavior:'smooth',block:'start'})}}
   const badgeBtn=$('#enableAppBadge');if(badgeBtn)badgeBtn.onclick=requestBadgePermission;
   const externalJump=sessionStorage.getItem('disturbing_my_jump_v26');if(externalJump){sessionStorage.removeItem('disturbing_my_jump_v26');draw(externalJump);scrollResultsToHeader()}else draw('unread');bindBrokenImages();
+}
+/* v8.10 · MIS STORIES · filtro activo: «serpiente de luz» que recorre el contorno en bucle (con parpadeo de opacidad) */
+let myFilterSnakeBound=false;
+function myFilterSnakeSync(){
+  $$('.my-filter').forEach(b=>{
+    let svg=b.querySelector('.my-filter-snake');
+    if(!b.classList.contains('active')){svg?.remove();return}
+    const w=b.offsetWidth,h=b.offsetHeight;if(!w||!h)return;
+    const r=Math.max(0,Math.min(parseFloat(getComputedStyle(b).borderTopLeftRadius)||0,h/2)-1),rw=Math.max(0,w-2),rh=Math.max(0,h-2);
+    const per=2*(rw+rh)-(8-2*Math.PI)*r,seg=Math.max(28,per*.2);
+    if(!svg){b.insertAdjacentHTML('beforeend','<svg class="my-filter-snake" aria-hidden="true" focusable="false"><rect class="mfs-track"/><rect class="mfs-glow"/><rect class="mfs-head"/></svg>');svg=b.querySelector('.my-filter-snake')}
+    svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.style.setProperty('--mfs-p',`${per.toFixed(1)}px`);
+    svg.querySelectorAll('rect').forEach(rc=>{rc.setAttribute('x','1');rc.setAttribute('y','1');rc.setAttribute('width',String(rw));rc.setAttribute('height',String(rh));rc.setAttribute('rx',String(r))});
+    svg.querySelector('.mfs-glow').style.strokeDasharray=`${seg.toFixed(1)} ${(per-seg).toFixed(1)}`;
+    svg.querySelector('.mfs-head').style.strokeDasharray=`${(seg*.45).toFixed(1)} ${(per-seg*.45).toFixed(1)}`;svg.querySelector('.mfs-head').style.animationDelay=`${(-(seg*.55/per)*2.6).toFixed(3)}s,-.4s`;
+  });
+  if(!myFilterSnakeBound){myFilterSnakeBound=true;let t=0;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{if($('.my-filter'))myFilterSnakeSync()},120)})}
 }
 function syncMyStoriesHeaderAvatar(){
   const title=$('.my-stories-title'),avatar=$('#myStoriesAvatar');if(!title||!avatar)return;
@@ -657,7 +675,7 @@ async function ensurePlayerManifest(){
     if(managed){
       playerTracks=saved.filter(x=>x&&/\.mp3$/i.test(String(x.file||''))).map(cfg=>{const file=String(cfg.file||'').trim(),encoded=file.split('/').map(encodeURIComponent).join('/');return{file,name:String(cfg.name||trackNameFromFile(file)),src:PLAYER_LOCAL_BASE+encoded,images:Array.isArray(cfg.images)?cfg.images.map(String).map(x=>x.trim()).filter(Boolean):[]}});
     }else{
-      // v8.9: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
+      // v8.10: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
       playerTracks=[];
     }
     const st=playerState();playerIndex=Math.min(Math.max(0,Number(st.index)||0),Math.max(0,playerTracks.length-1));playerShuffle=!!st.shuffle;playerRepeatMode=['off','one','all'].includes(st.repeatMode)?st.repeatMode:'off';playerActivated=false;return playerTracks;
@@ -1123,7 +1141,7 @@ function initMotionSystem(){
   requestAnimationFrame(enhanceDynamicUI);
 }
 function enhanceDynamicUI(){
-  const boxSelectors=['.library-stats>button','.progress-dashboard','.personal-stats>div','.unread-callout','.home-progress','.home-continue','.book-detail-stats>div','.book-card','.continue-card','.player-summary','.player-console','.lock-screen'];
+  const boxSelectors=['.library-stats>button','.progress-dashboard','.personal-stats>div','.unread-callout','.home-progress','.home-next-story','.home-continue','.book-detail-stats>div','.book-card','.continue-card','.player-summary','.player-console','.lock-screen'];
   view.querySelectorAll(boxSelectors.join(',')).forEach(prepareHoloBox);
   view.querySelectorAll('.library-stats strong,.personal-stats strong,.unread-callout strong b,.progress-big>strong,.book-detail-stats strong').forEach(prepareCounter);
   view.querySelectorAll('.reader p').forEach(p=>{if(p.dataset.readerMotion)return;p.dataset.readerMotion='1';p.classList.add('reader-reveal-pending');if(motionReduced())p.classList.add('reader-reveal-live');else readerIntersectionObserver?.observe(p)});
@@ -1612,7 +1630,7 @@ async function showAvatarReward(a){const seen=new Set(store.get(avatarRewardSeen
 // Posición, tamaño y escala son configurables por paso mediante TUTORIAL1_STEPS.
 const TUTORIAL1_STEPS=[
   {step:1,route:'home',title:'BIENVENID@',text:'Bienvenid@ a Disturbing Stories App. Aquí podrás leer, explorar y descubrir todo este universo de relatos cortos de terror y ciencia ficción.',tk:'tk_t01_p01.webm',voice:'tk_t01_p01.mp3',tkLayout:'square',composition:'center-tk-text',centerOffsetY:{desktop:-116,mobile:-90},tkPlacement:{desktop:{width:'380px',height:'380px'},mobile:{width:'284px',height:'284px'}},bubblePlacement:{desktop:{width:'390px'},mobile:{width:'calc(100vw - 28px)'}},dim:.66},
-  {step:2,route:'home',title:'TODAS LAS STORIES',text:'Empieza aquí. En TODAS LAS STORIES encontrarás todas las Stories publicadas.',tk:'tk_t01_p02.webm',voice:'tk_t01_p02.mp3',tkLayout:'vertical',target:'.nav-btn[data-route="stories"]',focusTarget:'.nav-btn[data-route="stories"] .nav-icon',liftTargetSelector:'.nav-btn[data-route="stories"] .nav-icon',composition:'target-stack',targetGap:27,focusStrong:true,focusDelay:2000,liftTarget:true,tkPlacement:{desktop:{width:'300px',height:'460px'},mobile:{width:'236px',height:'356px'}},bubblePlacement:{desktop:{width:'390px'},mobile:{width:'calc(100vw - 28px)'}},dim:.70},
+  {step:2,route:'home',title:'TODAS LAS STORIES',text:'Empieza aquí. En TODAS LAS STORIES encontrarás todas las Stories publicadas.',tk:'tk_t01_p02.webm',voice:'tk_t01_p02.mp3',tkLayout:'vertical',target:'.nav-btn[data-route="stories"]',focusTarget:'.nav-btn[data-route="stories"] .nav-icon',liftTargetSelector:'.nav-btn[data-route="stories"] .nav-icon',composition:'target-stack',targetGap:27,focusStrong:true,focusDelay:2000,liftTarget:true,desk:{target:'#drawer [data-drawer-route="stories"]',focusTarget:'#drawer [data-drawer-route="stories"] .drawer-menu-icon',liftTargetSelector:'#drawer [data-drawer-route="stories"] .drawer-menu-icon',composition:'target-side',targetGap:56},tkPlacement:{desktop:{width:'300px',height:'460px'},mobile:{width:'236px',height:'356px'}},bubblePlacement:{desktop:{width:'390px'},mobile:{width:'calc(100vw - 28px)'}},dim:.70},
   {step:3,route:'stories',title:'PÚBLICAS Y EXCLUSIVAS',text:'Algunas Stories puedes leerlas directamente. Otras son exclusivas y aparecerán bloqueadas.',tk:'tk_t01_p03.webm',voice:'tk_t01_p03.mp3',tkLayout:'horizontal',composition:'center-stack-lock',tkPlacement:{desktop:{width:'410px',height:'218px'},mobile:{width:'calc(100vw - 32px)',height:'174px'}},bubblePlacement:{desktop:{width:'410px'},mobile:{width:'calc(100vw - 32px)'}},lockMode:'locked',lockEntryDelay:2120,ambientScroll:'start',dim:.54},
   {step:4,route:'stories',title:'DESBLOQUEO POR QR',text:'Cada Story exclusiva tiene su propio QR. Lo encontrarás junto a esa Story en uno de los libros físicos de Disturbing Stories. Escanéalo y quedará desbloqueada.',micro:'1 QR = 1 STORY',tk:'tk_t01_p04.webm',voice:'tk_t01_p04.mp3',tkLayout:'square',composition:'center-stack-lock',tkPlacement:{desktop:{width:'240px',height:'240px'},mobile:{width:'190px',height:'190px'}},bubblePlacement:{desktop:{width:'430px'},mobile:{width:'calc(100vw - 32px)'}},lockMode:'unlock',unlockDelay:3700,ambientScroll:'continue',dim:.54},
   {step:5,route:'stories',title:'YA PUEDES EMPEZAR',text:'Eso es todo lo que necesitas para empezar.',secondary:'Puedes descubrir el resto cuando quieras.',tk:'tk_t01_p05.webm',voice:'tk_t01_p05.mp3',tkLayout:'horizontal',composition:'center-tk-text-final',tkPlacement:{desktop:{width:'450px',height:'238px'},mobile:{width:'calc(100vw - 28px)',height:'190px'}},bubblePlacement:{desktop:{width:'450px'},mobile:{width:'calc(100vw - 28px)'}},ambientScroll:'finish',dim:.62}
@@ -1704,8 +1722,10 @@ let tutorialLockBridge=null;
 function clearTutorialLockBridge(){tutorialLockBridge?.remove();tutorialLockBridge=null}
 function createTutorialLockBridge(){clearTutorialLockBridge();const source=document.querySelector('#tutorialOverlay .tutorial-lock-stage');if(!source)return false;const r=source.getBoundingClientRect(),bridge=document.createElement('div');bridge.className='tutorial-lock-bridge-v64';bridge.innerHTML=lockSvg(false);Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});document.body.append(bridge);tutorialLockBridge=bridge;return true}
 function landTutorialLockBridge(){const bridge=tutorialLockBridge,target=$('#tutorialOverlay .tutorial-lock-stage');if(!bridge||!target)return;target.classList.add('is-bridge-target');requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!tutorialLockBridge||!target.isConnected)return;const r=target.getBoundingClientRect();bridge.classList.add('is-moving');Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});tutorialLater(()=>{if(target.isConnected){target.classList.remove('is-bridge-target');target.classList.add('is-bridged')}clearTutorialLockBridge()},360)}))}
-function positionTutorialComposition(cfg){const tk=$('.tutorial-tk-stage-v61'),bubble=$('.tutorial-bubble-v61'),lock=$('.tutorial-lock-stage');if(!tk||!bubble)return;const gap=12,edge=12;if(cfg.composition==='center-tk-text'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),rawOffset=innerWidth<=600?cfg.centerOffsetY?.mobile:cfg.centerOffsetY?.desktop,offset=Number(rawOffset)||0;tutorialSetBox(tk,(innerWidth-tr.width)/2,(innerHeight-tr.height)/2+offset);const fresh=tk.getBoundingClientRect();tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),fresh.bottom+gap);return}if(cfg.composition==='target-stack'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),desiredBottom=rr.top-(Number(cfg.targetGap)||16),bTop=desiredBottom-br.height,tTop=bTop-gap-tr.height,groupShift=tTop<edge?edge-tTop:0;tutorialSetBox(tk,tutorialClamp((innerWidth-tr.width)/2,edge,innerWidth-tr.width-edge),tTop+groupShift);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),bTop+groupShift);return}if(cfg.composition==='center-stack-lock'&&lock){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),lr=lock.getBoundingClientRect(),total=lr.height+gap+tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(lock,(innerWidth-lr.width)/2,top);tutorialSetBox(tk,(innerWidth-tr.width)/2,top+lr.height+gap);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+lr.height+gap+tr.height+gap);return}if(cfg.composition==='center-tk-text-final'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),total=tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(tk,(innerWidth-tr.width)/2,top);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+tr.height+gap)}}
-function placeTutorialElements(cfg,{activateFocus=false}={}){applyTutorialPlacement($('.tutorial-tk-stage-v61'),cfg.tkPlacement);applyTutorialPlacement($('.tutorial-bubble-v61'),cfg.bubblePlacement);positionTutorialLock(cfg);const focusSelector=cfg.focusTarget||cfg.target,liftSelector=cfg.liftTargetSelector||cfg.target,focusReady=!cfg.focusDelay||activateFocus;positionTutorialFocus(focusSelector,cfg.focusStrong&&focusReady,focusReady);positionTutorialTargetClone(liftSelector,cfg.liftTarget,focusReady);requestAnimationFrame(()=>positionTutorialComposition(cfg))}
+function positionTutorialComposition(cfg){const tk=$('.tutorial-tk-stage-v61'),bubble=$('.tutorial-bubble-v61'),lock=$('.tutorial-lock-stage');if(!tk||!bubble)return;const gap=12,edge=12;if(cfg.composition==='center-tk-text'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),rawOffset=innerWidth<=600?cfg.centerOffsetY?.mobile:cfg.centerOffsetY?.desktop,offset=Number(rawOffset)||0;tutorialSetBox(tk,(innerWidth-tr.width)/2,(innerHeight-tr.height)/2+offset);const fresh=tk.getBoundingClientRect();tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),fresh.bottom+gap);return}if(cfg.composition==='target-side'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),side=$('#drawer')?.getBoundingClientRect(),left=Math.max(rr.right,side?.right||0)+(Number(cfg.targetGap)||48),total=tr.height+gap+br.height,top=tutorialClamp(rr.top+rr.height/2-total/2,edge,Math.max(edge,innerHeight-total-edge));tutorialSetBox(tk,left,top);tutorialSetBox(bubble,left,top+tr.height+gap);return}if(cfg.composition==='target-stack'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),desiredBottom=rr.top-(Number(cfg.targetGap)||16),bTop=desiredBottom-br.height,tTop=bTop-gap-tr.height,groupShift=tTop<edge?edge-tTop:0;tutorialSetBox(tk,tutorialClamp((innerWidth-tr.width)/2,edge,innerWidth-tr.width-edge),tTop+groupShift);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),bTop+groupShift);return}if(cfg.composition==='center-stack-lock'&&lock){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),lr=lock.getBoundingClientRect(),total=lr.height+gap+tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(lock,(innerWidth-lr.width)/2,top);tutorialSetBox(tk,(innerWidth-tr.width)/2,top+lr.height+gap);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+lr.height+gap+tr.height+gap);return}if(cfg.composition==='center-tk-text-final'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),total=tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(tk,(innerWidth-tr.width)/2,top);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+tr.height+gap)}}
+/* v8.10 · versión horizontal: un paso puede llevar su propia colocación (cfg.desk), p.ej. señalar el menú lateral */
+function tutorialLayoutCfg(cfg){return cfg&&cfg.desk&&document.documentElement.classList.contains('ds-desk')?{...cfg,...cfg.desk}:cfg}
+function placeTutorialElements(cfg,{activateFocus=false}={}){cfg=tutorialLayoutCfg(cfg);applyTutorialPlacement($('.tutorial-tk-stage-v61'),cfg.tkPlacement);applyTutorialPlacement($('.tutorial-bubble-v61'),cfg.bubblePlacement);positionTutorialLock(cfg);const focusSelector=cfg.focusTarget||cfg.target,liftSelector=cfg.liftTargetSelector||cfg.target,focusReady=!cfg.focusDelay||activateFocus;positionTutorialFocus(focusSelector,cfg.focusStrong&&focusReady,focusReady);positionTutorialTargetClone(liftSelector,cfg.liftTarget,focusReady);requestAnimationFrame(()=>positionTutorialComposition(cfg))}
 function destroyTutorialOverlay({keepScroll=false}={}){clearTutorialTimers();stopTutorialVoice();document.querySelector('#tutorialOverlay')?.remove();if(tutorialResizeHandler){removeEventListener('resize',tutorialResizeHandler);tutorialResizeHandler=null}if(tutorialGuidedScrollHandler){removeEventListener('scroll',tutorialGuidedScrollHandler);tutorialGuidedScrollHandler=null}if(!keepScroll)stopTutorialStoryScroll()}
 function bindTutorialInteractionFx(root){if(!root)return;root.querySelectorAll('button,[role="button"]').forEach(el=>{if(el.dataset.tutorialFxBound==='1')return;el.dataset.tutorialFxBound='1';el.addEventListener('pointerdown',()=>{if(tutorialReducedMotion())return;el.classList.remove('tutorial-interaction-flash');void el.offsetWidth;el.classList.add('tutorial-interaction-flash');setTimeout(()=>el.classList.remove('tutorial-interaction-flash'),460)},{passive:true})})}
 function startTutorialTypewriter(root){if(!root||tutorialReducedMotion())return;const nodes=[...root.querySelectorAll('[data-tutorial-typewrite]')];if(!nodes.length)return;const speeds={step:22,title:27,main:14,secondary:16,micro:24};let delay=90;for(const node of nodes){const full=node.textContent||'',kind=node.dataset.tutorialTypewrite||'main',speed=speeds[kind]||15;const box=node.getBoundingClientRect();node.style.minHeight=`${Math.ceil(box.height)}px`;if(node.matches('h2,.tutorial-micro-rule'))node.style.minWidth=`${Math.ceil(box.width)}px`;node.textContent='';node.classList.add('tutorial-typewrite-pending');tutorialLater(()=>{if(!node.isConnected)return;node.classList.remove('tutorial-typewrite-pending');node.classList.add('tutorial-typewrite-writing');let i=0;const tick=()=>{if(!node.isConnected)return;i+=1;node.textContent=full.slice(0,i);if(i<full.length)tutorialLater(tick,speed);else node.classList.remove('tutorial-typewrite-writing')};tick()},delay);delay+=Math.max(180,full.length*speed)+105}}
@@ -1915,7 +1935,7 @@ function renderContact(){
     finally{btn.disabled=false}}
 }
 function registeredUserLabelForContact(){try{if(!registeredUser)return 'No Registrado';const n=registeredDisplayName()||String(registeredUser?.user_metadata?.display_name||'').trim();return n?n.slice(0,60):'Registrado (sin nombre)'}catch{return 'No Registrado'}}
-// v8.9 · STORE (solo desde el menú lateral)
+// v8.10 · STORE (solo desde el menú lateral)
 function storeImg(src){src=String(src||'').trim();return src?escAttr(src):''}
 function storeMapsUrl(s){if(/^https?:\/\//i.test(String(s.mapsUrl||'')))return s.mapsUrl;const q=[s.name,s.address,s.city,s.region].filter(Boolean).join(', ');return q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:''}
 function renderStore(){
@@ -1926,13 +1946,14 @@ function renderStore(){
   view.innerHTML=`<section class="section store-page"><div class="information-head store-head"><div class="eyebrow">DISTURBING STORIES</div><h1>${escapeHtml(d.title||'STORE')}</h1>${d.intro?`<p>${escapeHtml(d.intro)}</p>`:''}</div>
   <h2 class="store-title">${escapeHtml(d.galleryTitle||'LIBROS')}</h2>
   ${books.length?`<div class="store-gallery" role="list">${books.map(b=>`<div role="listitem">${card(b)}</div>`).join('')}</div>`:'<div class="empty">Muy pronto.</div>'}
+  <hr class="store-divider" aria-hidden="true">
   <h2 class="store-title">${escapeHtml(d.storesTitle||'PUNTOS DE VENTA AUTORIZADOS')}</h2>${d.storesIntro?`<p class="store-intro">${escapeHtml(d.storesIntro)}</p>`:''}
   ${stores.length?`<div class="store-points">${stores.map(point).join('')}</div>`:'<div class="empty">Próximamente.</div>'}
   </section>`;
 }
-// v8.9 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
+// v8.10 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
 // Sin tamaño guardado se mantiene el comportamiento de siempre (16:9; 9:16 en las pestañas TEASER).
-// v8.9 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
+// v8.10 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
 function storyEmbedSizeOne(ratio,wv,hv){
   const r=String(ratio||'').trim();let w=0,h=0,max='100%';
   if(r==='16:9'){w=16;h=9}else if(r==='9:16'){w=9;h=16;max='320px'}else if(r==='1:1'){w=h=1;max='560px'}
@@ -2118,5 +2139,5 @@ function startIntroMedia(layer,video,resolve){
   const p=video.play();if(p&&typeof p.catch==='function')p.catch(()=>done(false))
 }
 bindGlobalStormMediaStop();
-async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.9.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
+async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.10.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
 boot();
