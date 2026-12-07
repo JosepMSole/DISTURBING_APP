@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T02:00:34.630887+00:00",
+  "updated": "2026-12-07T02:00:53.206510+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4963,9 +4963,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/09.jpg": {
-      "path": "assets/stories/211/09.jpg",
-      "bytes": 271511,
-      "blobSha": "913b3a74c1aec8bfa0be9cfbb038e903f87f416a",
+      "path": "assets/stories/211/09-2.jpg",
+      "bytes": 4075503,
+      "blobSha": "39d44079111111a543b7a6488718565c41d8d598",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -4973,7 +4973,9 @@
       },
       "mirroredAt": "2026-12-06T01:57:03.815158+00:00",
       "checkedAt": "2026-12-06T01:57:03.815158+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-07T02:00:53.200526+00:00",
+      "previousPath": "assets/stories/211/09.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/091-conflicto-lunar-1-frame-1.jpg": {
       "path": "assets/stories/091/091-conflicto-lunar-1-frame-1.jpg",
