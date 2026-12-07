@@ -7,8 +7,14 @@
       "name": "Mascota 01",
       "image": "assets/mascots/mascota-01.webp",
       "active": true
+    },
+    {
+      "id": "mascota-02",
+      "name": "Mascota 02",
+      "image": "assets/mascots/chatgpt-image-12-feb-2026-03_02_24.png",
+      "active": true
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T12:14:15.293210+00:00"
+  "updated": "2026-12-07T12:16:43.137159+00:00"
 }
