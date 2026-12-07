@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "opacity": 30,
+  "opacity": 50,
   "items": [
     {
       "id": "mascota-01",
       "name": "Mascota 01",
-      "image": "assets/mascots/mascota-01.webp",
+      "image": "assets/mascots/mascota-30.webp",
       "active": true
     },
     {
@@ -17,7 +17,7 @@
     {
       "id": "mascota-03",
       "name": "Mascota 03",
-      "image": "assets/mascots/mascota-21.webp",
+      "image": "assets/mascots/mascota-38.webp",
       "active": true
     },
     {
@@ -35,49 +35,49 @@
     {
       "id": "mascota-09",
       "name": "Mascota 09",
-      "image": "assets/mascots/mascota-09.webp",
+      "image": "assets/mascots/mascota-39.webp",
       "active": true
     },
     {
       "id": "mascota-11",
       "name": "Mascota 11",
-      "image": "assets/mascots/mascota-20.webp",
+      "image": "assets/mascots/mascota-37.webp",
       "active": true
     },
     {
       "id": "mascota-12",
       "name": "Mascota 12",
-      "image": "assets/mascots/mascota-12.webp",
+      "image": "assets/mascots/mascota-36.webp",
       "active": true
     },
     {
       "id": "mascota-13",
       "name": "Mascota 13",
-      "image": "assets/mascots/mascota-13.webp",
+      "image": "assets/mascots/mascota-31.webp",
       "active": true
     },
     {
       "id": "mascota-14",
       "name": "Mascota 14",
-      "image": "assets/mascots/mascota-19.webp",
+      "image": "assets/mascots/mascota-33.webp",
       "active": true
     },
     {
       "id": "mascota-15",
       "name": "Mascota 15",
-      "image": "assets/mascots/mascota-25.webp",
+      "image": "assets/mascots/mascota-32.webp",
       "active": true
     },
     {
       "id": "mascota-16",
       "name": "Mascota 16",
-      "image": "assets/mascots/mascota-26.webp",
+      "image": "assets/mascots/mascota-34.webp",
       "active": true
     },
     {
       "id": "mascota-17",
       "name": "Mascota 17",
-      "image": "assets/mascots/mascota-17.webp",
+      "image": "assets/mascots/mascota-35.webp",
       "active": true
     },
     {
@@ -88,5 +88,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T14:46:45.191567+00:00"
+  "updated": "2026-12-07T19:20:49.799698+00:00"
 }
