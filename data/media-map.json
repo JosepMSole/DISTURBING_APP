@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T01:41:21.084293+00:00",
+  "updated": "2026-12-07T02:00:34.630887+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -4441,9 +4441,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/06.jpg": {
-      "path": "assets/stories/211/06.jpg",
-      "bytes": 278508,
-      "blobSha": "19cf72cab7d78aeaa0f72f943eb8fe3e95b34906",
+      "path": "assets/stories/211/06-2.jpg",
+      "bytes": 3728088,
+      "blobSha": "fa38da246265e20b780985205fa74795bf15513a",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -4451,7 +4451,9 @@
       },
       "mirroredAt": "2026-12-06T01:56:00.618307+00:00",
       "checkedAt": "2026-12-06T01:56:00.618307+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-07T02:00:34.626391+00:00",
+      "previousPath": "assets/stories/211/06.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-frame-10_orig.jpg": {
       "path": "assets/stories/069/069-frame-10_orig.jpg",
