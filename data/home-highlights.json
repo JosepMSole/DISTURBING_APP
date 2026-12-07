@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-08T12:56:35.350490+00:00",
+  "updated": "2026-12-07T14:23:27.948788+00:00",
   "items": [
     {
       "id": "highlight-001",
@@ -29,8 +29,8 @@
     {
       "id": "highlight-002",
       "number": 2,
-      "status": "active",
-      "enabled": true,
+      "status": "historical",
+      "enabled": false,
       "badge": "NEW",
       "showBadge": false,
       "title": "¡DESCUBRE LAS MICRO-PESADILLAS!",
@@ -49,7 +49,32 @@
       "mediaVersion": "1794142595350",
       "imageBytes": 484154,
       "audio": "assets/home-highlights/002/audio.mp3",
-      "audioBytes": 58695
+      "audioBytes": 58695,
+      "endedAt": "2026-12-07T14:23:27.948788+00:00"
+    },
+    {
+      "id": "highlight-003",
+      "number": 3,
+      "status": "active",
+      "enabled": true,
+      "badge": "NEW",
+      "showBadge": false,
+      "title": "LIBRO#6 YA DISPONIBLE",
+      "showTitle": false,
+      "text": "",
+      "targetType": "other",
+      "targetId": "",
+      "buttonText": "¡PÍLLALO!",
+      "url": "",
+      "startAt": "",
+      "endAt": "",
+      "image": "assets/home-highlights/003/image.webp",
+      "video": "",
+      "audio": "",
+      "createdAt": "2026-12-07T14:23:27.450475+00:00",
+      "updatedAt": "2026-12-07T14:23:27.450475+00:00",
+      "mediaVersion": "1796653407948",
+      "imageBytes": 461988
     }
   ]
 }
