@@ -1,0 +1,86 @@
+{
+  "title": "STORE",
+  "intro": "",
+  "galleryTitle": "LIBROS",
+  "storesTitle": "PUNTOS DE VENTA AUTORIZADOS",
+  "storesIntro": "",
+  "books": [
+    {
+      "id": "book-1",
+      "title": "BOOK 01",
+      "subtitle": "",
+      "image": "assets/books/book-1-front.jpg",
+      "url": "https://amzn.eu/d/6fH61MD",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 1
+    },
+    {
+      "id": "book-2",
+      "title": "BOOK 02",
+      "subtitle": "",
+      "image": "assets/books/book-2-front.jpg",
+      "url": "https://amzn.eu/d/6OrkNU2",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 2
+    },
+    {
+      "id": "book-3",
+      "title": "BOOK 03",
+      "subtitle": "",
+      "image": "assets/books/book-3-front.jpg",
+      "url": "https://amzn.eu/d/1ZCINFs",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 3
+    },
+    {
+      "id": "book-4",
+      "title": "BOOK 04",
+      "subtitle": "",
+      "image": "assets/books/book-4-front.jpg",
+      "url": "https://amzn.eu/d/03BWQF0B",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 4
+    },
+    {
+      "id": "book-5",
+      "title": "BOOK 05",
+      "subtitle": "",
+      "image": "assets/books/book-5-front.jpg",
+      "url": "https://amzn.eu/d/0eaVJ9O0",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 5
+    },
+    {
+      "id": "book-6",
+      "title": "BOOK 06",
+      "subtitle": "",
+      "image": "assets/books/book-6-front.jpg",
+      "url": "https://amzn.eu/d/02F5queq",
+      "buttonLabel": "",
+      "badge": "",
+      "bookNumber": 6
+    }
+  ],
+  "stores": [
+    {
+      "id": "llibreria-k-nigo",
+      "name": "Llibreria K-nigó",
+      "type": "Librería",
+      "address": "",
+      "city": "La Cala",
+      "region": "",
+      "phone": "",
+      "website": "",
+      "mapsUrl": "",
+      "note": "",
+      "image": ""
+    }
+  ],
+  "schema": 1,
+  "updated": "2026-12-07T01:45:05.138916+00:00"
+}
