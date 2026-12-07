@@ -1,5 +1,5 @@
-const APP_VERSION = '8.5.0';
-// v8.5 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
+const APP_VERSION = '8.6.0';
+// v8.6 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
 const DEFAULT_APP_CONFIG={schema:1,publicUrl:'',spotifyPlaylistUrl:'https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW',creditLabel:'Vianda Visual 2026',contact:{enabled:true,provider:'appsscript',endpointUrl:'',token:'',title:'CONTACTO',intro:'¿Tienes alguna pregunta, sugerencia o problema con la App? Escríbenos y te responderemos lo antes posible.',subjects:['Consulta general','Problema técnico','Sugerencia','Colaboración','Otro'],successText:'Mensaje enviado. ¡Gracias por escribirnos!'}};
 let appConfig=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),storeData={schema:1,books:[],stores:[]};
 function normaliseAppConfig(raw){const d=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),r=raw&&typeof raw==='object'?raw:{};for(const k of ['publicUrl','spotifyPlaylistUrl','creditLabel'])if(typeof r[k]==='string')d[k]=r[k].trim();if(r.contact&&typeof r.contact==='object'){for(const k of ['provider','endpointUrl','token','title','intro','successText'])if(typeof r.contact[k]==='string')d.contact[k]=r.contact[k].trim();if(typeof r.contact.enabled==='boolean')d.contact.enabled=r.contact.enabled;if(Array.isArray(r.contact.subjects)){const s=r.contact.subjects.map(x=>String(x||'').trim()).filter(Boolean);if(s.length)d.contact.subjects=s}}return d}
@@ -35,7 +35,7 @@ const newAcquiredKey='disturbing_new_acquired_v2';
 const firstOpenedKey='disturbing_first_opened_v2';
 const newBaselineKey='disturbing_new_baseline_v2';
 const newV21InitKey='disturbing_new_v21_init';
-// v8.5: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
+// v8.6: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
 const APP_BASE_URL=(()=>{try{return new URL('./',location.href).href}catch{return './'}})();
 const PLAYER_LOCAL_BASE=APP_BASE_URL+'assets/player/audio/';
 let playerTracks=[],playerIndex=0,playerShuffle=false,playerRepeatMode='off',playerActivated=false,playerManifestLoading=null,playerDurationLoading=null,playerWasPlayingBeforeMedia=false,playerArtworkTimer=0,playerArtworkTrack='',playerArtworkIndex=0,playerWaveRaf=0,playerWaveCtx=null,playerWaveAnalyser=null,playerWaveSource=null,playerWaveData=null,playerArtworkMotionRaf=0;
@@ -487,7 +487,7 @@ function homePreviousStoryCard(s){
 }
 function renderHome(){
   currentStory=null;
-  // v8.5: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
+  // v8.6: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
   const pinnedId=String(homeData?.featuredStoryId||'').trim(),latest=(pinnedId&&indexData.stories.find(s=>String(s.id)===pinnedId))||indexData.stories[0],latestIsPinned=!!latest&&latest!==indexData.stories[0];
   if(!latest){view.innerHTML='<div class="empty">Todavía no hay Stories publicadas.</div>';return}
   const reading=latestInProgress(),readCount=publishedReadCount(),total=indexData.stories.length,global=total?readCount/total:0;
@@ -657,7 +657,7 @@ async function ensurePlayerManifest(){
     if(managed){
       playerTracks=saved.filter(x=>x&&/\.mp3$/i.test(String(x.file||''))).map(cfg=>{const file=String(cfg.file||'').trim(),encoded=file.split('/').map(encodeURIComponent).join('/');return{file,name:String(cfg.name||trackNameFromFile(file)),src:PLAYER_LOCAL_BASE+encoded,images:Array.isArray(cfg.images)?cfg.images.map(String).map(x=>x.trim()).filter(Boolean):[]}});
     }else{
-      // v8.5: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
+      // v8.6: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
       playerTracks=[];
     }
     const st=playerState();playerIndex=Math.min(Math.max(0,Number(st.index)||0),Math.max(0,playerTracks.length-1));playerShuffle=!!st.shuffle;playerRepeatMode=['off','one','all'].includes(st.repeatMode)?st.repeatMode:'off';playerActivated=false;return playerTracks;
@@ -882,10 +882,43 @@ function updateProgress(){
   // el punto guardado con posiciones intermedias del propio scroll automático.
   if(readingRestoreIsActive(currentStory.id))return;
   const old=storyProgress(currentStory.id),now=Date.now(),maxProgress=Math.max(old,x);if(x>old+.006){const legacy=readProgressMap();legacy[currentStory.id]=Math.round(maxProgress*1000)/1000;store.set(readProgressKey,legacy)}if(x>old+.006||now-lastReadingSaveAt>700){lastReadingSaveAt=now;saveReadingState(currentStory.id,maxProgress,x,r)}
-  const bottomNav=$('.bottom-nav')?.getBoundingClientRect().height||72,mini=document.body.classList.contains('player-mini-visible')?($('#miniPlayer')?.getBoundingClientRect().height||58):0;const reachedBottom=r.getBoundingClientRect().bottom<=innerHeight-bottomNav-mini+18;
   if(currentStory.access==='exclusive'&&maxProgress>=.25){markStoryOpened(currentStory.id);document.querySelectorAll('.new-story-badge').forEach(el=>el.remove())}
-  if(reachedBottom&&!isRead(currentStory.id))markRead(currentStory.id);
+  checkStoryEndReached();
 }
+/* v7.9 · Detección de final de lectura robusta (móvil + desktop).
+   Antes se usaba una fórmula fija (alto de barra inferior con fallback 72px + mini-player)
+   que fallaba cuando la barra no existía, tenía otro alto o había barras del navegador.
+   Ahora se mide lo que REALMENTE tapa la pantalla y se comprueba el último contenido del texto. */
+function storyVisibleBottom(){
+  let bottom=innerHeight;
+  try{const vv=window.visualViewport;if(vv&&vv.height>0)bottom=Math.min(bottom,vv.offsetTop+vv.height)}catch{}
+  for(const sel of ['.bottom-nav','#miniPlayer']){
+    const el=$(sel);if(!el||el.classList.contains('hidden'))continue;
+    const cs=getComputedStyle(el);if(cs.display==='none'||cs.visibility==='hidden'||Number(cs.opacity)===0)continue;
+    const rc=el.getBoundingClientRect();if(rc.height<=0||rc.width<=0)continue;
+    if(rc.top<bottom&&rc.bottom>=bottom-2)bottom=Math.min(bottom,rc.top);
+  }
+  return bottom;
+}
+function storyReaderEndY(reader){
+  const kids=[...reader.children].filter(el=>{const rc=el.getBoundingClientRect();return rc.height>0&&getComputedStyle(el).display!=='none'});
+  const last=kids[kids.length-1];return (last||reader).getBoundingClientRect().bottom;
+}
+function checkStoryEndReached(){
+  const r=$('#reader');if(!r||!currentStory||currentTab!=='read'||isRead(currentStory.id))return false;
+  if(readingRestoreIsActive(currentStory.id))return false;
+  if(currentStory.access==='exclusive'&&!r.children.length)return false;
+  const endVisible=storyReaderEndY(r)<=storyVisibleBottom()+24;
+  const doc=document.documentElement,maxScroll=Math.max(doc.scrollHeight,document.body?.scrollHeight||0)-innerHeight;
+  const atPageEnd=scrollY>40&&maxScroll>0&&scrollY>=maxScroll-48&&r.getBoundingClientRect().bottom<=innerHeight;
+  if(endVisible||atPageEnd){markRead(currentStory.id);return true}
+  return false;
+}
+let storyEndCheckRaf=0;
+function scheduleStoryEndCheck(){if(storyEndCheckRaf)return;storyEndCheckRaf=requestAnimationFrame(()=>{storyEndCheckRaf=0;try{checkStoryEndReached()}catch{}})}
+addEventListener('scrollend',scheduleStoryEndCheck,{passive:true});
+addEventListener('resize',scheduleStoryEndCheck,{passive:true});
+try{window.visualViewport?.addEventListener('resize',scheduleStoryEndCheck,{passive:true});window.visualViewport?.addEventListener('scroll',scheduleStoryEndCheck,{passive:true})}catch{}
 function saveReadingState(id,progress,position,reader){
   const kids=[...reader.children];let anchor=0,best=Infinity;const target=calcFixedReadingTop()+12;
   kids.forEach((el,i)=>{const er=el.getBoundingClientRect(),d=Math.abs(er.top-target);if(er.top<=target+80&&d<best){best=d;anchor=i}});
@@ -902,7 +935,7 @@ function restoreReadPosition(id){
   r.style.overflowAnchor='none';document.documentElement.style.overflowAnchor='none';if(document.body)document.body.style.overflowAnchor='none';
   const targetY=()=>readingScrollForPosition(r,stored);
   const userCancel=()=>{if(readingRestoreSession!==session)return;stopReadingRestore({keepCurrent:true})};
-  for(const type of ['wheel','touchstart','pointerdown','keydown']){window.addEventListener(type,userCancel,{passive:true,capture:true});session.listeners.push([type,userCancel])}
+  for(const type of ['wheel','touchstart','touchmove','pointerdown','mousedown','keydown']){window.addEventListener(type,userCancel,{passive:true,capture:true});session.listeners.push([type,userCancel])}
   if('ResizeObserver'in window){session.resizeObserver=new ResizeObserver(()=>{session.lastLayoutChange=performance.now()});session.resizeObserver.observe(r)}
   for(const img of images.filter(i=>!i.complete)){const changed=()=>{session.lastLayoutChange=performance.now()};img.addEventListener('load',changed,{once:true});img.addEventListener('error',changed,{once:true})}
   const finishWhenStable=()=>{
@@ -1882,7 +1915,7 @@ function renderContact(){
     finally{btn.disabled=false}}
 }
 function registeredUserLabelForContact(){try{if(!registeredUser)return 'No Registrado';const n=registeredDisplayName()||String(registeredUser?.user_metadata?.display_name||'').trim();return n?n.slice(0,60):'Registrado (sin nombre)'}catch{return 'No Registrado'}}
-// v8.5 · STORE (solo desde el menú lateral)
+// v8.6 · STORE (solo desde el menú lateral)
 function storeImg(src){src=String(src||'').trim();return src?escAttr(src):''}
 function storeMapsUrl(s){if(/^https?:\/\//i.test(String(s.mapsUrl||'')))return s.mapsUrl;const q=[s.name,s.address,s.city,s.region].filter(Boolean).join(', ');return q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:''}
 function renderStore(){
@@ -2069,5 +2102,5 @@ function startIntroMedia(layer,video,resolve){
   const p=video.play();if(p&&typeof p.catch==='function')p.catch(()=>done(false))
 }
 bindGlobalStormMediaStop();
-async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.5.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
+async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.6.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
 boot();

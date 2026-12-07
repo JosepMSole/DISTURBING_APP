@@ -309,3 +309,19 @@ html.ds-desk ::-webkit-scrollbar-track{background:#020507}
 /* Games: cabecera más contenida en pantalla ancha */
 html.ds-desk .games-section .games-hero{max-height:380px!important;overflow:hidden}
 html.ds-desk .games-section .games-hero img{max-height:380px!important;width:100%!important;object-fit:cover!important}
+
+/* ---------- v8.6 · SECCIONES NUEVAS EN HORIZONTAL (STORE · CONTACTO · SAGAS) ---------- */
+/* STORE: en móvil 3 por fila; en escritorio 6 por fila para que las portadas no sean gigantes */
+html.ds-desk .store-page{max-width:1280px;margin:0 auto}
+html.ds-desk .store-gallery{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:28px 20px!important}
+html.ds-desk .store-book-cta{font-size:10px;padding:9px 6px}
+html.ds-desk .store-book:hover .store-book-cover{transform:translateY(-5px)}
+/* Puntos de venta en dos columnas */
+html.ds-desk .store-points{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;gap:16px}
+html.ds-desk .store-intro{max-width:760px}
+/* Contacto: formulario centrado algo más ancho */
+html.ds-desk .contact-form{max-width:720px}
+/* Sagas: las tres cajas de resumen algo más grandes en pantalla ancha */
+html.ds-desk .sagas-tools{height:34px}
+html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
+html.ds-desk .sagas-tool-filter select{font-size:11px}

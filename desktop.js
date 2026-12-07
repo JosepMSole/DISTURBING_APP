@@ -11,7 +11,7 @@
 
   var SECTION={home:'home',stories:'stories',story:'stories',sagas:'stories',saga:'stories',timeline:'stories',random:'stories',extras:'stories',extra:'stories',
     media:'stories',games:'stories',game:'stories',micro:'stories','micro-detail':'stories',unlocked:'unlocked',collection:'collection',book:'collection',
-    player:'player',tutorials:'tutorials','tutorial-about':'tutorials',information:'information',legal:'information',faq:'information',age:'information',user:'user',unlock:'unlock'};
+    player:'player',tutorials:'tutorials','tutorial-about':'tutorials',information:'information',legal:'information',faq:'information',age:'information','age-rating':'information',contact:'information',store:'store',user:'user',unlock:'unlock'};
 
   function routeName(){var h=(location.hash||'#/home').replace(/^#\/?/,'');return (h.split(/[/?]/)[0]||'home').toLowerCase()}
   function markRoute(){
