@@ -3,7 +3,7 @@
   "intro": "",
   "galleryTitle": "LIBROS",
   "storesTitle": "PUNTOS DE VENTA AUTORIZADOS",
-  "storesIntro": "",
+  "storesIntro": "Aquí puedes conseguir los libros físicamente, y además ¡incluyen regalos extra!",
   "books": [
     {
       "id": "book-1",
@@ -108,5 +108,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T03:06:49.408088+00:00"
+  "updated": "2026-12-07T03:30:50.981556+00:00"
 }
