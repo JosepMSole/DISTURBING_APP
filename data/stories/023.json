@@ -29,10 +29,10 @@
           "text": "ACCEDE A LA SAGA:"
         },
         {
-          "type": "image_link",
+          "type": "image",
           "src": "assets/stories/023/dark-limits-prelude-1_orig.jpg",
-          "href": "https://www.disturbingstories.com/dark-limits-prelude.html",
           "alt": "Foto",
+          "sagaId": "dark-limits-prelude",
           "caption": ""
         },
         {
@@ -207,14 +207,10 @@
       "label": "JUGAR",
       "blocks": [
         {
-          "type": "p",
-          "text": "¡Haz clic en el cartucho y empieza a jugar!"
-        },
-        {
-          "type": "image_link",
+          "type": "image",
           "src": "assets/stories/023/darklimitspuzzles-cartridge-2_1.png",
-          "href": "https://www.disturbingstories.com/darklimitspuzzles.html",
           "alt": "Foto",
+          "gameId": "dark-limits-puzzles",
           "caption": ""
         },
         {
