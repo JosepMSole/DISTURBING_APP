@@ -7778,6 +7778,6 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .store-book-cta.off{background:transparent!important;border-color:#2d3036!important;color:#7d828a!important}
 @media(max-width:370px){.sagas-title-row h1{font-size:30px}.sagas-tool{padding:0 6px}.sagas-tool-filter select{padding:0 18px 0 6px;font-size:9px}}
 
-/* v8.8 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
+/* v8.9 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
 .reader .reader-media.rm-sized,.reader.teaser-reader .reader-media.rm-sized{width:min(100%,var(--rm-w,100%))!important;margin:24px auto!important}
 .reader .reader-media.rm-sized iframe,.reader.teaser-reader .reader-media.rm-sized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rm-ar,16/9)!important}

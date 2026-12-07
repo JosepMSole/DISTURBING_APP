@@ -326,7 +326,7 @@ html.ds-desk .sagas-tools{height:34px}
 html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
 html.ds-desk .sagas-tool-filter select{font-size:11px}
 
-/* ---------- v8.8 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
+/* ---------- v8.9 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
    Antes la capa oscura solo cubría una franja fija a la derecha; cuando la imagen destacada
    (o sus copias del efecto glitch) hacía zoom y salía de esa franja, su borde quedaba a la vista.
    Ahora la misma capa es negra sólida desde donde empieza el degradado hasta el lado izquierdo. */
@@ -341,15 +341,15 @@ html.ds-desk .hero::after{
     linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)!important;
 }
 
-/* ---------- v8.8 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
+/* ---------- v8.9 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
 html.ds-desk #view .reader .reader-media.rm-dsized{width:min(100%,var(--rmd-w,100%))!important;margin:24px auto!important}
 html.ds-desk #view .reader .reader-media.rm-dsized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rmd-ar,16/9)!important}
 
-/* ---------- v8.8 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
+/* ---------- v8.9 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
 html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr) 470px}
 html.ds-desk .stories-section>.library-stats span{white-space:nowrap!important;overflow-wrap:normal!important}
 
-/* ---------- v8.8 · MASCOTA DE LA HOME (solo horizontal) ----------
+/* ---------- v8.9 · MASCOTA DE LA HOME (solo horizontal) ----------
    Fija (no se mueve con el scroll), pegada al margen izquierdo de la zona de contenido y a toda
    la altura de la pantalla. Queda por encima del fondo/degradado del hero pero DETRÁS de todos
    los elementos de la HOME (textos, botones, tarjetas, barra superior y mini-player).          */
@@ -364,3 +364,6 @@ html.ds-desk #view.home-view>*:not(.hero){position:relative;z-index:4}
   html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr)}
   html.ds-desk .stories-section>.library-stats{grid-column:1/-1;grid-row:2;align-self:start;margin:18px 0 0!important;max-width:620px}
 }
+
+/* ---------- v8.9 · INTRO propia de la versión horizontal (16:9): ocupa toda la pantalla ---------- */
+html.ds-desk #introVideo[data-ds-intro-v]{object-fit:cover!important}
