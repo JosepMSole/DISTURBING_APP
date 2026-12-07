@@ -326,7 +326,7 @@ html.ds-desk .sagas-tools{height:34px}
 html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
 html.ds-desk .sagas-tool-filter select{font-size:11px}
 
-/* ---------- v8.7 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
+/* ---------- v8.8 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
    Antes la capa oscura solo cubría una franja fija a la derecha; cuando la imagen destacada
    (o sus copias del efecto glitch) hacía zoom y salía de esa franja, su borde quedaba a la vista.
    Ahora la misma capa es negra sólida desde donde empieza el degradado hasta el lado izquierdo. */
@@ -339,4 +339,28 @@ html.ds-desk .hero::after{
       left top / calc(100% - var(--ds-hero-h) * 1.16 + 2px) 100% no-repeat,
     linear-gradient(0deg,#020507 0%,rgba(2,5,7,.82) 10%,rgba(2,5,7,.3) 26%,rgba(2,5,7,0) 42%),
     linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)!important;
+}
+
+/* ---------- v8.8 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
+html.ds-desk #view .reader .reader-media.rm-dsized{width:min(100%,var(--rmd-w,100%))!important;margin:24px auto!important}
+html.ds-desk #view .reader .reader-media.rm-dsized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rmd-ar,16/9)!important}
+
+/* ---------- v8.8 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
+html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr) 470px}
+html.ds-desk .stories-section>.library-stats span{white-space:nowrap!important;overflow-wrap:normal!important}
+
+/* ---------- v8.8 · MASCOTA DE LA HOME (solo horizontal) ----------
+   Fija (no se mueve con el scroll), pegada al margen izquierdo de la zona de contenido y a toda
+   la altura de la pantalla. Queda por encima del fondo/degradado del hero pero DETRÁS de todos
+   los elementos de la HOME (textos, botones, tarjetas, barra superior y mini-player).          */
+.ds-mascot{display:none}
+html.ds-desk .ds-mascot{display:block;position:fixed;left:var(--ds-side);top:0;bottom:0;height:100vh;width:auto;z-index:3;
+  pointer-events:none;user-select:none;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s}
+html.ds-desk .ds-mascot img{display:block;height:100%;width:auto;max-width:none;pointer-events:none}
+html.ds-desk.ds-mascot-ready[data-ds-route=home] .ds-mascot{opacity:var(--ds-mascot-op,1);visibility:visible;transition:opacity .9s ease}
+html.ds-desk #view.home-view>*:not(.hero){position:relative;z-index:4}
+/* pantallas horizontales estrechas: el título necesita todo el ancho → contadores en su propia fila */
+@media (max-width:1399px){
+  html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr)}
+  html.ds-desk .stories-section>.library-stats{grid-column:1/-1;grid-row:2;align-self:start;margin:18px 0 0!important;max-width:620px}
 }

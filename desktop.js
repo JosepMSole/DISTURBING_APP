@@ -30,8 +30,44 @@
     var panel=document.getElementById('playerPlaylistPanel'),toggle=document.getElementById('playerPlaylistToggle');
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
+
+  /* v8.8 · MASCOTA DE LA HOME (solo versión horizontal)
+     Se configura en el IMPORTER (data/mascots.json). En cada inicio de la app se elige una
+     mascota activa al azar, distinta de la última mostrada. Fija, pegada al margen izquierdo
+     de la zona de contenido, a toda la altura y detrás de todos los elementos de la HOME. */
+  var MASCOT_DEFAULT={enabled:true,opacity:100,items:[{id:'mascota-01',name:'Mascota 01',image:'assets/mascots/mascota-01.webp',active:true}]};
+  var mascotMounted=false;
+  function pickMascot(cfg){
+    var list=((cfg&&cfg.items)||[]).filter(function(m){return m&&m.image&&m.active!==false});
+    if(!list.length)return null;
+    var last='';try{last=localStorage.getItem('ds_mascot_last')||''}catch(e){}
+    var pool=list.length>1?list.filter(function(m){return String(m.id||m.image)!==last}):list;
+    if(!pool.length)pool=list;
+    var m=pool[Math.floor(Math.random()*pool.length)];
+    try{localStorage.setItem('ds_mascot_last',String(m.id||m.image))}catch(e){}
+    return m;
+  }
+  function mountMascot(cfg){
+    if(mascotMounted||!cfg||cfg.enabled===false)return;
+    var view=document.getElementById('view');if(!view||!view.parentNode)return;
+    var m=pickMascot(cfg);if(!m)return;
+    mascotMounted=true;
+    var wrap=document.createElement('div');wrap.id='dsMascot';wrap.className='ds-mascot';wrap.setAttribute('aria-hidden','true');
+    wrap.setAttribute('data-mascot',String(m.id||''));
+    var op=Number(cfg.opacity);if(op>=10&&op<=100)wrap.style.setProperty('--ds-mascot-op',String(op/100));
+    var img=new Image();img.alt='';img.decoding='async';img.draggable=false;
+    img.onload=function(){root.classList.add('ds-mascot-ready')};
+    img.src=String(m.image).replace(/^\.?\//,'');
+    wrap.appendChild(img);
+    view.parentNode.insertBefore(wrap,view);
+  }
+  function loadMascot(){
+    var done=function(cfg){mountMascot(cfg&&typeof cfg==='object'?cfg:MASCOT_DEFAULT)};
+    try{fetch('data/mascots.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(done,function(){done(null)})}catch(e){done(null)}
+  }
   function boot(){
     apply();
+    loadMascot();
     var view=document.getElementById('view');
     if(view&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){markRoute();enhanceView()},60)}).observe(view,{childList:true})}
   }
