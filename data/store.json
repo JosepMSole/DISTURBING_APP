@@ -78,7 +78,7 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/q8SevC87mvYS2hGj6",
       "note": "",
-      "image": "assets/store/11.jpg"
+      "image": "assets/store/knigo---icon_square.jpg"
     },
     {
       "id": "llibreria-sant-jordi",
@@ -91,7 +91,7 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/yPUi1X4SBUZeXgLd9",
       "note": "",
-      "image": ""
+      "image": "assets/store/st-jordi---icon_square_b.jpg"
     },
     {
       "id": "papereria-cipri",
@@ -104,9 +104,9 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/pTj8kNF2CDDZNhDY7",
       "note": "",
-      "image": ""
+      "image": "assets/store/cipri---icon_square.jpg"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T01:59:08.097610+00:00"
+  "updated": "2026-12-07T03:06:49.408088+00:00"
 }
