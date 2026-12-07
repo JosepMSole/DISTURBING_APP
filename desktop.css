@@ -326,7 +326,7 @@ html.ds-desk .sagas-tools{height:34px}
 html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
 html.ds-desk .sagas-tool-filter select{font-size:11px}
 
-/* ---------- v8.11 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
+/* ---------- v8.12 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
    Antes la capa oscura solo cubría una franja fija a la derecha; cuando la imagen destacada
    (o sus copias del efecto glitch) hacía zoom y salía de esa franja, su borde quedaba a la vista.
    Ahora la misma capa es negra sólida desde donde empieza el degradado hasta el lado izquierdo. */
@@ -341,15 +341,15 @@ html.ds-desk .hero::after{
     linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)!important;
 }
 
-/* ---------- v8.11 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
+/* ---------- v8.12 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
 html.ds-desk #view .reader .reader-media.rm-dsized{width:min(100%,var(--rmd-w,100%))!important;margin:24px auto!important}
 html.ds-desk #view .reader .reader-media.rm-dsized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rmd-ar,16/9)!important}
 
-/* ---------- v8.11 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
+/* ---------- v8.12 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
 html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr) 470px}
 html.ds-desk .stories-section>.library-stats span{white-space:nowrap!important;overflow-wrap:normal!important}
 
-/* ---------- v8.11 · MASCOTA DE LA HOME (solo horizontal) ----------
+/* ---------- v8.12 · MASCOTA DE LA HOME (solo horizontal) ----------
    Fija (no se mueve con el scroll), pegada al margen izquierdo de la zona de contenido y a toda
    la altura de la pantalla. Queda por encima del fondo/degradado del hero pero DETRÁS de todos
    los elementos de la HOME (textos, botones, tarjetas, barra superior y mini-player).          */
@@ -365,13 +365,13 @@ html.ds-desk #view.home-view>*:not(.hero){position:relative;z-index:4}
   html.ds-desk .stories-section>.library-stats{grid-column:1/-1;grid-row:2;align-self:start;margin:18px 0 0!important;max-width:620px}
 }
 
-/* ---------- v8.11 · INTRO propia de la versión horizontal (16:9): ocupa toda la pantalla ---------- */
+/* ---------- v8.12 · INTRO propia de la versión horizontal (16:9): ocupa toda la pantalla ---------- */
 html.ds-desk #introVideo[data-ds-intro-v]{object-fit:cover!important}
 
-/* ---------- v8.11 · HOME · imagen destacada temporal con la misma proporción y recorte que en la app (349×170) ---------- */
+/* ---------- v8.12 · HOME · imagen destacada temporal con la misma proporción y recorte que en la app (349×170) ---------- */
 html.ds-desk #view.home-view>.home-highlight{aspect-ratio:349/170!important;max-height:none!important}
 
-/* ---------- v8.11 · MIS STORIES (horizontal) ---------- */
+/* ---------- v8.12 · MIS STORIES (horizontal) ---------- */
 /* avatar del usuario pegado al margen derecho (alineado con las cajas de debajo) */
 html.ds-desk .my-stories .my-stories-avatar-slot{justify-items:end!important;justify-content:end!important}
 html.ds-desk .my-stories #myStoriesAvatar{justify-self:end!important;margin-right:0!important}
@@ -386,7 +386,7 @@ html.ds-desk #view .my-stories .my-continue-group .section-title h2{font-size:cl
 html.ds-desk #view .home-next-story .home-next-story-label{font-size:12px!important}
 html.ds-desk #view.home-view>.home-next-story{padding:26px 34px!important}
 
-/* ---------- v8.11 · COLECCIÓN (horizontal): columna izquierda = título → loop → ESTANTERÍA → bibliofooter ---------- */
+/* ---------- v8.12 · COLECCIÓN (horizontal): columna izquierda = título → loop → ESTANTERÍA → bibliofooter ---------- */
 html.ds-desk .collection-section:not(.book-detail-page){grid-template-rows:auto auto 1fr!important}
 html.ds-desk .collection-section:not(.book-detail-page)>.section-title.collection-title-with-loop{padding-right:0!important;min-height:0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:22px!important}
 html.ds-desk .collection-title-with-loop .collection-header-loop{position:relative!important;right:auto!important;top:auto!important;transform:none!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important}
@@ -394,9 +394,64 @@ html.ds-desk .collection-section:not(.book-detail-page)>.book-shelf-wrap{positio
 html.ds-desk .collection-section:not(.book-detail-page)>.books-grid{grid-row:1/span 3!important}
 html.ds-desk .collection-section:not(.book-detail-page)>.collection-bibliofooter{display:block!important;grid-column:1!important;grid-row:3!important;width:100%!important;max-width:440px;justify-self:center;margin:0!important;border-radius:12px;overflow:hidden}
 
-/* ---------- v8.11 · TUTORIAL 2 «¿Qué es Disturbing Stories?» (horizontal): los 2 vídeos uno al lado del otro ---------- */
+/* ---------- v8.12 · TUTORIAL 2 «¿Qué es Disturbing Stories?» (horizontal): los 2 vídeos uno al lado del otro ---------- */
 html.ds-desk #view.view>.tutorial-about-page-v621{max-width:min(1240px,var(--ds-max))!important;height:auto!important;min-height:calc(100vh - var(--ds-top) - 60px)!important;overflow:visible!important;align-content:center;gap:26px!important;padding-top:24px!important}
 html.ds-desk .tutorial-about-head-v621 h1{font-size:clamp(28px,2.4vw,40px)!important}
 html.ds-desk .tutorial-about-videos-v621{grid-template-rows:auto!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px!important;align-items:start!important}
 html.ds-desk .tutorial-about-video-card{width:min(100%,calc(100vh - var(--ds-top) - 170px))!important;height:auto!important;max-height:none!important;aspect-ratio:1/1!important;justify-self:center}
 html.ds-desk .store-page .store-divider{margin:46px 0 10px}
+
+/* =====================================================================
+   v8.12 · TIMELINE HORIZONTAL (solo versión horizontal)
+   Las eras van de izquierda a derecha; cada año es una columna con su
+   nodo sobre un eje horizontal y sus Stories debajo (hasta 3 por columna).
+   Se desplaza con la rueda del ratón, arrastrando o con las flechas.
+   ===================================================================== */
+html.ds-desk #view.view>.timeline-section{max-width:var(--ds-max)!important;zoom:1!important;width:100%!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:end!important;column-gap:28px!important;row-gap:18px!important}
+html.ds-desk #view .timeline-section>.timeline-title{grid-column:1!important;margin:0!important;text-align:left!important;justify-content:flex-start!important}
+html.ds-desk #view .timeline-section>.timeline-title h1{font-size:clamp(38px,3.6vw,62px)!important;line-height:.95!important;text-align:left!important}
+html.ds-desk #view .timeline-section>.timeline-title .eyebrow{text-align:left!important}
+html.ds-desk #view .timeline-section>.timeline-order{grid-column:2!important;width:auto!important;max-width:none!important;min-width:190px!important;margin:0 0 6px!important;padding:12px 22px!important;font-size:12px!important}
+html.ds-desk #view .timeline-section .timeline-list{grid-column:1/-1!important;max-width:none!important;width:100%!important;margin:0!important;display:flex!important;align-items:flex-start!important;gap:34px!important;
+  overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;padding:6px 4px 22px!important;cursor:grab;scrollbar-width:thin;scrollbar-color:#2f5763 transparent;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%)}
+html.ds-desk #view .timeline-section .timeline-list.tl-dragging{cursor:grabbing;user-select:none}
+html.ds-desk #view .timeline-section .timeline-list::-webkit-scrollbar{height:8px}html.ds-desk #view .timeline-section .timeline-list::-webkit-scrollbar-thumb{background:#2f5763;border-radius:8px}
+html.ds-desk #view .timeline-section .timeline-era-block{flex:0 0 auto!important;display:flex!important;flex-direction:column!important;min-width:280px}
+html.ds-desk #view .timeline-section .timeline-era{width:auto!important;min-width:min(440px,100%)!important;max-width:calc(100vw - var(--ds-side) - 120px);align-self:flex-start;position:sticky!important;left:0!important;z-index:4;margin:0 0 14px!important;white-space:nowrap;gap:28px}
+html.ds-desk #view .timeline-section .timeline-era-body{display:flex!important;flex-direction:row!important;align-items:flex-start!important;max-height:none!important;overflow:visible!important;transition:opacity .24s ease!important}
+html.ds-desk #view .timeline-section .timeline-era-body.collapsed{display:none!important}
+/* columna de un año */
+html.ds-desk #view .timeline-section .timeline-year-group{display:flex!important;flex-direction:column!important;align-items:flex-start!important;width:auto!important;margin:0!important;padding:0 18px 0 0!important;gap:0!important;grid-template-columns:none!important}
+html.ds-desk #view .timeline-section .timeline-year{width:var(--tl-col)!important;justify-content:center!important;text-align:center!important;padding:0!important;font-size:clamp(30px,2.4vw,40px)!important;margin:0 0 4px!important;height:42px}
+html.ds-desk #view .timeline-section .timeline-year-axis{position:relative!important;width:calc(100% + 18px)!important;height:26px!important;min-height:0!important;margin:0 -18px 0 0!important}
+html.ds-desk #view .timeline-section .timeline-year-axis:before{left:0!important;right:0!important;top:50%!important;bottom:auto!important;width:auto!important;height:0!important;border-left:0!important;border-top:2px solid #345a66!important;transform:none!important;transform-origin:left center!important}
+html.ds-desk #view .timeline-section .timeline-year-axis:after{left:calc(var(--tl-col) / 2)!important}
+html.ds-desk #view .timeline-section .timeline-year-axis i{display:block!important;left:calc(var(--tl-col) / 2 - 1px)!important;right:auto!important;top:50%!important;width:0!important;height:30px!important;border-top:0!important;border-left:2px solid #426b77!important;transform-origin:top center!important}
+/* Stories del año: hasta 3 por columna; si hay más, se abren columnas a la derecha */
+html.ds-desk #view .timeline-section{--tl-col:286px;--tl-rows:3}
+@media (max-height:860px){html.ds-desk #view .timeline-section{--tl-rows:2}}
+html.ds-desk #view .timeline-section .timeline-items{display:grid!important;grid-auto-flow:column!important;grid-template-rows:repeat(var(--tl-rows),auto)!important;grid-auto-columns:var(--tl-col)!important;gap:12px 14px!important;margin:16px 0 0!important;padding:0!important;align-items:start!important}
+html.ds-desk #view .timeline-section .timeline-items:before,html.ds-desk #view .timeline-section .timeline-items:after,
+html.ds-desk #view .timeline-section .timeline-item:before,html.ds-desk #view .timeline-section .timeline-multi .timeline-item:last-child:after{display:none!important;content:none!important}
+html.ds-desk #view .timeline-section .timeline-item{width:var(--tl-col)!important;min-height:0!important;margin:0!important;grid-template-columns:78px minmax(0,1fr) auto!important;gap:12px!important;padding:9px!important}
+html.ds-desk #view .timeline-section .timeline-poster{width:78px!important}
+html.ds-desk #view .timeline-section .timeline-copy>span{font-size:10px!important}
+html.ds-desk #view .timeline-section .timeline-copy>strong{font-size:15px!important;line-height:1.18!important}
+/* aparición: de izquierda a derecha */
+html.ds-desk #view .timeline-section [data-timeline-reveal] .timeline-year{transform:translateY(-10px)}
+html.ds-desk #view .timeline-section [data-timeline-reveal] .timeline-year-axis:before{transform:scaleX(0)!important;opacity:0}
+html.ds-desk #view .timeline-section [data-timeline-reveal] .timeline-year-axis i{transform:scaleY(0)!important;opacity:0}
+html.ds-desk #view .timeline-section [data-timeline-reveal] .timeline-item{transform:translateY(16px)}
+html.ds-desk #view .timeline-section [data-timeline-reveal].timeline-reveal-in .timeline-year-axis:before{transform:scaleX(1)!important;opacity:1;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .25s ease!important}
+html.ds-desk #view .timeline-section [data-timeline-reveal].timeline-reveal-in .timeline-year-axis i{transform:scaleY(1)!important;opacity:1;transition:transform .45s .2s cubic-bezier(.2,.8,.2,1),opacity .2s .2s ease!important}
+html.ds-desk #view .timeline-section [data-timeline-reveal].timeline-reveal-in .timeline-item{transform:none}
+/* flechas de desplazamiento */
+.tl-nav{display:none}
+html.ds-desk #view .timeline-section .tl-nav{display:flex;position:absolute;z-index:6;width:46px;height:46px;border-radius:50%;align-items:center;justify-content:center;border:1px solid #2f5763;background:rgba(5,14,18,.88);color:#bdeff6;font:700 22px/1 Oxanium,sans-serif;cursor:pointer;box-shadow:0 0 18px rgba(0,0,0,.45);transition:opacity .2s ease,border-color .2s ease}
+html.ds-desk #view .timeline-section .tl-nav:hover{border-color:#58c8ff;color:#fff}
+html.ds-desk #view .timeline-section .tl-nav[disabled]{opacity:0;pointer-events:none}
+html.ds-desk #view .timeline-section .tl-wrap{grid-column:1/-1;position:relative;min-width:0}
+html.ds-desk #view .timeline-section .tl-wrap>.timeline-list{width:100%!important}
+html.ds-desk #view .timeline-section .tl-nav.prev{left:-10px;top:50%;transform:translateY(-50%)}
+html.ds-desk #view .timeline-section .tl-nav.next{right:-10px;top:50%;transform:translateY(-50%)}
