@@ -7721,3 +7721,15 @@ body.micro-preview-mode .entry-gate{display:none!important}
 .storm-toggle.inactive::after{display:block!important}
 @media(max-width:460px){.storm-toggle{width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important}}
 @media(prefers-reduced-motion:reduce){.storm-toggle-video{animation:none!important}}
+
+/* v8.3 · CONTACTO */
+.information-portal.contact .information-portal-icon{color:#ff8a8a}
+.contact-form{display:grid;gap:12px;max-width:620px;margin:0 auto}
+.contact-form label{display:grid;gap:6px}.contact-form label>span{font-size:10px;letter-spacing:.12em;color:#9ea3ab;font-weight:800}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;box-sizing:border-box;background:#0a0b0d;color:#eee;border:1px solid #2d3036;border-radius:11px;padding:12px;font:inherit;font-size:15px}
+.contact-form textarea{resize:vertical;min-height:140px;line-height:1.5}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:none;border-color:#7a1d22;box-shadow:0 0 0 3px rgba(210,35,42,.18)}
+.contact-form .contact-consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:#aab0b8;line-height:1.45}.contact-form .contact-consent input{width:auto;margin-top:2px;flex:0 0 auto}.contact-form .contact-consent a{color:#e3c88f}
+.contact-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}
+.contact-send{border:0;border-radius:12px;background:#b81f26;color:#fff;font-weight:900;letter-spacing:.08em;padding:14px 16px;cursor:pointer}.contact-send:disabled{opacity:.55;cursor:default}
+.contact-status{min-height:18px;font-size:13px;text-align:center;color:#aab0b8}.contact-status.ok{color:#5be38a}.contact-status.bad{color:#ff7b7b}
