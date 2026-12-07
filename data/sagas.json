@@ -399,7 +399,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_ATAQUEKRUNNAL%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_ATAQUEKRUNNAL%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "assets/sagas/media/099-2099-frame-3_orig.jpg",
+      "extraImage": "assets/sagas/099---2099---frame-12-2.jpg",
       "parts": [
         {
           "order": 1,
@@ -417,5 +417,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T17:17:31.400132+00:00"
+  "updated": "2026-12-07T17:54:40.668634+00:00"
 }
