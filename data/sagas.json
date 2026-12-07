@@ -374,7 +374,7 @@
       "listBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20EXT.jpg",
       "detailBanner": "assets/sagas/BANNERSAGA_ALIENZONE%20-%20INT.jpg",
       "extraText": "",
-      "extraImage": "",
+      "extraImage": "assets/sagas/251---alien-park---frame-5.jpg",
       "parts": [
         {
           "order": 1,
@@ -417,5 +417,5 @@
     }
   ],
   "schema": 1,
-  "updated": "2026-12-06T15:05:54.344825+00:00"
+  "updated": "2026-12-07T17:17:31.400132+00:00"
 }
