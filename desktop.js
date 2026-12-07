@@ -31,7 +31,7 @@
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
 
-  /* v8.10 · MASCOTA DE LA HOME (solo versión horizontal)
+  /* v8.11 · MASCOTA DE LA HOME (solo versión horizontal)
      Se configura en el IMPORTER (data/mascots.json). En cada inicio de la app se elige una
      mascota activa al azar, distinta de la última mostrada. Fija, pegada al margen izquierdo
      de la zona de contenido, a toda la altura y detrás de todos los elementos de la HOME. */
@@ -67,7 +67,7 @@
   }
   function boot(){
     apply();
-    /* v8.10 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
+    /* v8.11 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
     var iv=document.getElementById('introVideo');if(iv&&iv.getAttribute('data-ds-intro-v')&&!isDesk()){iv.setAttribute('src',iv.getAttribute('data-ds-intro-v'));try{iv.load()}catch(e){}}
     loadMascot();
     var view=document.getElementById('view');

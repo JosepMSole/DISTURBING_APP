@@ -7778,13 +7778,13 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .store-book-cta.off{background:transparent!important;border-color:#2d3036!important;color:#7d828a!important}
 @media(max-width:370px){.sagas-title-row h1{font-size:30px}.sagas-tool{padding:0 6px}.sagas-tool-filter select{padding:0 18px 0 6px;font-size:9px}}
 
-/* v8.10 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
+/* v8.11 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
 .reader .reader-media.rm-sized,.reader.teaser-reader .reader-media.rm-sized{width:min(100%,var(--rm-w,100%))!important;margin:24px auto!important}
 .reader .reader-media.rm-sized iframe,.reader.teaser-reader .reader-media.rm-sized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rm-ar,16/9)!important}
 
 
 /* =========================================================
-   v8.10 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
+   v8.11 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
    (contorno dorado fino, esquinas HUD, fondo transparente, aparición escalonada con desenfoque)
    ========================================================= */
 #view .home-next-story{position:relative!important;background:transparent!important;border:1px solid rgba(215,181,95,.72)!important;border-radius:7px!important;
@@ -7798,7 +7798,7 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 #view .home-next-story.hnx-ready.hnx-in .home-next-story-countdown{opacity:1!important;transform:none!important;filter:none!important;transition:opacity .38s .22s ease,transform .44s .20s cubic-bezier(.2,.8,.2,1),filter .36s .20s ease!important}
 @media(prefers-reduced-motion:reduce){#view .home-next-story,#view .home-next-story *{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
-/* v8.10 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
+/* v8.11 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
 .my-filter{position:relative}
 .my-filter .my-filter-snake{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;color:inherit}
 .my-filter .my-filter-snake rect{fill:none;vector-effect:non-scaling-stroke}
@@ -7813,9 +7813,12 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 @keyframes mfsWiggle{0%{opacity:1}14%{opacity:.45}23%{opacity:.95}38%{opacity:.6}52%{opacity:1}66%{opacity:.5}79%{opacity:.9}90%{opacity:.68}100%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.my-filter .my-filter-snake .mfs-glow,.my-filter .my-filter-snake .mfs-head{animation:none;stroke-dasharray:none!important;opacity:.85}}
 
-/* v8.10 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
+/* v8.11 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
 .saga-page-bg img{width:100%!important;height:auto!important;max-width:none!important;object-fit:fill!important;display:block;
   -webkit-mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%)}
 
-/* v8.10 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
+/* v8.11 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
 .store-page .store-divider{border:0;height:1px;margin:30px 0 6px;background:linear-gradient(90deg,transparent,rgba(255,153,0,.55) 18%,rgba(255,255,255,.28) 50%,rgba(255,153,0,.55) 82%,transparent);box-shadow:0 0 10px rgba(255,153,0,.18)}
+
+/* v8.11 · MIS STORIES · número de Stories disponibles en dorado corporativo y negrita */
+.progress-dashboard .progress-side p .progress-available-count{color:#d7b55f;font-weight:900}
