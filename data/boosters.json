@@ -32,7 +32,7 @@
           "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzA4M184dTh3Lmh0bWw="
         }
       ],
-      "packImage": "assets/boosters/booster_front_1_free1.jpg",
+      "packImage": "assets/boosters/booster_front_1_free1---v3-lq.webp",
       "packColor": "#11ff00",
       "packTitle": "FREE BOOSTER",
       "titleX": 50.0,
@@ -41,9 +41,9 @@
       "titleColor": "#f4dfb2",
       "cardBack": "assets/boosters/cardback-1.webp",
       "created": "2026-12-08",
-      "updated": "2026-12-08 02:47"
+      "updated": "2026-12-08 03:24"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-08T01:47:38.342229+00:00"
+  "updated": "2026-12-08T02:24:14.226937+00:00"
 }
