@@ -31,43 +31,58 @@
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
 
-  /* v8.12 · MASCOTA DE LA HOME (solo versión horizontal)
-     Se configura en el IMPORTER (data/mascots.json). En cada inicio de la app se elige una
-     mascota activa al azar, distinta de la última mostrada. Fija, pegada al margen izquierdo
-     de la zona de contenido, a toda la altura y detrás de todos los elementos de la HOME. */
-  var MASCOT_DEFAULT={enabled:true,opacity:100,items:[{id:'mascota-01',name:'Mascota 01',image:'assets/mascots/mascota-01.webp',active:true}]};
-  var mascotMounted=false;
-  function pickMascot(cfg){
-    var list=((cfg&&cfg.items)||[]).filter(function(m){return m&&m.image&&m.active!==false});
-    if(!list.length)return null;
-    var last='';try{last=localStorage.getItem('ds_mascot_last')||''}catch(e){}
-    var pool=list.length>1?list.filter(function(m){return String(m.id||m.image)!==last}):list;
-    if(!pool.length)pool=list;
-    var m=pool[Math.floor(Math.random()*pool.length)];
-    try{localStorage.setItem('ds_mascot_last',String(m.id||m.image))}catch(e){}
-    return m;
+  /* v8.13 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
+     - HOME: una mascota al azar por cada inicio de la app (distinta de la del inicio anterior).
+     - STORE y DESBLOQUEAR STORY: otra mascota al azar cada vez que se entra (nunca la misma seguida).
+     - +INFO: siempre MASCOTA_00 (solo aparece ahí y no entra en el sorteo).
+     Solo en la página principal de cada sección: en sus subapartados no se muestra.
+     Fija, pegada al margen izquierdo de la zona de contenido, a toda la altura y detrás de todo. */
+  var MASCOT_DEFAULT={enabled:true,opacity:100,infoImage:'assets/mascots/mascota-00.webp',items:[{id:'mascota-01',name:'Mascota 01',image:'assets/mascots/mascota-01.webp',active:true}]};
+  var MASCOT_ROUTES={home:'home',store:'random',unlock:'random',information:'info'};
+  var mascotCfg=null,mascotWrap=null,mascotImg=null,mascotHome=null,mascotShown='',mascotRouteKey='',mascotToken=0;
+  function mascotPool(){return ((mascotCfg&&mascotCfg.items)||[]).filter(function(m){return m&&m.image&&m.active!==false})}
+  function mascotKey(m){return String(m.id||m.image)}
+  function pickMascot(avoid){
+    var list=mascotPool();if(!list.length)return null;
+    var pool=list.filter(function(m){return avoid.indexOf(mascotKey(m))<0});if(!pool.length)pool=list.filter(function(m){return mascotKey(m)!==avoid[0]});if(!pool.length)pool=list;
+    return pool[Math.floor(Math.random()*pool.length)];
+  }
+  function mascotFullHash(){return (location.hash||'#/home').replace(/^#\/?/,'').split('?')[0].replace(/\/+$/,'')}
+  function mascotTarget(){
+    var h=mascotFullHash()||'home',r=h.split('/')[0].toLowerCase(),kind=MASCOT_ROUTES[r];
+    if(!kind||h.indexOf('/')>=0)return null;             /* subapartado → sin mascota */
+    if(kind==='info'){var img=(mascotCfg&&mascotCfg.infoImage)||MASCOT_DEFAULT.infoImage;return img?{key:'info',image:img,route:r}:null}
+    if(kind==='home'){if(!mascotHome){var last='';try{last=localStorage.getItem('ds_mascot_last')||''}catch(e){}mascotHome=pickMascot([last]);if(mascotHome)try{localStorage.setItem('ds_mascot_last',mascotKey(mascotHome))}catch(e){}}return mascotHome?{key:mascotKey(mascotHome),image:mascotHome.image,route:r}:null}
+    var m=pickMascot([mascotShown,mascotHome?mascotKey(mascotHome):'']);return m?{key:mascotKey(m),image:m.image,route:r}:null;
+  }
+  function syncMascot(){
+    if(!mascotWrap)return;
+    var h=mascotFullHash()||'home';if(h===mascotRouteKey)return;mascotRouteKey=h;
+    var t=mascotTarget(),tok=++mascotToken;
+    root.classList.remove('ds-mascot-on');
+    if(!t){mascotWrap.removeAttribute('data-mascot-route');return}
+    var src=String(t.image).replace(/^\.?\//,'');
+    var show=function(){if(tok!==mascotToken)return;mascotShown=t.key;mascotWrap.setAttribute('data-mascot',t.key);mascotWrap.setAttribute('data-mascot-route',t.route);root.classList.add('ds-mascot-on','ds-mascot-ready')};
+    var swap=function(){if(tok!==mascotToken)return;if(mascotImg.getAttribute('src')===src&&mascotImg.complete&&mascotImg.naturalWidth){show();return}
+      var pre=new Image();pre.onload=function(){if(tok!==mascotToken)return;mascotImg.src=src;show()};pre.onerror=function(){};pre.src=src};
+    if(mascotImg.getAttribute('src')&&mascotImg.getAttribute('src')!==src)setTimeout(swap,260);else swap();
   }
   function mountMascot(cfg){
-    if(mascotMounted||!cfg||cfg.enabled===false)return;
+    mascotCfg=cfg;if(mascotWrap||cfg.enabled===false)return;
     var view=document.getElementById('view');if(!view||!view.parentNode)return;
-    var m=pickMascot(cfg);if(!m)return;
-    mascotMounted=true;
-    var wrap=document.createElement('div');wrap.id='dsMascot';wrap.className='ds-mascot';wrap.setAttribute('aria-hidden','true');
-    wrap.setAttribute('data-mascot',String(m.id||''));
-    var op=Number(cfg.opacity);if(op>=10&&op<=100)wrap.style.setProperty('--ds-mascot-op',String(op/100));
-    var img=new Image();img.alt='';img.decoding='async';img.draggable=false;
-    img.onload=function(){root.classList.add('ds-mascot-ready')};
-    img.src=String(m.image).replace(/^\.?\//,'');
-    wrap.appendChild(img);
-    view.parentNode.insertBefore(wrap,view);
+    mascotWrap=document.createElement('div');mascotWrap.id='dsMascot';mascotWrap.className='ds-mascot';mascotWrap.setAttribute('aria-hidden','true');
+    var op=Number(cfg.opacity);if(op>=10&&op<=100)mascotWrap.style.setProperty('--ds-mascot-op',String(op/100));
+    mascotImg=new Image();mascotImg.alt='';mascotImg.decoding='async';mascotImg.draggable=false;
+    mascotWrap.appendChild(mascotImg);view.parentNode.insertBefore(mascotWrap,view);
+    window.addEventListener('hashchange',syncMascot);syncMascot();
   }
   function loadMascot(){
-    var done=function(cfg){mountMascot(cfg&&typeof cfg==='object'?cfg:MASCOT_DEFAULT)};
+    var done=function(cfg){cfg=cfg&&typeof cfg==='object'?cfg:MASCOT_DEFAULT;if(!cfg.infoImage)cfg.infoImage=MASCOT_DEFAULT.infoImage;mountMascot(cfg)};
     try{fetch('data/mascots.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(done,function(){done(null)})}catch(e){done(null)}
   }
   function boot(){
     apply();
-    /* v8.12 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
+    /* v8.13 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
     var iv=document.getElementById('introVideo');if(iv&&iv.getAttribute('data-ds-intro-v')&&!isDesk()){iv.setAttribute('src',iv.getAttribute('data-ds-intro-v'));try{iv.load()}catch(e){}}
     loadMascot();
     var view=document.getElementById('view');

@@ -1,5 +1,5 @@
-const APP_VERSION = '8.12.0';
-// v8.12 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
+const APP_VERSION = '8.13.0';
+// v8.13 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
 const DEFAULT_APP_CONFIG={schema:1,publicUrl:'',spotifyPlaylistUrl:'https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW',creditLabel:'Vianda Visual 2026',contact:{enabled:true,provider:'appsscript',endpointUrl:'',token:'',title:'CONTACTO',intro:'¿Tienes alguna pregunta, sugerencia o problema con la App? Escríbenos y te responderemos lo antes posible.',subjects:['Consulta general','Problema técnico','Sugerencia','Colaboración','Otro'],successText:'Mensaje enviado. ¡Gracias por escribirnos!'}};
 let appConfig=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),storeData={schema:1,books:[],stores:[]};
 function normaliseAppConfig(raw){const d=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),r=raw&&typeof raw==='object'?raw:{};for(const k of ['publicUrl','spotifyPlaylistUrl','creditLabel'])if(typeof r[k]==='string')d[k]=r[k].trim();if(r.contact&&typeof r.contact==='object'){for(const k of ['provider','endpointUrl','token','title','intro','successText'])if(typeof r.contact[k]==='string')d.contact[k]=r.contact[k].trim();if(typeof r.contact.enabled==='boolean')d.contact.enabled=r.contact.enabled;if(Array.isArray(r.contact.subjects)){const s=r.contact.subjects.map(x=>String(x||'').trim()).filter(Boolean);if(s.length)d.contact.subjects=s}}return d}
@@ -13,6 +13,9 @@ const $=(s,r=document)=>{
 const view=$('#view');
 let indexData=null,currentStory=null,currentTab='read',installPrompt=null,resumeOnOpen=false,storyInitialOpen=false,lastReadingSaveAt=0,bookAssets={};
 let readingRestoreSession=null;
+/* v8.13 · REDES de +Info (data/socials.json, configurable en el IMPORTER) */
+const DEFAULT_SOCIALS={"schema":1,"title":"REDES","items":[{"id":"instagram","name":"Instagram","url":"https://www.instagram.com/disturbingstories.coleccion/","icon":"assets/socials/instagram.png","active":true},{"id":"threads","name":"Threads","url":"https://www.threads.com/@disturbingstories.coleccion","icon":"assets/socials/threads.png","active":true},{"id":"facebook","name":"Facebook","url":"https://www.facebook.com/disturbingstories.coleccion","icon":"assets/socials/facebook.png","active":true},{"id":"youtube","name":"YouTube","url":"https://www.youtube.com/@disturbingstories.coleccion","icon":"assets/socials/youtube.png","active":true},{"id":"tiktok","name":"TikTok","url":"https://www.tiktok.com/@disturbingzone","icon":"assets/socials/tiktok.png","active":true},{"id":"spotify","name":"Spotify · Disturbing Companion","url":"https://open.spotify.com/search/Disturbing%20Companion","icon":"assets/socials/spotify.png","active":true},{"id":"wattpad","name":"Wattpad","url":"https://www.wattpad.com/user/disturbingzone","icon":"assets/socials/wattpad.png","active":true},{"id":"blog","name":"Blog","url":"https://www.disturbingstories.com/blog","icon":"assets/socials/blog.png","active":true}]};
+let socialsData=DEFAULT_SOCIALS;
 let sagasData={schema:1,sagas:[]},timelineData={schema:1,orders:{}},extrasData={schema:1,extras:[]},playerCatalogData={schema:1,tracks:[]},homeData={schema:1,nextStoryDate:'',nextStoryTime:'12:00',portals:{micro:true,games:false}},homeHighlightsData={schema:1,items:[]},avatarsData={schema:1,avatars:[]},userConfigData={schema:1,achievements:[{id:'achievement1',number:1,name:'PRIMERA STORY',description:'Lee tu primera Story.',requirement:{type:'read_stories',count:1}}]},microsData={schema:1,items:[]},currentMicro=null,gamesData={schema:1,games:[]},currentGame=null,legalData=JSON.parse(JSON.stringify(DEFAULT_LEGAL_DATA));
 let lastRandomStoryId='',randomSpinTimer=0,randomSpinRunning=false,randomSpinCurrent=null,randomSpinPool=[],randomHasSpun=false,tutorialActive=null,introPlayed=false,suppressNewClearOnceId='';
 let mediaLocaleState={audio:'es',video:'es'},currentMediaPlaybackLocale={storyId:'',type:'',locale:'es'},homeCountdownTimer=0;
@@ -35,7 +38,7 @@ const newAcquiredKey='disturbing_new_acquired_v2';
 const firstOpenedKey='disturbing_first_opened_v2';
 const newBaselineKey='disturbing_new_baseline_v2';
 const newV21InitKey='disturbing_new_v21_init';
-// v8.12: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
+// v8.13: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
 const APP_BASE_URL=(()=>{try{return new URL('./',location.href).href}catch{return './'}})();
 const PLAYER_LOCAL_BASE=APP_BASE_URL+'assets/player/audio/';
 let playerTracks=[],playerIndex=0,playerShuffle=false,playerRepeatMode='off',playerActivated=false,playerManifestLoading=null,playerDurationLoading=null,playerWasPlayingBeforeMedia=false,playerArtworkTimer=0,playerArtworkTrack='',playerArtworkIndex=0,playerWaveRaf=0,playerWaveCtx=null,playerWaveAnalyser=null,playerWaveSource=null,playerWaveData=null,playerArtworkMotionRaf=0;
@@ -192,7 +195,7 @@ async function boot(){
     const r=await fetch('./data/stories.json',{cache:'no-store'});if(!r.ok)throw new Error(`stories.json: HTTP ${r.status}`);
     indexData=await r.json();indexData.stories=(indexData.stories||[]).sort((a,b)=>new Date(b.published)-new Date(a.published));
     try{const br=await fetch('./data/books.json',{cache:'no-store'});if(br.ok)bookAssets=(await br.json()).books||{}}catch{}
-    let rawAppConfig,rawStoreData;[sagasData,timelineData,extrasData,playerCatalogData,homeData,homeHighlightsData,avatarsData,userConfigData,microsData,gamesData,legalData,rawAppConfig,rawStoreData]=await Promise.all([
+    let rawAppConfig,rawStoreData;[sagasData,timelineData,extrasData,playerCatalogData,homeData,homeHighlightsData,avatarsData,userConfigData,microsData,gamesData,legalData,rawAppConfig,rawStoreData,rawSocialsData]=await Promise.all([
       loadOptionalJson('./data/sagas.json',{schema:1,sagas:[]}),
       loadOptionalJson('./data/timeline.json',{schema:1,orders:{}}),
       loadOptionalJson('./data/extras.json',{schema:1,extras:[]}),
@@ -205,8 +208,10 @@ async function boot(){
       loadOptionalJson('./data/games.json',{schema:1,games:[],heroImage:'',heroVersion:'',heroText:'Algunos están diseñados especialmente para ordenador; consulta la compatibilidad antes de jugar.',heroHtml:''}),
       loadOptionalJson('./data/legal.json',DEFAULT_LEGAL_DATA),
       loadOptionalJson('./data/config.json',DEFAULT_APP_CONFIG),
-      loadOptionalJson('./data/store.json',{schema:1,books:[],stores:[]})
+      loadOptionalJson('./data/store.json',{schema:1,books:[],stores:[]}),
+      loadOptionalJson('./data/socials.json',DEFAULT_SOCIALS)
     ]);
+    socialsData=rawSocialsData&&typeof rawSocialsData==='object'&&Array.isArray(rawSocialsData.items)?rawSocialsData:DEFAULT_SOCIALS;
     storeData=rawStoreData&&typeof rawStoreData==='object'?rawStoreData:{schema:1,books:[],stores:[]};
     appConfig=normaliseAppConfig(rawAppConfig);applyAppConfigToShell();
     legalData=normaliseLegalData(legalData);
@@ -443,7 +448,7 @@ function updateHomeNextStoryCountdown(){
   el.innerHTML=`<span><b>${String(days).padStart(2,'0')}</b><small>DÍAS</small></span><i>:</i><span><b>${String(hours).padStart(2,'0')}</b><small>HORAS</small></span><i>:</i><span><b>${String(minutes).padStart(2,'0')}</b><small>MIN</small></span><i>:</i><span><b>${String(seconds).padStart(2,'0')}</b><small>SEG</small></span>`
 }
 function startHomeNextStoryCountdown(){clearInterval(homeCountdownTimer);homeCountdownTimer=0;updateHomeNextStoryCountdown();if(nextStoryTargetDate())homeCountdownTimer=setInterval(updateHomeNextStoryCountdown,1000)}
-function setupHomeNextStoryReveal(){/* v8.12 · misma entrada que TU PROGRESO */const box=$('.home-next-story');if(!box)return;box.classList.remove('home-next-story-visible','home-next-story-steady','hnx-in');box.classList.add('hnx-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('hnx-in')))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('hnx-in');return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
+function setupHomeNextStoryReveal(){/* v8.13 · misma entrada que TU PROGRESO */const box=$('.home-next-story');if(!box)return;box.classList.remove('home-next-story-visible','home-next-story-steady','hnx-in');box.classList.add('hnx-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('hnx-in')))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('hnx-in');return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 function setupHomeProgressReveal(){const box=$('.home-progress');if(!box)return;const fill=box.querySelector('.collection-progress>span'),target=fill?.style.width||'0%';if(fill){fill.dataset.targetWidth=target;fill.style.width='0%';fill.style.transform='none'}box.classList.add('home-progress-reveal-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>{box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=fill.dataset.targetWidth||target}))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=target;return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 
 function homeHighlightStatus(item,now=Date.now()){
@@ -488,7 +493,7 @@ function homePreviousStoryCard(s){
 }
 function renderHome(){
   currentStory=null;
-  // v8.12: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
+  // v8.13: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
   const pinnedId=String(homeData?.featuredStoryId||'').trim(),latest=(pinnedId&&indexData.stories.find(s=>String(s.id)===pinnedId))||indexData.stories[0],latestIsPinned=!!latest&&latest!==indexData.stories[0];
   if(!latest){view.innerHTML='<div class="empty">Todavía no hay Stories publicadas.</div>';return}
   const reading=latestInProgress(),readCount=publishedReadCount(),total=indexData.stories.length,global=total?readCount/total:0;
@@ -586,10 +591,10 @@ function renderMyStories(){
   const badgeBtn=$('#enableAppBadge');if(badgeBtn)badgeBtn.onclick=requestBadgePermission;
   const externalJump=sessionStorage.getItem('disturbing_my_jump_v26');if(externalJump){sessionStorage.removeItem('disturbing_my_jump_v26');draw(externalJump);scrollResultsToHeader()}else draw('unread');bindBrokenImages();
 }
-/* v8.12 · MIS STORIES · filtro activo: «serpiente de luz» que recorre el contorno en bucle (con parpadeo de opacidad) */
+/* v8.13 · MIS STORIES · filtro activo: «serpiente de luz» que recorre el contorno en bucle (con parpadeo de opacidad) */
 let myFilterSnakeBound=false;
 function myFilterSnakeSync(){
-  /* v8.12 · el trazo se dibuja con las medidas reales del propio SVG (antes usaba las del botón, borde incluido,
+  /* v8.13 · el trazo se dibuja con las medidas reales del propio SVG (antes usaba las del botón, borde incluido,
      y el SVG se encogía ~6% en horizontal: la serpiente no llegaba a los laterales) */
   $$('.my-filter').forEach(b=>{
     let svg=b.querySelector('.my-filter-snake');
@@ -677,7 +682,7 @@ async function ensurePlayerManifest(){
     if(managed){
       playerTracks=saved.filter(x=>x&&/\.mp3$/i.test(String(x.file||''))).map(cfg=>{const file=String(cfg.file||'').trim(),encoded=file.split('/').map(encodeURIComponent).join('/');return{file,name:String(cfg.name||trackNameFromFile(file)),src:PLAYER_LOCAL_BASE+encoded,images:Array.isArray(cfg.images)?cfg.images.map(String).map(x=>x.trim()).filter(Boolean):[]}});
     }else{
-      // v8.12: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
+      // v8.13: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
       playerTracks=[];
     }
     const st=playerState();playerIndex=Math.min(Math.max(0,Number(st.index)||0),Math.max(0,playerTracks.length-1));playerShuffle=!!st.shuffle;playerRepeatMode=['off','one','all'].includes(st.repeatMode)?st.repeatMode:'off';playerActivated=false;return playerTracks;
@@ -1118,7 +1123,7 @@ async function scanQrPhoto(file,prefill='',inputId='qrFile',sourceKind='album'){
 }
 async function stopQrScanner(){return}
 async function tryUnlock(raw,prefill=''){const parsedId=storyIdFromPrivateUrl(raw),id=prefill||parsedId;if(!id){unlockStatus('El QR no corresponde a una Story reconocible.');return}if(prefill&&parsedId&&prefill!==parsedId){unlockStatus(`Ese QR pertenece a la Story ${parsedId}, no a la ${prefill}.`);return}const meta=indexData.stories.find(s=>s.id===id);if(!meta||meta.access!=='exclusive'){unlockStatus('Ese QR no corresponde a una Story exclusiva disponible en la app.');return}const secret=normalizeUnlockSecret(raw,id);if(!secret){unlockStatus('El QR no tiene el formato esperado.');return}unlockStatus('Validando acceso…');try{const data=await loadStoryData(meta,secret);if(data.id!==id)throw new Error('El QR no corresponde a esta Story');const m=secretMap();m[id]=secret;store.set(unlockSecretsKey,m);markStoryAcquired(id,true);updateAppBadge();suppressNewClearOnceId=id;unlockStatus('');
-  /* v8.12 · fuera de «Desbloquear Story», la Story ya desbloqueada se abre DETRÁS del mensaje de enhorabuena (antes se quedaba la pantalla bloqueada) */
+  /* v8.13 · fuera de «Desbloquear Story», la Story ya desbloqueada se abre DETRÁS del mensaje de enhorabuena (antes se quedaba la pantalla bloqueada) */
   const target=`#/story/${encodeURIComponent(id)}`,inUnlockSection=routeName()==='unlock';
   if(!inUnlockSection){if(currentHash()===target)routeFromHash();else navigateHash(target)}
   await showUnlockReward(id);if(inUnlockSection)navigateHash(target)}catch{unlockStatus('QR no válido para esta Story.')}}
@@ -1206,17 +1211,58 @@ function prepareTypewriter(el){
   if(early){el.dataset.typeEarly='1';return}
   const delay=box?.classList.contains('progress-dashboard')?620:(box?820+Number(box.dataset.hudDelay||0):(el.closest('.hero')?250:90));runTypewriter(el,delay);
 }
-/* v8.12 · SONIDO AL DESBLOQUEAR CON QR: efecto REWARDOPEN_01 + una de las 10 voces (al azar, sin repetir hasta agotarlas) */
+/* v8.13 · SONIDO AL DESBLOQUEAR CON QR: efecto REWARDOPEN_01 + una de las 10 voces (al azar, sin repetir hasta agotarlas) */
 const REWARD_AUDIO_DIR='assets/audio/reward/',REWARD_SFX='REWARDOPEN_01b.mp3',REWARD_VOICE_COUNT=10;
 function rewardNextVoice(){let bag=[];try{bag=JSON.parse(localStorage.getItem('ds_reward_voice_bag')||'[]')}catch(e){}let last=0;try{last=Number(localStorage.getItem('ds_reward_voice_last'))||0}catch(e){}
   bag=Array.isArray(bag)?bag.filter(n=>Number.isInteger(n)&&n>=1&&n<=REWARD_VOICE_COUNT):[];
   if(!bag.length){bag=Array.from({length:REWARD_VOICE_COUNT},(_,i)=>i+1);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}if(bag.length>1&&bag[0]===last)bag.push(bag.shift())}
   const n=bag.shift();try{localStorage.setItem('ds_reward_voice_bag',JSON.stringify(bag));localStorage.setItem('ds_reward_voice_last',String(n))}catch(e){}return n}
-function rewardAudioPrepare(){try{if(typeof uiSoundsEnabled==='function'&&!uiSoundsEnabled())return {voice:0,play(){}};const n=rewardNextVoice(),sfx=new Audio(REWARD_AUDIO_DIR+REWARD_SFX),voice=new Audio(`${REWARD_AUDIO_DIR}REWARDVOICE_${String(n).padStart(2,'0')}.mp3`);sfx.preload='auto';voice.preload='auto';sfx.volume=.72;voice.volume=1;try{sfx.load();voice.load()}catch(e){}
-  return {voice:n,play(){for(const a of [sfx,voice]){try{a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}}}}catch(e){return {voice:0,play(){}}}}
-/* v8.12 · REWARDOPEN_02: suena al conseguir un LOGRO nuevo o al terminar de leer todas las Stories de un libro */
+/* v8.13 · MOTOR DE AUDIO DE RECOMPENSAS (pensado para móvil)
+   En iOS/Android un sonido que no nace directamente de un toque se bloquea (el desbloqueo con QR
+   termina tras volver de la cámara y descifrar la Story). Solución: con el primer toque del usuario
+   se activa un AudioContext (Web Audio) y se precargan los sonidos; además se «desbloquean» tres
+   elementos <audio> de reserva. Al llegar la recompensa se reproduce por Web Audio (mezcla las dos
+   pistas a la vez) y, si el contexto no estuviera activo, por los <audio> ya desbloqueados. */
+const rewardAudio={ctx:null,bufs:new Map(),pending:new Map(),els:{},primed:false,silentDone:false};
+function rewardCtx(){if(rewardAudio.ctx)return rewardAudio.ctx;const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;try{rewardAudio.ctx=new C()}catch{rewardAudio.ctx=null}return rewardAudio.ctx}
+function rewardBuffer(url){
+  if(rewardAudio.bufs.has(url))return Promise.resolve(rewardAudio.bufs.get(url));if(rewardAudio.pending.has(url))return rewardAudio.pending.get(url);
+  const ctx=rewardCtx();if(!ctx)return Promise.resolve(null);
+  const p=fetch(url).then(r=>r.ok?r.arrayBuffer():null).then(ab=>ab?new Promise(res=>{let done=false;const ok=b=>{if(!done){done=true;res(b||null)}};try{const q=ctx.decodeAudioData(ab,ok,()=>ok(null));if(q&&q.then)q.then(ok,()=>ok(null))}catch{ok(null)}}):null).catch(()=>null).then(b=>{rewardAudio.pending.delete(url);if(b)rewardAudio.bufs.set(url,b);return b});
+  rewardAudio.pending.set(url,p);return p;
+}
+function rewardAudioUnlock(){
+  const ctx=rewardCtx();
+  if(ctx){if(ctx.state!=='running'){try{const p=ctx.resume();if(p&&p.catch)p.catch(()=>{})}catch{}}
+    if(!rewardAudio.silentDone){try{const b=ctx.createBuffer(1,1,22050),s=ctx.createBufferSource();s.buffer=b;s.connect(ctx.destination);s.start(0);rewardAudio.silentDone=true}catch{}}}
+  if(rewardAudio.primed)return;rewardAudio.primed=true;
+  for(const [k,file] of [['sfx',REWARD_SFX],['voice','REWARDVOICE_01.mp3'],['sfx2','REWARDOPEN_02.mp3']]){
+    const a=new Audio();a.preload='auto';a.src=REWARD_AUDIO_DIR+file;a.muted=true;rewardAudio.els[k]=a;
+    try{const p=a.play();if(p&&p.then)p.then(()=>{try{a.pause();a.currentTime=0}catch{}a.muted=false},()=>{a.muted=false});else{a.pause();a.muted=false}}catch{a.muted=false}
+  }
+  rewardBuffer(REWARD_AUDIO_DIR+REWARD_SFX);rewardBuffer(REWARD_AUDIO_DIR+'REWARDOPEN_02.mp3');
+}
+['pointerdown','touchend','click','keydown'].forEach(t=>addEventListener(t,rewardAudioUnlock,{capture:true,passive:true}));
+async function rewardPlay(file,vol,key){
+  if(typeof uiSoundsEnabled==='function'&&!uiSoundsEnabled())return;
+  const url=REWARD_AUDIO_DIR+file,ctx=rewardCtx();
+  if(ctx){
+    if(ctx.state!=='running'){try{await Promise.race([ctx.resume(),new Promise(r=>setTimeout(r,300))])}catch{}}
+    if(ctx.state==='running'){const b=await Promise.race([rewardBuffer(url),new Promise(r=>setTimeout(()=>r(null),1800))]);
+      if(b){try{const s=ctx.createBufferSource(),g=ctx.createGain();g.gain.value=vol;s.buffer=b;s.connect(g);g.connect(ctx.destination);s.start(0);return}catch{}}}
+  }
+  let a=rewardAudio.els[key];if(!a){a=new Audio();rewardAudio.els[key]=a}
+  try{if(!String(a.src).endsWith('/'+file))a.src=url;a.muted=false;a.volume=vol;try{a.currentTime=0}catch{}const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch{}
+}
+function rewardAudioPrepare(){
+  if(typeof uiSoundsEnabled==='function'&&!uiSoundsEnabled())return {voice:0,play(){}};
+  const n=rewardNextVoice(),voice=`REWARDVOICE_${String(n).padStart(2,'0')}.mp3`;
+  rewardBuffer(REWARD_AUDIO_DIR+REWARD_SFX);rewardBuffer(REWARD_AUDIO_DIR+voice);
+  const ve=rewardAudio.els.voice;if(ve){try{ve.src=REWARD_AUDIO_DIR+voice;ve.load()}catch{}}
+  return {voice:n,play(){rewardPlay(REWARD_SFX,.72,'sfx');rewardPlay(voice,1,'voice')}};
+}
 let rewardSfx2At=0;
-function playRewardSfx2(){if(typeof uiSoundsEnabled==='function'&&!uiSoundsEnabled())return;const now=Date.now();if(now-rewardSfx2At<1800)return;rewardSfx2At=now;try{const a=new Audio(REWARD_AUDIO_DIR+'REWARDOPEN_02.mp3');a.volume=.9;const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{})}catch(e){}}
+function playRewardSfx2(){if(typeof uiSoundsEnabled==='function'&&!uiSoundsEnabled())return;const now=Date.now();if(now-rewardSfx2At<1800)return;rewardSfx2At=now;rewardPlay('REWARDOPEN_02.mp3',.9,'sfx2')}
 function checkBookJustCompleted(id){try{const st=(indexData?.stories||[]).find(x=>String(x.id)===String(id)),book=normalizeBookId(st?.book);if(!book)return;const rows=achievementBookStories(book),now=rows.filter(x=>isRead(String(x.id))).length,before=rows.filter(x=>String(x.id)!==String(id)&&isRead(String(x.id))).length;if(now>=15&&before<15)playRewardSfx2()}catch(e){}}
 async function showUnlockReward(id){
   document.querySelector('.unlock-reward')?.remove();
@@ -1281,7 +1327,7 @@ function renderTimeline(desc=false){
   $$('[data-era-toggle]').forEach(btn=>btn.onclick=()=>{const block=btn.closest('[data-era-block]'),body=block?.querySelector('.timeline-era-body'),open=btn.getAttribute('aria-expanded')==='true';btn.setAttribute('aria-expanded',String(!open));btn.querySelector('b').textContent=open?'+':'−';body?.classList.toggle('collapsed',open)});
   bindTimelineReveal();bindTimelineStoryCards();bindBrokenImages();bindTimelineHorizontal();
 }
-/* v8.12 · TIMELINE HORIZONTAL (solo versión horizontal): rueda del ratón → desplazamiento lateral, arrastre y flechas */
+/* v8.13 · TIMELINE HORIZONTAL (solo versión horizontal): rueda del ratón → desplazamiento lateral, arrastre y flechas */
 function timelineDeskLayout(){return document.documentElement.classList.contains('ds-desk')}
 let tlDrag=null,tlGlobalBound=false;
 function bindTimelineHorizontal(){
@@ -1761,7 +1807,7 @@ function clearTutorialLockBridge(){tutorialLockBridge?.remove();tutorialLockBrid
 function createTutorialLockBridge(){clearTutorialLockBridge();const source=document.querySelector('#tutorialOverlay .tutorial-lock-stage');if(!source)return false;const r=source.getBoundingClientRect(),bridge=document.createElement('div');bridge.className='tutorial-lock-bridge-v64';bridge.innerHTML=lockSvg(false);Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});document.body.append(bridge);tutorialLockBridge=bridge;return true}
 function landTutorialLockBridge(){const bridge=tutorialLockBridge,target=$('#tutorialOverlay .tutorial-lock-stage');if(!bridge||!target)return;target.classList.add('is-bridge-target');requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!tutorialLockBridge||!target.isConnected)return;const r=target.getBoundingClientRect();bridge.classList.add('is-moving');Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});tutorialLater(()=>{if(target.isConnected){target.classList.remove('is-bridge-target');target.classList.add('is-bridged')}clearTutorialLockBridge()},360)}))}
 function positionTutorialComposition(cfg){const tk=$('.tutorial-tk-stage-v61'),bubble=$('.tutorial-bubble-v61'),lock=$('.tutorial-lock-stage');if(!tk||!bubble)return;const gap=12,edge=12;if(cfg.composition==='center-tk-text'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),rawOffset=innerWidth<=600?cfg.centerOffsetY?.mobile:cfg.centerOffsetY?.desktop,offset=Number(rawOffset)||0;tutorialSetBox(tk,(innerWidth-tr.width)/2,(innerHeight-tr.height)/2+offset);const fresh=tk.getBoundingClientRect();tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),fresh.bottom+gap);return}if(cfg.composition==='target-side'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),side=$('#drawer')?.getBoundingClientRect(),left=Math.max(rr.right,side?.right||0)+(Number(cfg.targetGap)||48),total=tr.height+gap+br.height,top=tutorialClamp(rr.top+rr.height/2-total/2,edge,Math.max(edge,innerHeight-total-edge));tutorialSetBox(tk,left,top);tutorialSetBox(bubble,left,top+tr.height+gap);return}if(cfg.composition==='target-stack'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),desiredBottom=rr.top-(Number(cfg.targetGap)||16),bTop=desiredBottom-br.height,tTop=bTop-gap-tr.height,groupShift=tTop<edge?edge-tTop:0;tutorialSetBox(tk,tutorialClamp((innerWidth-tr.width)/2,edge,innerWidth-tr.width-edge),tTop+groupShift);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),bTop+groupShift);return}if(cfg.composition==='center-stack-lock'&&lock){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),lr=lock.getBoundingClientRect(),total=lr.height+gap+tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(lock,(innerWidth-lr.width)/2,top);tutorialSetBox(tk,(innerWidth-tr.width)/2,top+lr.height+gap);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+lr.height+gap+tr.height+gap);return}if(cfg.composition==='center-tk-text-final'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),total=tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(tk,(innerWidth-tr.width)/2,top);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+tr.height+gap)}}
-/* v8.12 · versión horizontal: un paso puede llevar su propia colocación (cfg.desk), p.ej. señalar el menú lateral */
+/* v8.13 · versión horizontal: un paso puede llevar su propia colocación (cfg.desk), p.ej. señalar el menú lateral */
 function tutorialLayoutCfg(cfg){return cfg&&cfg.desk&&document.documentElement.classList.contains('ds-desk')?{...cfg,...cfg.desk}:cfg}
 function placeTutorialElements(cfg,{activateFocus=false}={}){cfg=tutorialLayoutCfg(cfg);applyTutorialPlacement($('.tutorial-tk-stage-v61'),cfg.tkPlacement);applyTutorialPlacement($('.tutorial-bubble-v61'),cfg.bubblePlacement);positionTutorialLock(cfg);const focusSelector=cfg.focusTarget||cfg.target,liftSelector=cfg.liftTargetSelector||cfg.target,focusReady=!cfg.focusDelay||activateFocus;positionTutorialFocus(focusSelector,cfg.focusStrong&&focusReady,focusReady);positionTutorialTargetClone(liftSelector,cfg.liftTarget,focusReady);requestAnimationFrame(()=>positionTutorialComposition(cfg))}
 function destroyTutorialOverlay({keepScroll=false}={}){clearTutorialTimers();stopTutorialVoice();document.querySelector('#tutorialOverlay')?.remove();if(tutorialResizeHandler){removeEventListener('resize',tutorialResizeHandler);tutorialResizeHandler=null}if(tutorialGuidedScrollHandler){removeEventListener('scroll',tutorialGuidedScrollHandler);tutorialGuidedScrollHandler=null}if(!keepScroll)stopTutorialStoryScroll()}
@@ -1938,7 +1984,12 @@ async function toggleGameFullscreen(){const shell=$('#gamePlayShell');if(!shell)
 async function leaveGamePlayer(id){if(document.fullscreenElement){try{await document.exitFullscreen()}catch{}}go(`game/${encodeURIComponent(id)}`)}
 function renderGamePlayer(id){currentStory=null;currentMicro=null;const g=gameById(id);currentGame=g;if(!g||g.published===false){view.innerHTML='<div class="empty">Game no encontrado.</div>';return}if(!/^https?:\/\//i.test(String(g.url||''))){view.innerHTML='<div class="empty">Este Game no tiene una URL válida configurada.</div>';return}pauseAppAudioForGame();const title=escapeHtml(g.title||g.id);view.innerHTML=`<section id="gamePlayShell" class="game-play-shell ${g.orientation==='landscape'?'prefers-landscape':g.orientation==='portrait'?'prefers-portrait':''}"><div class="game-play-toolbar"><button id="gameExitBtn" type="button">× SALIR</button><strong>${title}</strong>${g.fullscreen!==false?'<button id="gameFullscreenBtn" type="button">⛶ PANTALLA COMPLETA</button>':'<span></span>'}</div><div class="game-frame-wrap"><div id="gameFrameLoading" class="game-frame-loading">CARGANDO GAME…</div><iframe id="gameFrame" src="${escAttr(g.url)}" title="${escAttr(g.title||'Game')}" sandbox="${escAttr(gameSandboxTokens(g.url))}" allow="autoplay; gamepad" referrerpolicy="no-referrer"></iframe></div><div class="game-play-hint">${escapeHtml(gameCompatibilityLabel(g.compatibility))} · ${escapeHtml(gameOrientationLabel(g.orientation))}</div></section>`;$('#gameExitBtn').onclick=()=>leaveGamePlayer(g.id);const fs=$('#gameFullscreenBtn');if(fs)fs.onclick=toggleGameFullscreen;const frame=$('#gameFrame');if(frame)frame.addEventListener('load',()=>$('#gameFrameLoading')?.classList.add('hidden'),{once:true});document.removeEventListener('fullscreenchange',updateGameFullscreenButton);document.addEventListener('fullscreenchange',updateGameFullscreenButton);updateGameFullscreenButton()}
 function infoParagraphs(text){return String(text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).map(x=>`<p>${escapeHtml(x).replace(/\n/g,'<br>')}</p>`).join('')}
-function renderInformation(){currentStory=null;currentMicro=null;currentGame=null;const d=legalData||{},title=d.informationTitle||'INFORMACIÓN',intro=d.informationIntro||'';view.innerHTML=`<section class="section information-section"><div class="information-head"><div class="eyebrow">${escapeHtml(d.informationEyebrow||'DISTURBING STORIES APP')}</div><h1>${escapeHtml(title)}</h1>${intro?`<p>${escapeHtml(intro)}</p>`:''}</div><div class="information-portals"><button type="button" data-info-route="faq" class="information-portal faq"><span class="information-portal-icon">?</span><span><strong>${escapeHtml(d.faq?.title||'FAQ')}</strong><small>${escapeHtml(d.faq?.subtitle||'PREGUNTAS FRECUENTES')}</small></span><b>›</b></button><button type="button" data-info-route="age-rating" class="information-portal age"><span class="information-age-badge">${escapeHtml(d.age?.badge||'+13')}</span><span><strong>${escapeHtml(d.age?.title||'+13')}</strong><small>${escapeHtml(d.age?.subtitle||'CONTENIDO Y EDAD RECOMENDADA')}</small></span><b>›</b></button><button type="button" data-info-route="legal" class="information-portal legal"><span class="information-portal-icon">§</span><span><strong>${escapeHtml(d.legal?.title||'LEGAL')}</strong><small>${escapeHtml(d.legal?.subtitle||'PRIVACIDAD Y CONDICIONES')}</small></span><b>›</b></button>${appConfig?.contact?.enabled!==false?`<button type="button" data-info-route="contact" class="information-portal contact"><span class="information-portal-icon">✉</span><span><strong>${escapeHtml(appConfig.contact.title||'CONTACTO')}</strong><small>ESCRÍBENOS</small></span><b>›</b></button>`:''}</div></section>`;$$('[data-info-route]').forEach(b=>b.onclick=()=>go(b.dataset.infoRoute))}
+function renderInformation(){currentStory=null;currentMicro=null;currentGame=null;const d=legalData||{},title=d.informationTitle||'INFORMACIÓN',intro=d.informationIntro||'';view.innerHTML=`<section class="section information-section">${infoSocialsHtml()}<div class="information-head"><h1>${escapeHtml(title)}</h1>${intro?`<p>${escapeHtml(intro)}</p>`:''}</div><div class="information-portals"><button type="button" data-info-route="faq" class="information-portal faq"><span class="information-portal-icon">?</span><span><strong>${escapeHtml(d.faq?.title||'FAQ')}</strong><small>${escapeHtml(d.faq?.subtitle||'PREGUNTAS FRECUENTES')}</small></span><b>›</b></button><button type="button" data-info-route="age-rating" class="information-portal age"><span class="information-age-badge">${escapeHtml(d.age?.badge||'+13')}</span><span><strong>${escapeHtml(d.age?.title||'+13')}</strong><small>${escapeHtml(d.age?.subtitle||'CONTENIDO Y EDAD RECOMENDADA')}</small></span><b>›</b></button><button type="button" data-info-route="legal" class="information-portal legal"><span class="information-portal-icon">§</span><span><strong>${escapeHtml(d.legal?.title||'LEGAL')}</strong><small>${escapeHtml(d.legal?.subtitle||'PRIVACIDAD Y CONDICIONES')}</small></span><b>›</b></button>${appConfig?.contact?.enabled!==false?`<button type="button" data-info-route="contact" class="information-portal contact"><span class="information-portal-icon">✉</span><span><strong>${escapeHtml(appConfig.contact.title||'CONTACTO')}</strong><small>ESCRÍBENOS</small></span><b>›</b></button>`:''}</div></section>`;$$('[data-info-route]').forEach(b=>b.onclick=()=>go(b.dataset.infoRoute))}
+function infoSocialsHtml(){
+  const list=(socialsData?.items||[]).filter(x=>x&&x.active!==false&&/^(https?:|mailto:)/i.test(String(x.url||'')));if(!list.length)return'';
+  const ico=x=>x.icon?`<img src="${escapeHtml(gameAssetUrl(x.icon))}" alt="" loading="lazy" decoding="async">`:`<span class="info-social-fallback">${escapeHtml(String(x.name||'?').trim().charAt(0).toUpperCase())}</span>`;
+  return `<div class="info-socials"><div class="information-head info-socials-head"><h1>${escapeHtml(socialsData.title||'REDES')}</h1></div><div class="info-socials-grid" style="--info-socials:${Math.min(list.length,12)}">${list.map(x=>`<a class="info-social" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(x.name||'')}" title="${escapeHtml(x.name||'')}">${ico(x)}</a>`).join('')}</div></div><hr class="store-divider info-divider" aria-hidden="true">`;
+}
 function applyAppConfigToShell(){const a=document.querySelector('#drawer .drawer-note a');if(a){a.textContent=appConfig.creditLabel||'Vianda Visual 2026';a.setAttribute('href','#/contact');a.removeAttribute('target');a.onclick=()=>{try{closeDrawer()}catch{}}}}
 let contactLastSentAt=0;
 function renderContact(){
@@ -1973,7 +2024,7 @@ function renderContact(){
     finally{btn.disabled=false}}
 }
 function registeredUserLabelForContact(){try{if(!registeredUser)return 'No Registrado';const n=registeredDisplayName()||String(registeredUser?.user_metadata?.display_name||'').trim();return n?n.slice(0,60):'Registrado (sin nombre)'}catch{return 'No Registrado'}}
-// v8.12 · STORE (solo desde el menú lateral)
+// v8.13 · STORE (solo desde el menú lateral)
 function storeImg(src){src=String(src||'').trim();return src?escAttr(src):''}
 function storeMapsUrl(s){if(/^https?:\/\//i.test(String(s.mapsUrl||'')))return s.mapsUrl;const q=[s.name,s.address,s.city,s.region].filter(Boolean).join(', ');return q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:''}
 function renderStore(){
@@ -1989,9 +2040,9 @@ function renderStore(){
   ${stores.length?`<div class="store-points">${stores.map(point).join('')}</div>`:'<div class="empty">Próximamente.</div>'}
   </section>`;
 }
-// v8.12 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
+// v8.13 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
 // Sin tamaño guardado se mantiene el comportamiento de siempre (16:9; 9:16 en las pestañas TEASER).
-// v8.12 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
+// v8.13 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
 function storyEmbedSizeOne(ratio,wv,hv){
   const r=String(ratio||'').trim();let w=0,h=0,max='100%';
   if(r==='16:9'){w=16;h=9}else if(r==='9:16'){w=9;h=16;max='320px'}else if(r==='1:1'){w=h=1;max='560px'}
@@ -2177,5 +2228,5 @@ function startIntroMedia(layer,video,resolve){
   const p=video.play();if(p&&typeof p.catch==='function')p.catch(()=>done(false))
 }
 bindGlobalStormMediaStop();
-async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.12.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
+async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.13.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
 boot();
