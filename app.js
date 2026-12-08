@@ -1,5 +1,5 @@
-const APP_VERSION = '8.14.0';
-// v8.14 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
+const APP_VERSION = '8.15.0';
+// v8.15 · CONFIGURACIÓN GENERAL (data/config.json, editable desde el IMPORTER)
 const DEFAULT_APP_CONFIG={schema:1,publicUrl:'',spotifyPlaylistUrl:'https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW',creditLabel:'Vianda Visual 2026',contact:{enabled:true,provider:'appsscript',endpointUrl:'',token:'',title:'CONTACTO',intro:'¿Tienes alguna pregunta, sugerencia o problema con la App? Escríbenos y te responderemos lo antes posible.',subjects:['Consulta general','Problema técnico','Sugerencia','Colaboración','Otro'],successText:'Mensaje enviado. ¡Gracias por escribirnos!'}};
 let appConfig=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),storeData={schema:1,books:[],stores:[]};
 function normaliseAppConfig(raw){const d=JSON.parse(JSON.stringify(DEFAULT_APP_CONFIG)),r=raw&&typeof raw==='object'?raw:{};for(const k of ['publicUrl','spotifyPlaylistUrl','creditLabel'])if(typeof r[k]==='string')d[k]=r[k].trim();if(r.contact&&typeof r.contact==='object'){for(const k of ['provider','endpointUrl','token','title','intro','successText'])if(typeof r.contact[k]==='string')d.contact[k]=r.contact[k].trim();if(typeof r.contact.enabled==='boolean')d.contact.enabled=r.contact.enabled;if(Array.isArray(r.contact.subjects)){const s=r.contact.subjects.map(x=>String(x||'').trim()).filter(Boolean);if(s.length)d.contact.subjects=s}}return d}
@@ -13,7 +13,7 @@ const $=(s,r=document)=>{
 const view=$('#view');
 let indexData=null,currentStory=null,currentTab='read',installPrompt=null,resumeOnOpen=false,storyInitialOpen=false,lastReadingSaveAt=0,bookAssets={};
 let readingRestoreSession=null;
-/* v8.14 · REDES de +Info (data/socials.json, configurable en el IMPORTER) */
+/* v8.15 · REDES de +Info (data/socials.json, configurable en el IMPORTER) */
 const DEFAULT_SOCIALS={"schema":1,"title":"REDES","items":[{"id":"instagram","name":"Instagram","url":"https://www.instagram.com/disturbingstories.coleccion/","icon":"assets/socials/instagram.png","active":true},{"id":"threads","name":"Threads","url":"https://www.threads.com/@disturbingstories.coleccion","icon":"assets/socials/threads.png","active":true},{"id":"facebook","name":"Facebook","url":"https://www.facebook.com/disturbingstories.coleccion","icon":"assets/socials/facebook.png","active":true},{"id":"youtube","name":"YouTube","url":"https://www.youtube.com/@disturbingstories.coleccion","icon":"assets/socials/youtube.png","active":true},{"id":"tiktok","name":"TikTok","url":"https://www.tiktok.com/@disturbingzone","icon":"assets/socials/tiktok.png","active":true},{"id":"spotify","name":"Spotify · Disturbing Companion","url":"https://open.spotify.com/search/Disturbing%20Companion","icon":"assets/socials/spotify.png","active":true},{"id":"wattpad","name":"Wattpad","url":"https://www.wattpad.com/user/disturbingzone","icon":"assets/socials/wattpad.png","active":true},{"id":"blog","name":"Blog","url":"https://www.disturbingstories.com/blog","icon":"assets/socials/blog.png","active":true}]};
 let socialsData=DEFAULT_SOCIALS;
 let sagasData={schema:1,sagas:[]},timelineData={schema:1,orders:{}},extrasData={schema:1,extras:[]},playerCatalogData={schema:1,tracks:[]},homeData={schema:1,nextStoryDate:'',nextStoryTime:'12:00',portals:{micro:true,games:false}},homeHighlightsData={schema:1,items:[]},avatarsData={schema:1,avatars:[]},userConfigData={schema:1,achievements:[{id:'achievement1',number:1,name:'PRIMERA STORY',description:'Lee tu primera Story.',requirement:{type:'read_stories',count:1}}]},microsData={schema:1,items:[]},currentMicro=null,gamesData={schema:1,games:[]},currentGame=null,legalData=JSON.parse(JSON.stringify(DEFAULT_LEGAL_DATA));
@@ -38,7 +38,7 @@ const newAcquiredKey='disturbing_new_acquired_v2';
 const firstOpenedKey='disturbing_first_opened_v2';
 const newBaselineKey='disturbing_new_baseline_v2';
 const newV21InitKey='disturbing_new_v21_init';
-// v8.14: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
+// v8.15: todo se resuelve respecto a donde esté publicada la app (repo nuevo, dominio propio…).
 const APP_BASE_URL=(()=>{try{return new URL('./',location.href).href}catch{return './'}})();
 const PLAYER_LOCAL_BASE=APP_BASE_URL+'assets/player/audio/';
 let playerTracks=[],playerIndex=0,playerShuffle=false,playerRepeatMode='off',playerActivated=false,playerManifestLoading=null,playerDurationLoading=null,playerWasPlayingBeforeMedia=false,playerArtworkTimer=0,playerArtworkTrack='',playerArtworkIndex=0,playerWaveRaf=0,playerWaveCtx=null,playerWaveAnalyser=null,playerWaveSource=null,playerWaveData=null,playerArtworkMotionRaf=0;
@@ -450,7 +450,7 @@ function updateHomeNextStoryCountdown(){
   el.innerHTML=`<span><b>${String(days).padStart(2,'0')}</b><small>DÍAS</small></span><i>:</i><span><b>${String(hours).padStart(2,'0')}</b><small>HORAS</small></span><i>:</i><span><b>${String(minutes).padStart(2,'0')}</b><small>MIN</small></span><i>:</i><span><b>${String(seconds).padStart(2,'0')}</b><small>SEG</small></span>`
 }
 function startHomeNextStoryCountdown(){clearInterval(homeCountdownTimer);homeCountdownTimer=0;updateHomeNextStoryCountdown();if(nextStoryTargetDate())homeCountdownTimer=setInterval(updateHomeNextStoryCountdown,1000)}
-function setupHomeNextStoryReveal(){/* v8.14 · misma entrada que TU PROGRESO */const box=$('.home-next-story');if(!box)return;box.classList.remove('home-next-story-visible','home-next-story-steady','hnx-in');box.classList.add('hnx-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('hnx-in')))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('hnx-in');return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
+function setupHomeNextStoryReveal(){/* v8.15 · misma entrada que TU PROGRESO */const box=$('.home-next-story');if(!box)return;box.classList.remove('home-next-story-visible','home-next-story-steady','hnx-in');box.classList.add('hnx-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('hnx-in')))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('hnx-in');return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 function setupHomeProgressReveal(){const box=$('.home-progress');if(!box)return;const fill=box.querySelector('.collection-progress>span'),target=fill?.style.width||'0%';if(fill){fill.dataset.targetWidth=target;fill.style.width='0%';fill.style.transform='none'}box.classList.add('home-progress-reveal-ready');const reveal=()=>{requestAnimationFrame(()=>requestAnimationFrame(()=>{box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=fill.dataset.targetWidth||target}))};if(motionReduced()||!('IntersectionObserver'in window)){box.classList.add('home-progress-reveal-in');if(fill)fill.style.width=target;return}const io=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;reveal();io.unobserve(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.22});io.observe(box)}
 
 function homeHighlightStatus(item,now=Date.now()){
@@ -495,7 +495,7 @@ function homePreviousStoryCard(s){
 }
 function renderHome(){
   currentStory=null;
-  // v8.14: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
+  // v8.15: Story destacada manual (IMPORTER → HOME). Si no hay ninguna válida, la última publicada.
   const pinnedId=String(homeData?.featuredStoryId||'').trim(),latest=(pinnedId&&indexData.stories.find(s=>String(s.id)===pinnedId))||indexData.stories[0],latestIsPinned=!!latest&&latest!==indexData.stories[0];
   if(!latest){view.innerHTML='<div class="empty">Todavía no hay Stories publicadas.</div>';return}
   const reading=latestInProgress(),readCount=publishedReadCount(),total=indexData.stories.length,global=total?readCount/total:0;
@@ -593,10 +593,10 @@ function renderMyStories(){
   const badgeBtn=$('#enableAppBadge');if(badgeBtn)badgeBtn.onclick=requestBadgePermission;
   const externalJump=sessionStorage.getItem('disturbing_my_jump_v26');if(externalJump){sessionStorage.removeItem('disturbing_my_jump_v26');draw(externalJump);scrollResultsToHeader()}else draw('unread');bindBrokenImages();
 }
-/* v8.14 · MIS STORIES · filtro activo: «serpiente de luz» que recorre el contorno en bucle (con parpadeo de opacidad) */
+/* v8.15 · MIS STORIES · filtro activo: «serpiente de luz» que recorre el contorno en bucle (con parpadeo de opacidad) */
 let myFilterSnakeBound=false;
 function myFilterSnakeSync(){
-  /* v8.14 · el trazo se dibuja con las medidas reales del propio SVG (antes usaba las del botón, borde incluido,
+  /* v8.15 · el trazo se dibuja con las medidas reales del propio SVG (antes usaba las del botón, borde incluido,
      y el SVG se encogía ~6% en horizontal: la serpiente no llegaba a los laterales) */
   $$('.my-filter').forEach(b=>{
     let svg=b.querySelector('.my-filter-snake');
@@ -684,7 +684,7 @@ async function ensurePlayerManifest(){
     if(managed){
       playerTracks=saved.filter(x=>x&&/\.mp3$/i.test(String(x.file||''))).map(cfg=>{const file=String(cfg.file||'').trim(),encoded=file.split('/').map(encodeURIComponent).join('/');return{file,name:String(cfg.name||trackNameFromFile(file)),src:PLAYER_LOCAL_BASE+encoded,images:Array.isArray(cfg.images)?cfg.images.map(String).map(x=>x.trim()).filter(Boolean):[]}});
     }else{
-      // v8.14: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
+      // v8.15: la música vive solo en assets/player/audio/ del repo de la app (sin DisturbingPlayer).
       playerTracks=[];
     }
     const st=playerState();playerIndex=Math.min(Math.max(0,Number(st.index)||0),Math.max(0,playerTracks.length-1));playerShuffle=!!st.shuffle;playerRepeatMode=['off','one','all'].includes(st.repeatMode)?st.repeatMode:'off';playerActivated=false;return playerTracks;
@@ -1125,7 +1125,7 @@ async function scanQrPhoto(file,prefill='',inputId='qrFile',sourceKind='album'){
 }
 async function stopQrScanner(){return}
 async function tryUnlock(raw,prefill=''){const parsedId=storyIdFromPrivateUrl(raw),id=prefill||parsedId;if(!id){unlockStatus('El QR no corresponde a una Story reconocible.');return}if(prefill&&parsedId&&prefill!==parsedId){unlockStatus(`Ese QR pertenece a la Story ${parsedId}, no a la ${prefill}.`);return}const meta=indexData.stories.find(s=>s.id===id);if(!meta||meta.access!=='exclusive'){unlockStatus('Ese QR no corresponde a una Story exclusiva disponible en la app.');return}const secret=normalizeUnlockSecret(raw,id);if(!secret){unlockStatus('El QR no tiene el formato esperado.');return}unlockStatus('Validando acceso…');try{const data=await loadStoryData(meta,secret);if(data.id!==id)throw new Error('El QR no corresponde a esta Story');const m=secretMap();m[id]=secret;store.set(unlockSecretsKey,m);markStoryAcquired(id,true);updateAppBadge();suppressNewClearOnceId=id;unlockStatus('');
-  /* v8.14 · fuera de «Desbloquear Story», la Story ya desbloqueada se abre DETRÁS del mensaje de enhorabuena (antes se quedaba la pantalla bloqueada) */
+  /* v8.15 · fuera de «Desbloquear Story», la Story ya desbloqueada se abre DETRÁS del mensaje de enhorabuena (antes se quedaba la pantalla bloqueada) */
   const target=`#/story/${encodeURIComponent(id)}`,inUnlockSection=routeName()==='unlock';
   if(!inUnlockSection){if(currentHash()===target)routeFromHash();else navigateHash(target)}
   await showUnlockReward(id);if(inUnlockSection)navigateHash(target)}catch{unlockStatus('QR no válido para esta Story.')}}
@@ -1213,13 +1213,13 @@ function prepareTypewriter(el){
   if(early){el.dataset.typeEarly='1';return}
   const delay=box?.classList.contains('progress-dashboard')?620:(box?820+Number(box.dataset.hudDelay||0):(el.closest('.hero')?250:90));runTypewriter(el,delay);
 }
-/* v8.14 · SONIDO AL DESBLOQUEAR CON QR: efecto REWARDOPEN_01 + una de las 10 voces (al azar, sin repetir hasta agotarlas) */
+/* v8.15 · SONIDO AL DESBLOQUEAR CON QR: efecto REWARDOPEN_01 + una de las 10 voces (al azar, sin repetir hasta agotarlas) */
 const REWARD_AUDIO_DIR='assets/audio/reward/',REWARD_SFX='REWARDOPEN_01b.mp3',REWARD_VOICE_COUNT=10;
 function rewardNextVoice(){let bag=[];try{bag=JSON.parse(localStorage.getItem('ds_reward_voice_bag')||'[]')}catch(e){}let last=0;try{last=Number(localStorage.getItem('ds_reward_voice_last'))||0}catch(e){}
   bag=Array.isArray(bag)?bag.filter(n=>Number.isInteger(n)&&n>=1&&n<=REWARD_VOICE_COUNT):[];
   if(!bag.length){bag=Array.from({length:REWARD_VOICE_COUNT},(_,i)=>i+1);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}if(bag.length>1&&bag[0]===last)bag.push(bag.shift())}
   const n=bag.shift();try{localStorage.setItem('ds_reward_voice_bag',JSON.stringify(bag));localStorage.setItem('ds_reward_voice_last',String(n))}catch(e){}return n}
-/* v8.14 · MOTOR DE AUDIO DE RECOMPENSAS (pensado para móvil)
+/* v8.15 · MOTOR DE AUDIO DE RECOMPENSAS (pensado para móvil)
    En iOS/Android un sonido que no nace directamente de un toque se bloquea (el desbloqueo con QR
    termina tras volver de la cámara y descifrar la Story). Solución: con el primer toque del usuario
    se activa un AudioContext (Web Audio) y se precargan los sonidos; además se «desbloquean» tres
@@ -1329,7 +1329,7 @@ function renderTimeline(desc=false){
   $$('[data-era-toggle]').forEach(btn=>btn.onclick=()=>{const block=btn.closest('[data-era-block]'),body=block?.querySelector('.timeline-era-body'),open=btn.getAttribute('aria-expanded')==='true';btn.setAttribute('aria-expanded',String(!open));btn.querySelector('b').textContent=open?'+':'−';body?.classList.toggle('collapsed',open)});
   bindTimelineReveal();bindTimelineStoryCards();bindBrokenImages();bindTimelineHorizontal();
 }
-/* v8.14 · TIMELINE HORIZONTAL (solo versión horizontal): rueda del ratón → desplazamiento lateral, arrastre y flechas */
+/* v8.15 · TIMELINE HORIZONTAL (solo versión horizontal): rueda del ratón → desplazamiento lateral, arrastre y flechas */
 function timelineDeskLayout(){return document.documentElement.classList.contains('ds-desk')}
 let tlDrag=null,tlGlobalBound=false;
 function bindTimelineHorizontal(){
@@ -1809,7 +1809,7 @@ function clearTutorialLockBridge(){tutorialLockBridge?.remove();tutorialLockBrid
 function createTutorialLockBridge(){clearTutorialLockBridge();const source=document.querySelector('#tutorialOverlay .tutorial-lock-stage');if(!source)return false;const r=source.getBoundingClientRect(),bridge=document.createElement('div');bridge.className='tutorial-lock-bridge-v64';bridge.innerHTML=lockSvg(false);Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});document.body.append(bridge);tutorialLockBridge=bridge;return true}
 function landTutorialLockBridge(){const bridge=tutorialLockBridge,target=$('#tutorialOverlay .tutorial-lock-stage');if(!bridge||!target)return;target.classList.add('is-bridge-target');requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!tutorialLockBridge||!target.isConnected)return;const r=target.getBoundingClientRect();bridge.classList.add('is-moving');Object.assign(bridge.style,{left:`${r.left}px`,top:`${r.top}px`,width:`${r.width}px`,height:`${r.height}px`});tutorialLater(()=>{if(target.isConnected){target.classList.remove('is-bridge-target');target.classList.add('is-bridged')}clearTutorialLockBridge()},360)}))}
 function positionTutorialComposition(cfg){const tk=$('.tutorial-tk-stage-v61'),bubble=$('.tutorial-bubble-v61'),lock=$('.tutorial-lock-stage');if(!tk||!bubble)return;const gap=12,edge=12;if(cfg.composition==='center-tk-text'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),rawOffset=innerWidth<=600?cfg.centerOffsetY?.mobile:cfg.centerOffsetY?.desktop,offset=Number(rawOffset)||0;tutorialSetBox(tk,(innerWidth-tr.width)/2,(innerHeight-tr.height)/2+offset);const fresh=tk.getBoundingClientRect();tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),fresh.bottom+gap);return}if(cfg.composition==='target-side'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),side=$('#drawer')?.getBoundingClientRect(),left=Math.max(rr.right,side?.right||0)+(Number(cfg.targetGap)||48),total=tr.height+gap+br.height,top=tutorialClamp(rr.top+rr.height/2-total/2,edge,Math.max(edge,innerHeight-total-edge));tutorialSetBox(tk,left,top);tutorialSetBox(bubble,left,top+tr.height+gap);return}if(cfg.composition==='target-stack'){const target=document.querySelector(cfg.target),tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect();if(!target)return;const rr=target.getBoundingClientRect(),desiredBottom=rr.top-(Number(cfg.targetGap)||16),bTop=desiredBottom-br.height,tTop=bTop-gap-tr.height,groupShift=tTop<edge?edge-tTop:0;tutorialSetBox(tk,tutorialClamp((innerWidth-tr.width)/2,edge,innerWidth-tr.width-edge),tTop+groupShift);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),bTop+groupShift);return}if(cfg.composition==='center-stack-lock'&&lock){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),lr=lock.getBoundingClientRect(),total=lr.height+gap+tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(lock,(innerWidth-lr.width)/2,top);tutorialSetBox(tk,(innerWidth-tr.width)/2,top+lr.height+gap);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+lr.height+gap+tr.height+gap);return}if(cfg.composition==='center-tk-text-final'){const tr=tk.getBoundingClientRect(),br=bubble.getBoundingClientRect(),total=tr.height+gap+br.height,top=Math.max(edge,(innerHeight-total)/2);tutorialSetBox(tk,(innerWidth-tr.width)/2,top);tutorialSetBox(bubble,tutorialClamp((innerWidth-br.width)/2,edge,innerWidth-br.width-edge),top+tr.height+gap)}}
-/* v8.14 · versión horizontal: un paso puede llevar su propia colocación (cfg.desk), p.ej. señalar el menú lateral */
+/* v8.15 · versión horizontal: un paso puede llevar su propia colocación (cfg.desk), p.ej. señalar el menú lateral */
 function tutorialLayoutCfg(cfg){return cfg&&cfg.desk&&document.documentElement.classList.contains('ds-desk')?{...cfg,...cfg.desk}:cfg}
 function placeTutorialElements(cfg,{activateFocus=false}={}){cfg=tutorialLayoutCfg(cfg);applyTutorialPlacement($('.tutorial-tk-stage-v61'),cfg.tkPlacement);applyTutorialPlacement($('.tutorial-bubble-v61'),cfg.bubblePlacement);positionTutorialLock(cfg);const focusSelector=cfg.focusTarget||cfg.target,liftSelector=cfg.liftTargetSelector||cfg.target,focusReady=!cfg.focusDelay||activateFocus;positionTutorialFocus(focusSelector,cfg.focusStrong&&focusReady,focusReady);positionTutorialTargetClone(liftSelector,cfg.liftTarget,focusReady);requestAnimationFrame(()=>positionTutorialComposition(cfg))}
 function destroyTutorialOverlay({keepScroll=false}={}){clearTutorialTimers();stopTutorialVoice();document.querySelector('#tutorialOverlay')?.remove();if(tutorialResizeHandler){removeEventListener('resize',tutorialResizeHandler);tutorialResizeHandler=null}if(tutorialGuidedScrollHandler){removeEventListener('scroll',tutorialGuidedScrollHandler);tutorialGuidedScrollHandler=null}if(!keepScroll)stopTutorialStoryScroll()}
@@ -2026,7 +2026,7 @@ function renderContact(){
     finally{btn.disabled=false}}
 }
 function registeredUserLabelForContact(){try{if(!registeredUser)return 'No Registrado';const n=registeredDisplayName()||String(registeredUser?.user_metadata?.display_name||'').trim();return n?n.slice(0,60):'Registrado (sin nombre)'}catch{return 'No Registrado'}}
-// v8.14 · STORE (solo desde el menú lateral)
+// v8.15 · STORE (solo desde el menú lateral)
 function storeImg(src){src=String(src||'').trim();return src?escAttr(src):''}
 function storeMapsUrl(s){if(/^https?:\/\//i.test(String(s.mapsUrl||'')))return s.mapsUrl;const q=[s.name,s.address,s.city,s.region].filter(Boolean).join(', ');return q?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`:''}
 function renderStore(){
@@ -2045,16 +2045,34 @@ function renderStore(){
   </section>`;
   $('#storeGiftBtn')?.addEventListener('click',()=>{try{playUiSound('open')}catch{}go('store/regalo')});
 }
-/* v8.14 · STORE → UN REGALO PARA TI: sobre BOOSTER interactivo (booster.html dentro de la app) */
+/* v8.15 · STORE → UN REGALO PARA TI: sobre BOOSTER interactivo (booster.html dentro de la app) */
 let boostersData=null;
+/* v8.15 · API para booster.html (mismo origen): estado del sobre por usuario y desbloqueo al girar una carta */
+const boosterStateKey='disturbing_boosters_opened_v1';
+window.dsBoosterState=function(id){const m=store.get(boosterStateKey,{});return m&&m[id]?m[id]:null};
+window.dsBoosterRecord=function(id,st){if(!id)return;const m=store.get(boosterStateKey,{})||{},prev=m[id]||{};m[id]={cards:(st?.cards||prev.cards||[]).map(String).slice(0,10),revealed:[...new Set([...(prev.revealed||[]),...(st?.revealed||[])].map(String))],at:prev.at||Date.now()};store.set(boosterStateKey,m)};
+window.dsBoosterUnlock=async function(id,k){
+  try{id=String(id||'');const meta=indexData?.stories?.find(s=>String(s.id)===id);if(!meta)return false;
+    const wasAccessible=accessibleStory(meta),wasOpened=!!openedMap()[id];
+    if(meta.access==='exclusive'&&!wasAccessible){let raw='';try{raw=decodeURIComponent(escape(atob(String(k||''))))}catch{try{raw=atob(String(k||''))}catch{raw=''}}
+      const secret=normalizeUnlockSecret(raw,id);if(!secret)return false;const data=await loadStoryData(meta,secret);if(!data||String(data.id)!==id)return false;
+      const m=secretMap();m[id]=secret;store.set(unlockSecretsKey,m)}
+    if(!(wasAccessible&&wasOpened))markStoryAcquired(id,true);  /* NEW hasta que entre en la Story por primera vez */
+    try{updateAppBadge()}catch{}return true}catch(e){return false}
+};
 function boosterGiftAvailable(){const d=boostersData;if(!d||!Array.isArray(d.boosters))return true;return d.boosters.some(b=>b&&b.type==='free')}
 function renderBoosterGift(){
   const d=boostersData||{},b=(d.boosters||[]).find(x=>x.id===d.activeFree)||(d.boosters||[]).find(x=>x.type==='free');
-  view.innerHTML=`<section class="section booster-page"><div class="booster-head"><div class="eyebrow">STORE</div><h1>UN REGALO PARA TI</h1></div><div class="booster-frame-wrap"><iframe class="booster-frame" title="Sobre de cartas" src="booster.html?v=${encodeURIComponent(APP_VERSION)}${b?`&b=${encodeURIComponent(b.id)}`:''}" allow="autoplay" loading="eager"></iframe></div></section>`;
+  const per=Number(b?.cardsPerPack)||3,total=Math.max((b?.cards||[]).length,0)||6;
+  view.innerHTML=`<section class="section booster-page"><div class="booster-head"><div class="eyebrow">STORE</div><h1>UN REGALO PARA TI</h1><p class="booster-intro">Para premiar tu interés, aquí tienes un sobre con <b>${per} STORIES EXCLUSIVAS</b>. Cuando abras el sobre y gires las cartas, esas stories serán disponibles para ti en tu cuenta. <span>(En esta promoción hay un total de ${total} cartas distintas)</span></p></div><div class="booster-frame-wrap"><iframe class="booster-frame" title="Sobre de cartas" src="booster.html?v=${encodeURIComponent(APP_VERSION)}${b?`&b=${encodeURIComponent(b.id)}`:''}" allow="autoplay" loading="eager"></iframe></div></section>`;
+  boosterFrameFit();setTimeout(boosterFrameFit,120);setTimeout(boosterFrameFit,600);
 }
-// v8.14 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
+/* v8.15 · el sobre ocupa exactamente el alto libre de la pantalla (sin scroll ni botones tapados por el menú inferior) */
+function boosterFrameFit(){const f=$('.booster-frame');if(!f)return;const top=f.getBoundingClientRect().top+scrollY,vis=n=>n&&getComputedStyle(n).display!=='none'&&getComputedStyle(n).visibility!=='hidden'&&n.getBoundingClientRect().height>0,navEl=$('.bottom-nav'),nav=vis(navEl)?Math.max(0,innerHeight-navEl.getBoundingClientRect().top):0,mini=0;f.style.height=Math.max(330,Math.round(innerHeight-top-nav-mini-6))+'px'}
+addEventListener('resize',()=>{if($('.booster-frame'))boosterFrameFit()},{passive:true});
+// v8.15 · Tamaño del cuadro VIDEO/EMBED elegido en el IMPORTER (16:9 · 9:16 · 1:1 · CUSTOM ancho×alto en px).
 // Sin tamaño guardado se mantiene el comportamiento de siempre (16:9; 9:16 en las pestañas TEASER).
-// v8.14 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
+// v8.15 · tamaño del cuadro VIDEO/EMBED: ratio/width/height (app vertical) y ratioDesk/widthDesk/heightDesk (versión horizontal)
 function storyEmbedSizeOne(ratio,wv,hv){
   const r=String(ratio||'').trim();let w=0,h=0,max='100%';
   if(r==='16:9'){w=16;h=9}else if(r==='9:16'){w=9;h=16;max='320px'}else if(r==='1:1'){w=h=1;max='560px'}
@@ -2240,5 +2258,5 @@ function startIntroMedia(layer,video,resolve){
   const p=video.play();if(p&&typeof p.catch==='function')p.catch(()=>done(false))
 }
 bindGlobalStormMediaStop();
-async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.14.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
+async function registerSW(){if('serviceWorker'in navigator){try{const reg=await navigator.serviceWorker.register('./sw.js?v=8.15.0',{updateViaCache:'none'});try{await reg.update()}catch{} }catch(e){console.warn('SW',e)}}}
 boot();
