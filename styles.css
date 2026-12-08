@@ -7778,13 +7778,13 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .store-book-cta.off{background:transparent!important;border-color:#2d3036!important;color:#7d828a!important}
 @media(max-width:370px){.sagas-title-row h1{font-size:30px}.sagas-tool{padding:0 6px}.sagas-tool-filter select{padding:0 18px 0 6px;font-size:9px}}
 
-/* v8.15 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
+/* v8.16 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
 .reader .reader-media.rm-sized,.reader.teaser-reader .reader-media.rm-sized{width:min(100%,var(--rm-w,100%))!important;margin:24px auto!important}
 .reader .reader-media.rm-sized iframe,.reader.teaser-reader .reader-media.rm-sized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rm-ar,16/9)!important}
 
 
 /* =========================================================
-   v8.15 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
+   v8.16 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
    (contorno dorado fino, esquinas HUD, fondo transparente, aparición escalonada con desenfoque)
    ========================================================= */
 #view .home-next-story{position:relative!important;background:transparent!important;border:1px solid rgba(215,181,95,.72)!important;border-radius:7px!important;
@@ -7798,7 +7798,7 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 #view .home-next-story.hnx-ready.hnx-in .home-next-story-countdown{opacity:1!important;transform:none!important;filter:none!important;transition:opacity .38s .22s ease,transform .44s .20s cubic-bezier(.2,.8,.2,1),filter .36s .20s ease!important}
 @media(prefers-reduced-motion:reduce){#view .home-next-story,#view .home-next-story *{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
-/* v8.15 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
+/* v8.16 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
 .my-filter{position:relative}
 .my-filter .my-filter-snake{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;color:inherit}
 .my-filter .my-filter-snake rect{fill:none;vector-effect:non-scaling-stroke}
@@ -7813,21 +7813,21 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 @keyframes mfsWiggle{0%{opacity:1}14%{opacity:.45}23%{opacity:.95}38%{opacity:.6}52%{opacity:1}66%{opacity:.5}79%{opacity:.9}90%{opacity:.68}100%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.my-filter .my-filter-snake .mfs-glow,.my-filter .my-filter-snake .mfs-head{animation:none;stroke-dasharray:none!important;opacity:.85}}
 
-/* v8.15 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
+/* v8.16 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
 .saga-page-bg img{width:100%!important;height:auto!important;max-width:none!important;object-fit:fill!important;display:block;
   -webkit-mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%)}
 
-/* v8.15 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
+/* v8.16 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
 .store-page .store-divider{border:0;height:1px;margin:30px 0 6px;background:linear-gradient(90deg,transparent,rgba(255,153,0,.55) 18%,rgba(255,255,255,.28) 50%,rgba(255,153,0,.55) 82%,transparent);box-shadow:0 0 10px rgba(255,153,0,.18)}
 
-/* v8.15 · MIS STORIES · número de Stories disponibles en dorado corporativo y negrita */
+/* v8.16 · MIS STORIES · número de Stories disponibles en dorado corporativo y negrita */
 .progress-dashboard .progress-side p .progress-available-count{color:#d7b55f;font-weight:900}
 
-/* v8.15 · flechas del timeline horizontal: solo existen en la versión horizontal */
+/* v8.16 · flechas del timeline horizontal: solo existen en la versión horizontal */
 .timeline-section .tl-nav{display:none}
 
 /* =========================================================
-   v8.15 · +INFO · REDES (iconos sin texto) + divisoria con INFORMACIÓN
+   v8.16 · +INFO · REDES (iconos sin texto) + divisoria con INFORMACIÓN
    App vertical: 2 filas de 4 · versión horizontal: 1 fila
    ========================================================= */
 .info-socials{margin:0 0 4px}
@@ -7842,13 +7842,13 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .information-section .info-divider{margin:28px 0 22px}
 .information-section .info-divider{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,153,0,.55) 18%,rgba(255,255,255,.28) 50%,rgba(255,153,0,.55) 82%,transparent);box-shadow:0 0 10px rgba(255,153,0,.18)}
 
-/* v8.15 · STORE: título «STORE» al doble (32→64 px) y «PUNTOS DE VENTA AUTORIZADOS» al 150 % (13→19,5 px) */
+/* v8.16 · STORE: título «STORE» al doble (32→64 px) y «PUNTOS DE VENTA AUTORIZADOS» al 150 % (13→19,5 px) */
 .store-page .store-head h1{font-size:64px!important;line-height:1!important}
 .store-page .store-divider+.store-title{font-size:19.5px!important;line-height:1.25!important}
 @media(max-width:460px){.store-page .store-divider+.store-title{letter-spacing:.08em!important}}
 
 /* =========================================================
-   v8.15 · STORE · UN REGALO PARA TI (sobre BOOSTER)
+   v8.16 · STORE · UN REGALO PARA TI (sobre BOOSTER)
    ========================================================= */
 .store-page .store-gift{display:flex;justify-content:center;padding:10px 0 6px}
 .store-gift-btn{display:inline-flex;align-items:center;gap:12px;border:1px solid #f3c56b;border-radius:12px;padding:16px 26px;cursor:pointer;
@@ -7865,7 +7865,7 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .booster-frame-wrap{position:relative;margin:0 calc(var(--reader-pad,16px) * -1);border-top:1px solid rgba(255,255,255,.06)}
 .booster-frame{display:block;width:100%;height:max(470px,calc(100svh - 238px));border:0;background:#05080d}
 
-/* v8.15 · texto bajo «UN REGALO PARA TI» */
+/* v8.16 · texto bajo «UN REGALO PARA TI» */
 .booster-intro{max-width:620px;margin:10px auto 0;color:#c9d6de;font-size:13px;line-height:1.5}
 .booster-intro b{color:#ffd58a;font-weight:800}.booster-intro span{display:block;margin-top:4px;color:#8fa6b0;font-size:12px}
 .booster-frame{height:max(460px,calc(100svh - 300px))}
