@@ -9,30 +9,31 @@
       "cards": [
         {
           "storyId": "006",
-          "rarity": "Rara"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzAwNl9wZmJmLmh0bWw="
         },
         {
           "storyId": "074",
-          "rarity": "Legendaria"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzA3NF9kbGE4Lmh0bWw="
         },
         {
           "storyId": "131",
-          "rarity": "Común"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzEzMV9wZmE4Lmh0bWw="
         },
         {
           "storyId": "001",
-          "rarity": "Común"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzAwMV9tM3h3Lmh0bWw="
         },
         {
           "storyId": "085",
-          "rarity": "Común"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzA4NV9yZzJ6Lmh0bWw="
         },
         {
           "storyId": "083",
-          "rarity": "Común"
+          "k": "aHR0cHM6Ly93d3cuZGlzdHVyYmluZ3N0b3JpZXMuY29tLzA4M184dTh3Lmh0bWw="
         }
       ],
       "packImage": "assets/boosters/booster_front_1_free1.jpg",
+      "packColor": "#11ff00",
       "packTitle": "FREE BOOSTER",
       "titleX": 50.0,
       "titleY": 86.0,
@@ -40,9 +41,9 @@
       "titleColor": "#f4dfb2",
       "cardBack": "assets/boosters/cardback-1.webp",
       "created": "2026-12-08",
-      "updated": "2026-12-08 02:13"
+      "updated": "2026-12-08 02:47"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-08T01:13:52.786988+00:00"
+  "updated": "2026-12-08T01:47:38.342229+00:00"
 }
