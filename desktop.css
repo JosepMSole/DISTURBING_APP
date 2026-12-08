@@ -326,7 +326,7 @@ html.ds-desk .sagas-tools{height:34px}
 html.ds-desk .sagas-tool{font-size:12px;padding:0 12px}
 html.ds-desk .sagas-tool-filter select{font-size:11px}
 
-/* ---------- v8.13 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
+/* ---------- v8.14 · HOME: el negro del degradado se extiende hasta el borde izquierdo ----------
    Antes la capa oscura solo cubría una franja fija a la derecha; cuando la imagen destacada
    (o sus copias del efecto glitch) hacía zoom y salía de esa franja, su borde quedaba a la vista.
    Ahora la misma capa es negra sólida desde donde empieza el degradado hasta el lado izquierdo. */
@@ -341,15 +341,15 @@ html.ds-desk .hero::after{
     linear-gradient(180deg,rgba(2,5,7,.55) 0%,rgba(2,5,7,0) 16%)!important;
 }
 
-/* ---------- v8.13 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
+/* ---------- v8.14 · VIDEO/EMBED con tamaño propio en la versión horizontal ---------- */
 html.ds-desk #view .reader .reader-media.rm-dsized{width:min(100%,var(--rmd-w,100%))!important;margin:24px auto!important}
 html.ds-desk #view .reader .reader-media.rm-dsized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rmd-ar,16/9)!important}
 
-/* ---------- v8.13 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
+/* ---------- v8.14 · TODAS LAS STORIES: caja de contadores más ancha (DISPONIBLES PARA TI en una línea) ---------- */
 html.ds-desk .stories-section{grid-template-columns:minmax(0,1fr) 470px}
 html.ds-desk .stories-section>.library-stats span{white-space:nowrap!important;overflow-wrap:normal!important}
 
-/* ---------- v8.13 · MASCOTA DE LA HOME (solo horizontal) ----------
+/* ---------- v8.14 · MASCOTA DE LA HOME (solo horizontal) ----------
    Fija (no se mueve con el scroll), pegada al margen izquierdo de la zona de contenido y a toda
    la altura de la pantalla. Queda por encima del fondo/degradado del hero pero DETRÁS de todos
    los elementos de la HOME (textos, botones, tarjetas, barra superior y mini-player).          */
@@ -365,13 +365,13 @@ html.ds-desk #view.home-view>*:not(.hero){position:relative;z-index:4}
   html.ds-desk .stories-section>.library-stats{grid-column:1/-1;grid-row:2;align-self:start;margin:18px 0 0!important;max-width:620px}
 }
 
-/* ---------- v8.13 · INTRO propia de la versión horizontal (16:9): ocupa toda la pantalla ---------- */
+/* ---------- v8.14 · INTRO propia de la versión horizontal (16:9): ocupa toda la pantalla ---------- */
 html.ds-desk #introVideo[data-ds-intro-v]{object-fit:cover!important}
 
-/* ---------- v8.13 · HOME · imagen destacada temporal con la misma proporción y recorte que en la app (349×170) ---------- */
+/* ---------- v8.14 · HOME · imagen destacada temporal con la misma proporción y recorte que en la app (349×170) ---------- */
 html.ds-desk #view.home-view>.home-highlight{aspect-ratio:349/170!important;max-height:none!important}
 
-/* ---------- v8.13 · MIS STORIES (horizontal) ---------- */
+/* ---------- v8.14 · MIS STORIES (horizontal) ---------- */
 /* avatar del usuario pegado al margen derecho (alineado con las cajas de debajo) */
 html.ds-desk .my-stories .my-stories-avatar-slot{justify-items:end!important;justify-content:end!important}
 html.ds-desk .my-stories #myStoriesAvatar{justify-self:end!important;margin-right:0!important}
@@ -386,7 +386,7 @@ html.ds-desk #view .my-stories .my-continue-group .section-title h2{font-size:cl
 html.ds-desk #view .home-next-story .home-next-story-label{font-size:12px!important}
 html.ds-desk #view.home-view>.home-next-story{padding:26px 34px!important}
 
-/* ---------- v8.13 · COLECCIÓN (horizontal): columna izquierda = título → loop → ESTANTERÍA → bibliofooter ---------- */
+/* ---------- v8.14 · COLECCIÓN (horizontal): columna izquierda = título → loop → ESTANTERÍA → bibliofooter ---------- */
 html.ds-desk .collection-section:not(.book-detail-page){grid-template-rows:auto auto 1fr!important}
 html.ds-desk .collection-section:not(.book-detail-page)>.section-title.collection-title-with-loop{padding-right:0!important;min-height:0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:22px!important}
 html.ds-desk .collection-title-with-loop .collection-header-loop{position:relative!important;right:auto!important;top:auto!important;transform:none!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important}
@@ -394,7 +394,7 @@ html.ds-desk .collection-section:not(.book-detail-page)>.book-shelf-wrap{positio
 html.ds-desk .collection-section:not(.book-detail-page)>.books-grid{grid-row:1/span 3!important}
 html.ds-desk .collection-section:not(.book-detail-page)>.collection-bibliofooter{display:block!important;grid-column:1!important;grid-row:3!important;width:100%!important;max-width:440px;justify-self:center;margin:0!important;border-radius:12px;overflow:hidden}
 
-/* ---------- v8.13 · TUTORIAL 2 «¿Qué es Disturbing Stories?» (horizontal): los 2 vídeos uno al lado del otro ---------- */
+/* ---------- v8.14 · TUTORIAL 2 «¿Qué es Disturbing Stories?» (horizontal): los 2 vídeos uno al lado del otro ---------- */
 html.ds-desk #view.view>.tutorial-about-page-v621{max-width:min(1240px,var(--ds-max))!important;height:auto!important;min-height:calc(100vh - var(--ds-top) - 60px)!important;overflow:visible!important;align-content:center;gap:26px!important;padding-top:24px!important}
 html.ds-desk .tutorial-about-head-v621 h1{font-size:clamp(28px,2.4vw,40px)!important}
 html.ds-desk .tutorial-about-videos-v621{grid-template-rows:auto!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px!important;align-items:start!important}
@@ -402,7 +402,7 @@ html.ds-desk .tutorial-about-video-card{width:min(100%,calc(100vh - var(--ds-top
 html.ds-desk .store-page .store-divider{margin:46px 0 10px}
 
 /* =====================================================================
-   v8.13 · TIMELINE HORIZONTAL (solo versión horizontal)
+   v8.14 · TIMELINE HORIZONTAL (solo versión horizontal)
    Las eras van de izquierda a derecha; cada año es una columna con su
    nodo sobre un eje horizontal y sus Stories debajo (hasta 3 por columna).
    Se desplaza con la rueda del ratón, arrastrando o con las flechas.
@@ -456,9 +456,14 @@ html.ds-desk #view .timeline-section .tl-wrap>.timeline-list{width:100%!importan
 html.ds-desk #view .timeline-section .tl-nav.prev{left:-10px;top:50%;transform:translateY(-50%)}
 html.ds-desk #view .timeline-section .tl-nav.next{right:-10px;top:50%;transform:translateY(-50%)}
 
-/* v8.13 · mascotas también en STORE, +INFO y DESBLOQUEAR STORY (solo su página principal): el contenido queda por delante */
-html.ds-desk.ds-mascot-on[data-ds-route=store] #view.view>*,html.ds-desk.ds-mascot-on[data-ds-route=unlock] #view.view>*,html.ds-desk.ds-mascot-on[data-ds-route=information] #view.view>*{position:relative;z-index:4}
+/* v8.14 · mascotas también en STORE, +INFO y DESBLOQUEAR STORY (solo su página principal): el contenido queda por delante */
+html.ds-desk.ds-mascot-on[data-ds-route=store] #view.view>*,html.ds-desk.ds-mascot-on[data-ds-route=unlock] #view.view>*,html.ds-desk.ds-mascot-on[data-ds-route=information] #view.view>*,html.ds-desk.ds-mascot-on[data-ds-route=tutorials] #view.view>*{position:relative;z-index:4}
 
-/* v8.13 · +INFO · REDES en una sola fila */
+/* v8.14 · +INFO · REDES en una sola fila */
 html.ds-desk .info-socials-grid{grid-template-columns:repeat(var(--info-socials,8),minmax(0,1fr));max-width:820px;gap:16px}
 html.ds-desk .information-section .info-divider{margin:36px 0 28px}
+
+/* v8.14 · STORE · sobre BOOSTER en la versión horizontal */
+html.ds-desk #view.view>.booster-page{max-width:var(--ds-max)!important}
+html.ds-desk .booster-frame-wrap{margin:0;border:1px solid rgba(255,255,255,.07);border-radius:14px;overflow:hidden}
+html.ds-desk .booster-frame{height:max(520px,calc(100vh - var(--ds-top) - 150px))}

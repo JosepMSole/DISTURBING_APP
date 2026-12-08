@@ -31,14 +31,14 @@
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
 
-  /* v8.13 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
+  /* v8.14 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
      - HOME: una mascota al azar por cada inicio de la app (distinta de la del inicio anterior).
-     - STORE y DESBLOQUEAR STORY: otra mascota al azar cada vez que se entra (nunca la misma seguida).
-     - +INFO: siempre MASCOTA_00 (solo aparece ahí y no entra en el sorteo).
+     - STORE, +INFO y DESBLOQUEAR STORY: otra mascota al azar cada vez que se entra (nunca la misma seguida).
+     - TUTORIALES: siempre MASCOTA_00 (solo aparece ahí y no entra en el sorteo).
      Solo en la página principal de cada sección: en sus subapartados no se muestra.
      Fija, pegada al margen izquierdo de la zona de contenido, a toda la altura y detrás de todo. */
   var MASCOT_DEFAULT={enabled:true,opacity:100,infoImage:'assets/mascots/mascota-00.webp',items:[{id:'mascota-01',name:'Mascota 01',image:'assets/mascots/mascota-01.webp',active:true}]};
-  var MASCOT_ROUTES={home:'home',store:'random',unlock:'random',information:'info'};
+  var MASCOT_ROUTES={home:'home',store:'random',unlock:'random',information:'random',tutorials:'info'};
   var mascotCfg=null,mascotWrap=null,mascotImg=null,mascotHome=null,mascotShown='',mascotRouteKey='',mascotToken=0;
   function mascotPool(){return ((mascotCfg&&mascotCfg.items)||[]).filter(function(m){return m&&m.image&&m.active!==false})}
   function mascotKey(m){return String(m.id||m.image)}
@@ -82,7 +82,7 @@
   }
   function boot(){
     apply();
-    /* v8.13 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
+    /* v8.14 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
     var iv=document.getElementById('introVideo');if(iv&&iv.getAttribute('data-ds-intro-v')&&!isDesk()){iv.setAttribute('src',iv.getAttribute('data-ds-intro-v'));try{iv.load()}catch(e){}}
     loadMascot();
     var view=document.getElementById('view');
