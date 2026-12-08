@@ -35,7 +35,7 @@
     {
       "id": "mascota-09",
       "name": "Mascota 09",
-      "image": "assets/mascots/mascota-39.webp",
+      "image": "assets/mascots/mascota-40.webp",
       "active": true
     },
     {
@@ -87,6 +87,7 @@
       "active": true
     }
   ],
+  "infoImage": "assets/mascots/mascota-00.webp",
   "schema": 1,
-  "updated": "2026-12-07T19:20:49.799698+00:00"
+  "updated": "2026-12-08T23:28:54.128258+00:00"
 }
