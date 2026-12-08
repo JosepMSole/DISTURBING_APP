@@ -1,0 +1,63 @@
+{
+  "title": "REDES",
+  "items": [
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "url": "https://www.instagram.com/disturbingstories.coleccion/",
+      "icon": "assets/socials/w_ig.png",
+      "active": true
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "url": "https://www.threads.com/@disturbingstories.coleccion",
+      "icon": "assets/socials/w_thr.png",
+      "active": true
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "url": "https://www.facebook.com/disturbingstories.coleccion",
+      "icon": "assets/socials/w_fb.png",
+      "active": true
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@disturbingstories.coleccion",
+      "icon": "assets/socials/w_yt.png",
+      "active": true
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@disturbingzone",
+      "icon": "assets/socials/w_tt.png",
+      "active": true
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify · Disturbing Companion",
+      "url": "https://open.spotify.com/playlist/6iBml49G6knFOOAW0wy1dW?si=qM6f4BCTTf6SIwt2iaMx_g",
+      "icon": "assets/socials/w_spoty.png",
+      "active": true
+    },
+    {
+      "id": "wattpad",
+      "name": "Wattpad",
+      "url": "https://www.wattpad.com/user/disturbingzone",
+      "icon": "assets/socials/w_watt.png",
+      "active": true
+    },
+    {
+      "id": "blog",
+      "name": "Blog",
+      "url": "https://www.disturbingstories.com/blog",
+      "icon": "assets/socials/blog.png",
+      "active": true
+    }
+  ],
+  "schema": 1,
+  "updated": "2026-12-08T15:21:53.048373+00:00"
+}
