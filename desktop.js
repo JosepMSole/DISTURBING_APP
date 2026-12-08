@@ -11,7 +11,7 @@
 
   var SECTION={home:'home',stories:'stories',story:'stories',sagas:'stories',saga:'stories',timeline:'stories',random:'stories',extras:'stories',extra:'stories',
     media:'stories',games:'stories',game:'stories',micro:'stories','micro-detail':'stories',unlocked:'unlocked',collection:'collection',book:'collection',
-    player:'player',tutorials:'tutorials','tutorial-about':'tutorials',information:'information',legal:'information',faq:'information',age:'information','age-rating':'information',contact:'information',store:'store',user:'user',unlock:'unlock'};
+    player:'player',tutorials:'tutorials','tutorial-about':'tutorials',information:'information',legal:'information',faq:'information',age:'information','age-rating':'information',contact:'information',author:'information',store:'store',user:'user',unlock:'unlock'};
 
   function routeName(){var h=(location.hash||'#/home').replace(/^#\/?/,'');return (h.split(/[/?]/)[0]||'home').toLowerCase()}
   function markRoute(){
@@ -31,7 +31,7 @@
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
 
-  /* v8.16 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
+  /* v8.17 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
      - HOME: una mascota al azar por cada inicio de la app (distinta de la del inicio anterior).
      - STORE, +INFO y DESBLOQUEAR STORY: otra mascota al azar cada vez que se entra (nunca la misma seguida).
      - TUTORIALES: siempre MASCOTA_00 (solo aparece ahí y no entra en el sorteo).
@@ -82,7 +82,7 @@
   }
   function boot(){
     apply();
-    /* v8.16 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
+    /* v8.17 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
     var iv=document.getElementById('introVideo');if(iv&&iv.getAttribute('data-ds-intro-v')&&!isDesk()){iv.setAttribute('src',iv.getAttribute('data-ds-intro-v'));try{iv.load()}catch(e){}}
     loadMascot();
     var view=document.getElementById('view');

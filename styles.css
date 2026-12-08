@@ -7778,13 +7778,13 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .store-book-cta.off{background:transparent!important;border-color:#2d3036!important;color:#7d828a!important}
 @media(max-width:370px){.sagas-title-row h1{font-size:30px}.sagas-tool{padding:0 6px}.sagas-tool-filter select{padding:0 18px 0 6px;font-size:9px}}
 
-/* v8.16 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
+/* v8.17 · Tamaño del cuadro VIDEO/EMBED (elegido en el IMPORTER) */
 .reader .reader-media.rm-sized,.reader.teaser-reader .reader-media.rm-sized{width:min(100%,var(--rm-w,100%))!important;margin:24px auto!important}
 .reader .reader-media.rm-sized iframe,.reader.teaser-reader .reader-media.rm-sized iframe{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:var(--rm-ar,16/9)!important}
 
 
 /* =========================================================
-   v8.16 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
+   v8.17 · HOME · PRÓXIMA STORY con el mismo aspecto y la misma entrada que TU PROGRESO
    (contorno dorado fino, esquinas HUD, fondo transparente, aparición escalonada con desenfoque)
    ========================================================= */
 #view .home-next-story{position:relative!important;background:transparent!important;border:1px solid rgba(215,181,95,.72)!important;border-radius:7px!important;
@@ -7798,7 +7798,7 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 #view .home-next-story.hnx-ready.hnx-in .home-next-story-countdown{opacity:1!important;transform:none!important;filter:none!important;transition:opacity .38s .22s ease,transform .44s .20s cubic-bezier(.2,.8,.2,1),filter .36s .20s ease!important}
 @media(prefers-reduced-motion:reduce){#view .home-next-story,#view .home-next-story *{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
-/* v8.16 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
+/* v8.17 · MIS STORIES · filtro activo con «serpiente de luz» animada en bucle por todo el contorno */
 .my-filter{position:relative}
 .my-filter .my-filter-snake{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:3;color:inherit}
 .my-filter .my-filter-snake rect{fill:none;vector-effect:non-scaling-stroke}
@@ -7813,21 +7813,21 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 @keyframes mfsWiggle{0%{opacity:1}14%{opacity:.45}23%{opacity:.95}38%{opacity:.6}52%{opacity:1}66%{opacity:.5}79%{opacity:.9}90%{opacity:.68}100%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.my-filter .my-filter-snake .mfs-glow,.my-filter .my-filter-snake .mfs-head{animation:none;stroke-dasharray:none!important;opacity:.85}}
 
-/* v8.16 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
+/* v8.17 · SAGA · imagen extra de fondo: ocupa todo el ancho disponible de la página y se escala sin deformarse */
 .saga-page-bg img{width:100%!important;height:auto!important;max-width:none!important;object-fit:fill!important;display:block;
   -webkit-mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%)}
 
-/* v8.16 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
+/* v8.17 · STORE · línea divisoria entre LIBROS y PUNTOS DE VENTA AUTORIZADOS */
 .store-page .store-divider{border:0;height:1px;margin:30px 0 6px;background:linear-gradient(90deg,transparent,rgba(255,153,0,.55) 18%,rgba(255,255,255,.28) 50%,rgba(255,153,0,.55) 82%,transparent);box-shadow:0 0 10px rgba(255,153,0,.18)}
 
-/* v8.16 · MIS STORIES · número de Stories disponibles en dorado corporativo y negrita */
+/* v8.17 · MIS STORIES · número de Stories disponibles en dorado corporativo y negrita */
 .progress-dashboard .progress-side p .progress-available-count{color:#d7b55f;font-weight:900}
 
-/* v8.16 · flechas del timeline horizontal: solo existen en la versión horizontal */
+/* v8.17 · flechas del timeline horizontal: solo existen en la versión horizontal */
 .timeline-section .tl-nav{display:none}
 
 /* =========================================================
-   v8.16 · +INFO · REDES (iconos sin texto) + divisoria con INFORMACIÓN
+   v8.17 · +INFO · REDES (iconos sin texto) + divisoria con INFORMACIÓN
    App vertical: 2 filas de 4 · versión horizontal: 1 fila
    ========================================================= */
 .info-socials{margin:0 0 4px}
@@ -7842,13 +7842,13 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .information-section .info-divider{margin:28px 0 22px}
 .information-section .info-divider{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,153,0,.55) 18%,rgba(255,255,255,.28) 50%,rgba(255,153,0,.55) 82%,transparent);box-shadow:0 0 10px rgba(255,153,0,.18)}
 
-/* v8.16 · STORE: título «STORE» al doble (32→64 px) y «PUNTOS DE VENTA AUTORIZADOS» al 150 % (13→19,5 px) */
+/* v8.17 · STORE: título «STORE» al doble (32→64 px) y «PUNTOS DE VENTA AUTORIZADOS» al 150 % (13→19,5 px) */
 .store-page .store-head h1{font-size:64px!important;line-height:1!important}
 .store-page .store-divider+.store-title{font-size:19.5px!important;line-height:1.25!important}
 @media(max-width:460px){.store-page .store-divider+.store-title{letter-spacing:.08em!important}}
 
 /* =========================================================
-   v8.16 · STORE · UN REGALO PARA TI (sobre BOOSTER)
+   v8.17 · STORE · UN REGALO PARA TI (sobre BOOSTER)
    ========================================================= */
 .store-page .store-gift{display:flex;justify-content:center;padding:10px 0 6px}
 .store-gift-btn{display:inline-flex;align-items:center;gap:12px;border:1px solid #f3c56b;border-radius:12px;padding:16px 26px;cursor:pointer;
@@ -7865,8 +7865,28 @@ a.store-book:hover .store-book-cta,a.store-book:focus-visible .store-book-cta{ba
 .booster-frame-wrap{position:relative;margin:0 calc(var(--reader-pad,16px) * -1);border-top:1px solid rgba(255,255,255,.06)}
 .booster-frame{display:block;width:100%;height:max(470px,calc(100svh - 238px));border:0;background:#05080d}
 
-/* v8.16 · texto bajo «UN REGALO PARA TI» */
+/* v8.17 · texto bajo «UN REGALO PARA TI» */
 .booster-intro{max-width:620px;margin:10px auto 0;color:#c9d6de;font-size:13px;line-height:1.5}
 .booster-intro b{color:#ffd58a;font-weight:800}.booster-intro span{display:block;margin-top:4px;color:#8fa6b0;font-size:12px}
 .booster-frame{height:max(460px,calc(100svh - 300px))}
 @media(max-height:700px){.booster-intro{font-size:12px;line-height:1.4;margin-top:6px}.booster-intro span{font-size:11px}.booster-head h1{font-size:22px}}
+
+/* v8.17 · STORE: aire entre la línea divisoria y el botón UN REGALO PARA TI */
+.store-page .store-divider+.store-gift{padding-top:26px}
+.booster-page .booster-register{margin:6px auto 0;max-width:620px;font-size:12px;line-height:1.35;color:#b9c6d6;text-align:center}
+.booster-page .booster-register button{border:1px solid #e9c78b;background:#1a1205;color:#ffe2a6;font-weight:800;font-size:10.5px;line-height:1;font-family:inherit;letter-spacing:.12em;padding:5px 9px;border-radius:999px;cursor:pointer;margin:0 2px}
+
+/* v8.17 · Extras relacionados con una sección */
+.extra-related-section{margin:22px 0 0}.extra-related-section button,.extra-related-card{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:12px 14px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:linear-gradient(180deg,#151820,#0b0d12);color:#eef2f7;font:800 14px/1.2 Oxanium,sans-serif;letter-spacing:.08em;text-align:left;cursor:pointer}
+.extra-related-section button span{flex:1}.extra-related-section em,.extra-related-card em{font-style:normal;font-size:22px;color:#e9c78b}
+.extra-related-strip{margin:30px 0 10px;clear:both}.extra-related-row{display:grid;gap:10px}
+.extra-related-card{padding:8px 12px 8px 8px}.extra-related-card img,.extra-related-card .extra-poster-placeholder{width:54px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;flex:0 0 auto;display:grid;place-items:center;font-size:9px;background:#05070b}
+.extra-related-card>span{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}.extra-related-card b{font-size:10px;color:#e9c78b;letter-spacing:.14em}.extra-related-card strong{font-weight:700;font-size:14px;line-height:1.25;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* v8.17 · EL AUTOR */
+.information-portal.author .author-ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.author-page .author-layout{display:flex;flex-direction:column;gap:22px;margin-top:18px}
+.author-page .author-photo img{display:block;width:min(100%,360px);margin:0 auto;border-radius:12px;border:1px solid rgba(255,255,255,.14);box-shadow:0 16px 40px #000a}
+.author-page .author-text p{margin:0 0 16px;font-size:15px;line-height:1.7;color:#c7ced8;text-align:justify}
+.author-page .author-text b{color:#eef2f7}.author-page .author-text a{color:#eef2f7;font-weight:800;text-decoration:underline}
+.author-page .author-quote{margin:22px 0 0;padding:0;border:0;font-style:italic;font-weight:800;font-size:20px;line-height:1.35;color:#e9c78b;text-align:center}
