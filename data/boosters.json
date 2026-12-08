@@ -1,0 +1,48 @@
+{
+  "activeFree": "free-01",
+  "boosters": [
+    {
+      "id": "free-01",
+      "name": "FREE BOOSTER 01",
+      "type": "free",
+      "cardsPerPack": 3,
+      "cards": [
+        {
+          "storyId": "006",
+          "rarity": "Rara"
+        },
+        {
+          "storyId": "074",
+          "rarity": "Legendaria"
+        },
+        {
+          "storyId": "131",
+          "rarity": "Común"
+        },
+        {
+          "storyId": "001",
+          "rarity": "Común"
+        },
+        {
+          "storyId": "085",
+          "rarity": "Común"
+        },
+        {
+          "storyId": "083",
+          "rarity": "Común"
+        }
+      ],
+      "packImage": "assets/boosters/booster_front_1_free1.jpg",
+      "packTitle": "FREE BOOSTER",
+      "titleX": 50.0,
+      "titleY": 86.0,
+      "titleSize": 9.5,
+      "titleColor": "#f4dfb2",
+      "cardBack": "assets/boosters/cardback-1.webp",
+      "created": "2026-12-08",
+      "updated": "2026-12-08 02:13"
+    }
+  ],
+  "schema": 1,
+  "updated": "2026-12-08T01:13:52.786988+00:00"
+}
