@@ -17,7 +17,7 @@
     {
       "id": "mascota-03",
       "name": "Mascota 03",
-      "image": "assets/mascots/mascota-38.webp",
+      "image": "assets/mascots/mascota-43.webp",
       "active": true
     },
     {
@@ -29,7 +29,7 @@
     {
       "id": "mascota-08",
       "name": "Mascota 08",
-      "image": "assets/mascots/mascota-24.webp",
+      "image": "assets/mascots/mascota-46.webp",
       "active": true
     },
     {
@@ -41,31 +41,31 @@
     {
       "id": "mascota-11",
       "name": "Mascota 11",
-      "image": "assets/mascots/mascota-37.webp",
+      "image": "assets/mascots/mascota-44.webp",
       "active": true
     },
     {
       "id": "mascota-12",
       "name": "Mascota 12",
-      "image": "assets/mascots/mascota-36.webp",
+      "image": "assets/mascots/mascota-41.webp",
       "active": true
     },
     {
       "id": "mascota-13",
       "name": "Mascota 13",
-      "image": "assets/mascots/mascota-31.webp",
+      "image": "assets/mascots/mascota-42.webp",
       "active": true
     },
     {
       "id": "mascota-14",
       "name": "Mascota 14",
-      "image": "assets/mascots/mascota-33.webp",
+      "image": "assets/mascots/mascota-47.webp",
       "active": true
     },
     {
       "id": "mascota-15",
       "name": "Mascota 15",
-      "image": "assets/mascots/mascota-32.webp",
+      "image": "assets/mascots/mascota-45.webp",
       "active": true
     },
     {
@@ -77,7 +77,7 @@
     {
       "id": "mascota-17",
       "name": "Mascota 17",
-      "image": "assets/mascots/mascota-35.webp",
+      "image": "assets/mascots/mascota-48.webp",
       "active": true
     },
     {
@@ -89,5 +89,5 @@
   ],
   "infoImage": "assets/mascots/mascota-00.webp",
   "schema": 1,
-  "updated": "2026-12-08T23:28:54.128258+00:00"
+  "updated": "2026-12-09T00:21:28.550290+00:00"
 }
