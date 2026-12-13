@@ -1,11 +1,11 @@
 {
-  "nextStoryDate": "2026-12-13",
+  "nextStoryDate": "2026-12-20",
   "nextStoryTime": "18:00",
   "portals": {
     "micro": true,
     "games": true
   },
-  "schema": 1,
   "featuredStoryId": "074",
-  "updated": "2026-12-13T10:34:07.491271+00:00"
+  "schema": 1,
+  "updated": "2026-12-13T10:34:43.819160+00:00"
 }
