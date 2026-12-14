@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T02:01:08.659208+00:00",
+  "updated": "2026-12-14T01:46:45.724555+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -20824,6 +20824,1761 @@
       },
       "mirroredAt": "2026-12-06T17:05:18.678835+00:00",
       "checkedAt": "2026-12-06T17:05:18.678835+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-089_orig.jpg": {
+      "path": "assets/blog/media/nl-089_orig.jpg",
+      "bytes": 250810,
+      "blobSha": "84676d335063d6da9f828045671734c6a7ae2505",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-088_orig.jpg": {
+      "path": "assets/blog/media/nl-088_orig.jpg",
+      "bytes": 264806,
+      "blobSha": "eef46267dbf0987ab825013ab8e0b5add9737795",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-087_orig.jpg": {
+      "path": "assets/blog/media/nl-087_orig.jpg",
+      "bytes": 218082,
+      "blobSha": "e506609117d485866b8b2e7b90114ecfac263970",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-086_orig.jpg": {
+      "path": "assets/blog/media/nl-086_orig.jpg",
+      "bytes": 265856,
+      "blobSha": "44f35d169fb6a1bca20c3fc797fc4b7a737da1ee",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-085_orig.jpg": {
+      "path": "assets/blog/media/nl-085_orig.jpg",
+      "bytes": 204082,
+      "blobSha": "b88497416eaf785cd066cc69ea3bfd025e6acb80",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-084_orig.jpg": {
+      "path": "assets/blog/media/nl-084_orig.jpg",
+      "bytes": 228695,
+      "blobSha": "7bbdb997bad3e998eb34f7104b9e9acb91cb829c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/xperience-1-knigo-halloween26-social-11-v1_orig.jpg": {
+      "path": "assets/blog/media/xperience-1-knigo-halloween26-social-11-v1_orig.jpg",
+      "bytes": 293599,
+      "blobSha": "036d9693baef3cbcfcc8e00be17f2d9c26207471",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/00-tapa_orig.jpg": {
+      "path": "assets/blog/media/00-tapa_orig.jpg",
+      "bytes": 183714,
+      "blobSha": "b0a065199b7c168b0e4348eb9579c861e493578b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/02_orig.jpg": {
+      "path": "assets/blog/media/02_orig.jpg",
+      "bytes": 255601,
+      "blobSha": "567b4830829f93f36e9568958147838134aea52e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/04_orig.jpg": {
+      "path": "assets/blog/media/04_orig.jpg",
+      "bytes": 226182,
+      "blobSha": "dc4688595738f09c902bcef2c66e05ca3fc72ba6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/05_orig.jpg": {
+      "path": "assets/blog/media/05_orig.jpg",
+      "bytes": 251507,
+      "blobSha": "e4beacd3b27979d4a5d09ff5fb1e1671573450ef",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/07-knigo_orig.jpg": {
+      "path": "assets/blog/media/07-knigo_orig.jpg",
+      "bytes": 179971,
+      "blobSha": "c8cc7194e7ac357ad1e949ab793594541ac98d5d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/08_orig.jpg": {
+      "path": "assets/blog/media/08_orig.jpg",
+      "bytes": 268094,
+      "blobSha": "74b86591fcfb31c92997a40c5230aa66541dd187",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/11_orig.jpg": {
+      "path": "assets/blog/media/11_orig.jpg",
+      "bytes": 279517,
+      "blobSha": "d7603003d38632bac5e44e79182956db28392fe1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/12_orig.jpg": {
+      "path": "assets/blog/media/12_orig.jpg",
+      "bytes": 192814,
+      "blobSha": "fbcce2c43ac5f0995f8f63250d6272e9c821fa42",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-083_orig.jpg": {
+      "path": "assets/blog/media/nl-083_orig.jpg",
+      "bytes": 241476,
+      "blobSha": "8394732de39083dc73350f4a1fd4516b82e5145e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-082_orig.jpg": {
+      "path": "assets/blog/media/nl-082_orig.jpg",
+      "bytes": 231257,
+      "blobSha": "d7051877985c49e0969f55ad0993f423b75f6f30",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-081_orig.jpg": {
+      "path": "assets/blog/media/nl-081_orig.jpg",
+      "bytes": 269882,
+      "blobSha": "50f0eeffad3fc10aafbb24c9283b98d3f7adb916",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-080_orig.jpg": {
+      "path": "assets/blog/media/nl-080_orig.jpg",
+      "bytes": 331179,
+      "blobSha": "d334d8bf111deaab67d3f5a64f6a40515b2f6110",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-046-book6-portada_orig.jpg": {
+      "path": "assets/blog/media/26-post-046-book6-portada_orig.jpg",
+      "bytes": 215431,
+      "blobSha": "9a5c1515cbda554ee8d7a3ef63ac5e94163c3dea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-079_orig.jpg": {
+      "path": "assets/blog/media/nl-079_orig.jpg",
+      "bytes": 298920,
+      "blobSha": "5bab591355e9f1f4856eb19d557c0057f1e10441",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-078_orig.jpg": {
+      "path": "assets/blog/media/nl-078_orig.jpg",
+      "bytes": 272000,
+      "blobSha": "77ccf916d760d5a6bd5391187904cc984636d25a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-077_orig.jpg": {
+      "path": "assets/blog/media/nl-077_orig.jpg",
+      "bytes": 274814,
+      "blobSha": "a662e60258ce70dcbabfd445803b987513a9e658",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-076_orig.jpg": {
+      "path": "assets/blog/media/nl-076_orig.jpg",
+      "bytes": 322130,
+      "blobSha": "6484076374a1c6ab157f579bb53556f90bc1aeff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-075_orig.jpg": {
+      "path": "assets/blog/media/nl-075_orig.jpg",
+      "bytes": 307815,
+      "blobSha": "123fe180d44b60108062b2bef109926874632d91",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-074_orig.jpg": {
+      "path": "assets/blog/media/nl-074_orig.jpg",
+      "bytes": 298188,
+      "blobSha": "3cf44bde3467cbdc460f5a8011ecf8a6cc0adf73",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-073_orig.jpg": {
+      "path": "assets/blog/media/nl-073_orig.jpg",
+      "bytes": 308683,
+      "blobSha": "173c59709c9061ac186ffc1f6ed8a49c8086a6a4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-031-checklist-book5_orig.jpg": {
+      "path": "assets/blog/media/26-post-031-checklist-book5_orig.jpg",
+      "bytes": 303171,
+      "blobSha": "ec79d7162a34fccf5e632a58c6e6b9fc0ed5329c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-072_orig.jpg": {
+      "path": "assets/blog/media/nl-072_orig.jpg",
+      "bytes": 333859,
+      "blobSha": "7f6c7736badcceb90da30ed7d3c86981ac9656c9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-030-book5-ya-a-la-venta_orig.jpg": {
+      "path": "assets/blog/media/26-post-030-book5-ya-a-la-venta_orig.jpg",
+      "bytes": 239682,
+      "blobSha": "27476c96554e55ef00b38b279daa09878442ff66",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-071_orig.jpg": {
+      "path": "assets/blog/media/nl-071_orig.jpg",
+      "bytes": 302784,
+      "blobSha": "41d5148ac372780f71b8029c21700211259639c1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-070b_orig.jpg": {
+      "path": "assets/blog/media/nl-070b_orig.jpg",
+      "bytes": 350414,
+      "blobSha": "d813e8dd46994d1591d99a5078bf25903f19759c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-069_orig.jpg": {
+      "path": "assets/blog/media/nl-069_orig.jpg",
+      "bytes": 248777,
+      "blobSha": "9922b201f04dfe92b41af1371d66bed0991c4e7b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-068_orig.jpg": {
+      "path": "assets/blog/media/nl-068_orig.jpg",
+      "bytes": 267483,
+      "blobSha": "9290f49eef506d50fb1fe507781b3cc161d68976",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-067_orig.jpg": {
+      "path": "assets/blog/media/nl-067_orig.jpg",
+      "bytes": 278211,
+      "blobSha": "46289c6e64cab1e0473ade7836a319e55fbd87ef",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-066_orig.jpg": {
+      "path": "assets/blog/media/nl-066_orig.jpg",
+      "bytes": 360494,
+      "blobSha": "455b41a5ad8f62926300ca0aabd60b5c95963d8f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-065_orig.jpg": {
+      "path": "assets/blog/media/nl-065_orig.jpg",
+      "bytes": 267263,
+      "blobSha": "39256c28d29b9e45e905e4c0a9f6bf164d00d9a7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-064_orig.jpg": {
+      "path": "assets/blog/media/nl-064_orig.jpg",
+      "bytes": 329239,
+      "blobSha": "5ed2621ff4d5888a897b275175b441ec2149b365",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-063_orig.jpg": {
+      "path": "assets/blog/media/nl-063_orig.jpg",
+      "bytes": 269709,
+      "blobSha": "27f95e94bbec89602fb481fe779148cddf38c661",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-062_orig.jpg": {
+      "path": "assets/blog/media/nl-062_orig.jpg",
+      "bytes": 278031,
+      "blobSha": "742aa532a802c0266ac5153928a901ad5f227d62",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-025-knigo_orig.jpg": {
+      "path": "assets/blog/media/26-post-025-knigo_orig.jpg",
+      "bytes": 253099,
+      "blobSha": "ddd86cd51a5c000566b4141ee104687c51a1b608",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-061_orig.jpg": {
+      "path": "assets/blog/media/nl-061_orig.jpg",
+      "bytes": 296833,
+      "blobSha": "7ec948809f34e0ce5db5ddbce0b5c81e8d4fd866",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-024-book5-portada_orig.jpg": {
+      "path": "assets/blog/media/26-post-024-book5-portada_orig.jpg",
+      "bytes": 223255,
+      "blobSha": "c4c3ea6447f844c30e1c6c88204fa38db76471cb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-060_orig.jpg": {
+      "path": "assets/blog/media/nl-060_orig.jpg",
+      "bytes": 274789,
+      "blobSha": "f32c195487baa0017bf29c8422461151db19dee5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-059_orig.jpg": {
+      "path": "assets/blog/media/nl-059_orig.jpg",
+      "bytes": 274830,
+      "blobSha": "011f2979bcf6c54a5a541220b8f6a0eec0a194ce",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-058_orig.jpg": {
+      "path": "assets/blog/media/nl-058_orig.jpg",
+      "bytes": 281814,
+      "blobSha": "e5033f96a56cbe40a2813dd4cdc380625d37718c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-018-checklist-book4_orig.jpg": {
+      "path": "assets/blog/media/26-post-018-checklist-book4_orig.jpg",
+      "bytes": 268895,
+      "blobSha": "d45fba4e09d737e1ce4cfcfc719cc1dabcc8de44",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-057_orig.jpg": {
+      "path": "assets/blog/media/nl-057_orig.jpg",
+      "bytes": 319464,
+      "blobSha": "c027f886a87f9a840bab305cc768f2bd753e8e1a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-017-sant-jordi-2026_orig.jpg": {
+      "path": "assets/blog/media/26-post-017-sant-jordi-2026_orig.jpg",
+      "bytes": 312111,
+      "blobSha": "45323aff7a34994f8f2836dbf24a3b1e0187d6ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-056_orig.jpg": {
+      "path": "assets/blog/media/nl-056_orig.jpg",
+      "bytes": 257702,
+      "blobSha": "81e8743c9b1e3a3b9d9474f13db2535423b574a9",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-055_orig.jpg": {
+      "path": "assets/blog/media/nl-055_orig.jpg",
+      "bytes": 297693,
+      "blobSha": "b056c42342e7e1a79e5561c13ad97b8bea6b4e37",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-054_orig.jpg": {
+      "path": "assets/blog/media/nl-054_orig.jpg",
+      "bytes": 273061,
+      "blobSha": "a752a285dd2f91c9a6510ae87a6b68ef73faa692",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-053_orig.jpg": {
+      "path": "assets/blog/media/nl-053_orig.jpg",
+      "bytes": 293747,
+      "blobSha": "6b72539e6133892e5dbeca9a11dd74bb8d4c8fc4",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-052_orig.jpg": {
+      "path": "assets/blog/media/nl-052_orig.jpg",
+      "bytes": 255061,
+      "blobSha": "309d9573ffb7c8ac3e6281022489b3faf2d34fb0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-013-23marzo-primeraniversario_orig.jpg": {
+      "path": "assets/blog/media/26-post-013-23marzo-primeraniversario_orig.jpg",
+      "bytes": 249232,
+      "blobSha": "dc36070a316dfe4c2d481e69e1e0bdb30efe6021",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-051_orig.jpg": {
+      "path": "assets/blog/media/nl-051_orig.jpg",
+      "bytes": 216192,
+      "blobSha": "63613d090992bf64c89f042484f57292fc47cfec",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-050_orig.jpg": {
+      "path": "assets/blog/media/nl-050_orig.jpg",
+      "bytes": 252182,
+      "blobSha": "68bb8ca3c00cee3f8293daedeb612239c8e7b3df",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-049_orig.jpg": {
+      "path": "assets/blog/media/nl-049_orig.jpg",
+      "bytes": 288499,
+      "blobSha": "a6dcdb19d5b0c60d358ae1b6c6276cf6c3fd919a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-048_orig.jpg": {
+      "path": "assets/blog/media/nl-048_orig.jpg",
+      "bytes": 255564,
+      "blobSha": "668a0d63cee26ec21d390a6889235dd09b715f44",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-047_orig.jpg": {
+      "path": "assets/blog/media/nl-047_orig.jpg",
+      "bytes": 280780,
+      "blobSha": "eb035d3ce07494e030f8af73bcbd0666877b1e50",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-046_orig.jpg": {
+      "path": "assets/blog/media/nl-046_orig.jpg",
+      "bytes": 277668,
+      "blobSha": "bb06ae7df74c9f701196015d183e26ccb454fae3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/road-to-book-4.png": {
+      "path": "assets/blog/media/road-to-book-4.png",
+      "bytes": 64872,
+      "blobSha": "2e7726d6ecb0619142796505bf4fccb12f3b3c0f",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-045_orig.jpg": {
+      "path": "assets/blog/media/nl-045_orig.jpg",
+      "bytes": 272511,
+      "blobSha": "015e4512ec618b3d49f049c35172b80e9bd5aaf6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ico-book-4-1_orig.jpg": {
+      "path": "assets/blog/media/ico-book-4-1_orig.jpg",
+      "bytes": 107119,
+      "blobSha": "6a458f851fe5cc0bf045c280884609391d053acf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-044_orig.jpg": {
+      "path": "assets/blog/media/nl-044_orig.jpg",
+      "bytes": 296800,
+      "blobSha": "52e9339cf71d883086a0c3daa45465108bf26b1f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a4-checklist-books-123-v1_orig.jpg": {
+      "path": "assets/blog/media/a4-checklist-books-123-v1_orig.jpg",
+      "bytes": 372849,
+      "blobSha": "e6defee410dce8aefeb0e3ba28b29d26addd2a41",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-043_orig.jpg": {
+      "path": "assets/blog/media/nl-043_orig.jpg",
+      "bytes": 283362,
+      "blobSha": "ac70c0d9376a593c014adc93fcde71db895e3c19",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-003-book3-disponible-cipri-i-stjordi_orig.jpg": {
+      "path": "assets/blog/media/26-post-003-book3-disponible-cipri-i-stjordi_orig.jpg",
+      "bytes": 240130,
+      "blobSha": "1531b6d763636c774eac75380d1e73639496000f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-042b_orig.jpg": {
+      "path": "assets/blog/media/nl-042b_orig.jpg",
+      "bytes": 238506,
+      "blobSha": "09e1efe3476cdc1b39e8be1c3d637339c484ea4f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-041_orig.jpg": {
+      "path": "assets/blog/media/nl-041_orig.jpg",
+      "bytes": 255331,
+      "blobSha": "beb2f5d26d7332d4eaecafaa926dc557e8b7aa79",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-040_orig.jpg": {
+      "path": "assets/blog/media/nl-040_orig.jpg",
+      "bytes": 308214,
+      "blobSha": "61fa527b1b86c7e6c6b5a0ab27070ec807650a36",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-036-christmas25_orig.jpg": {
+      "path": "assets/blog/media/25-post-036-christmas25_orig.jpg",
+      "bytes": 305739,
+      "blobSha": "5b8e3ea3e3caef2e3fdf257ee38c66bca641db4c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-039_orig.jpg": {
+      "path": "assets/blog/media/nl-039_orig.jpg",
+      "bytes": 303457,
+      "blobSha": "27db0b7f6df33be0e43a9e61e085ec9fd867b997",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-035-book3-ya-a-la-venta_orig.jpg": {
+      "path": "assets/blog/media/25-post-035-book3-ya-a-la-venta_orig.jpg",
+      "bytes": 258661,
+      "blobSha": "e095f8c53c157442fa9066e5273f7da92c9697ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-038_orig.jpg": {
+      "path": "assets/blog/media/nl-038_orig.jpg",
+      "bytes": 338366,
+      "blobSha": "d67110141833e82a36d22dd6b4702c71595e15b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-037_orig.jpg": {
+      "path": "assets/blog/media/nl-037_orig.jpg",
+      "bytes": 279922,
+      "blobSha": "eb4317d4b4670b698167757d1c617e2e5da7db0c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-036_orig.jpg": {
+      "path": "assets/blog/media/nl-036_orig.jpg",
+      "bytes": 294080,
+      "blobSha": "5741ec7bbca4ca3fb56ca857d78e3cad5ddfc4c0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-035_orig.jpg": {
+      "path": "assets/blog/media/nl-035_orig.jpg",
+      "bytes": 284265,
+      "blobSha": "7a822e7a06c8ba4814314d393a3d9dee123a8504",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-034_orig.jpg": {
+      "path": "assets/blog/media/nl-034_orig.jpg",
+      "bytes": 309007,
+      "blobSha": "dcd1e455ac90df1182d6a746e3be2211e3a78dfa",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-033_orig.jpg": {
+      "path": "assets/blog/media/nl-033_orig.jpg",
+      "bytes": 243514,
+      "blobSha": "01c653a803c9457effdd2f293f77636ae90b1af6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-032_orig.jpg": {
+      "path": "assets/blog/media/nl-032_orig.jpg",
+      "bytes": 301003,
+      "blobSha": "c4e55a1ccf368f1262bd3ae02a912fca247eba13",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-031-descubre-estacion-periastro_orig.jpg": {
+      "path": "assets/blog/media/25-post-031-descubre-estacion-periastro_orig.jpg",
+      "bytes": 235434,
+      "blobSha": "f4dda715b3918d7c57809f7f695ac67d5d6506ab",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-030-halloween25_orig.jpg": {
+      "path": "assets/blog/media/25-post-030-halloween25_orig.jpg",
+      "bytes": 266792,
+      "blobSha": "851e526703800598d32e7b57def6e54d7e7116ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-031_orig.jpg": {
+      "path": "assets/blog/media/nl-031_orig.jpg",
+      "bytes": 266315,
+      "blobSha": "1178feb90ee162f44bb13080f5f3125191dc8fcf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-030_orig.jpg": {
+      "path": "assets/blog/media/nl-030_orig.jpg",
+      "bytes": 281736,
+      "blobSha": "2fab797f4347ee5498467ec9d19f6c590abff302",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-029-book2-disponible-cipri-i-stjordi_orig.jpg": {
+      "path": "assets/blog/media/25-post-029-book2-disponible-cipri-i-stjordi_orig.jpg",
+      "bytes": 253279,
+      "blobSha": "b6f86fcb4c871d17f9653be1a16086fc90b9208d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-029_orig.jpg": {
+      "path": "assets/blog/media/nl-029_orig.jpg",
+      "bytes": 290499,
+      "blobSha": "994126c0507516370d1f829d8c712f2f02d68632",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-028_orig.jpg": {
+      "path": "assets/blog/media/nl-028_orig.jpg",
+      "bytes": 259313,
+      "blobSha": "055fb847be1092cd98006a5b94bcee78a003f48a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-028-cover-book-3_orig.jpg": {
+      "path": "assets/blog/media/25-post-028-cover-book-3_orig.jpg",
+      "bytes": 185914,
+      "blobSha": "de60f822d96861e0662f6b76156b27c640a160b8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-027_orig.jpg": {
+      "path": "assets/blog/media/nl-027_orig.jpg",
+      "bytes": 283923,
+      "blobSha": "27c443884c9f0750feb794e8344eb6ac830a88b0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-027-sagas_orig.jpg": {
+      "path": "assets/blog/media/25-post-027-sagas_orig.jpg",
+      "bytes": 194083,
+      "blobSha": "0f320bff0ce613193ce8ed33d201e0951684e312",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-026_orig.jpg": {
+      "path": "assets/blog/media/nl-026_orig.jpg",
+      "bytes": 234646,
+      "blobSha": "dc0c771476755c6ae727dfd5669040dd4910d96e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-025_orig.jpg": {
+      "path": "assets/blog/media/nl-025_orig.jpg",
+      "bytes": 270315,
+      "blobSha": "b7420355095448ba7152dad7d87905956384b02c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-024_orig.jpg": {
+      "path": "assets/blog/media/nl-024_orig.jpg",
+      "bytes": 322301,
+      "blobSha": "6a42be19bbdd93e8bdc3e7b3093e405007a981cd",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-025-book2-ya-a-la-venta_orig.jpg": {
+      "path": "assets/blog/media/25-post-025-book2-ya-a-la-venta_orig.jpg",
+      "bytes": 270155,
+      "blobSha": "1973971713c82bb36ec3652ffbfc73c56baa39c5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-023_orig.jpg": {
+      "path": "assets/blog/media/nl-023_orig.jpg",
+      "bytes": 263563,
+      "blobSha": "55fa6f662ff6fc9b5037fe4203d8b91b981e280f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-022_orig.jpg": {
+      "path": "assets/blog/media/nl-022_orig.jpg",
+      "bytes": 264400,
+      "blobSha": "0f4d62b73ee38e81f6f7744e47fb6b98efb618dc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-024-sant-jordi_orig.jpg": {
+      "path": "assets/blog/media/25-post-024-sant-jordi_orig.jpg",
+      "bytes": 269659,
+      "blobSha": "6f54125a9e85c4fd5cafe0e54ac23e39ba10ffff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-021_orig.jpg": {
+      "path": "assets/blog/media/nl-021_orig.jpg",
+      "bytes": 250987,
+      "blobSha": "afa9961aa21968dc0b345f2b8fd40fffba25f567",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-020_orig.jpg": {
+      "path": "assets/blog/media/nl-020_orig.jpg",
+      "bytes": 275651,
+      "blobSha": "879620d9bec9de771b66d9ff72e0adf19f1d65a7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-023-cipri_orig.jpg": {
+      "path": "assets/blog/media/25-post-023-cipri_orig.jpg",
+      "bytes": 274175,
+      "blobSha": "e6917906f0fb85c561a0d67b68ed40819ade0b74",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-019_orig.jpg": {
+      "path": "assets/blog/media/nl-019_orig.jpg",
+      "bytes": 270916,
+      "blobSha": "84495446fcfef31dd3906cd30ffcf32e9dcdb8de",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-018_orig.jpg": {
+      "path": "assets/blog/media/nl-018_orig.jpg",
+      "bytes": 289875,
+      "blobSha": "7d19ba533d7e205194baf3a43e40180ba810db1c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-017_orig.jpg": {
+      "path": "assets/blog/media/nl-017_orig.jpg",
+      "bytes": 267332,
+      "blobSha": "8a5e419d3b827932d121a484d215b3463378bc0c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-016_orig.jpg": {
+      "path": "assets/blog/media/nl-016_orig.jpg",
+      "bytes": 293855,
+      "blobSha": "e79c332fa38ad02b84b43f4dd2e4d8c2ee8d3ce5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-015_orig.jpg": {
+      "path": "assets/blog/media/nl-015_orig.jpg",
+      "bytes": 294030,
+      "blobSha": "40d76ee13226adb55c6edc4ebfdde7b4a449710e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-014_orig.jpg": {
+      "path": "assets/blog/media/nl-014_orig.jpg",
+      "bytes": 348879,
+      "blobSha": "d6e0ef19ad28691331ff5e2fc02b8a1ff7472143",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-013b_orig.jpg": {
+      "path": "assets/blog/media/nl-013b_orig.jpg",
+      "bytes": 263189,
+      "blobSha": "39aae3d5c001fd8f2612e82f31864f088c5d5ac3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-009-cover-book2-b_orig.jpg": {
+      "path": "assets/blog/media/25-post-009-cover-book2-b_orig.jpg",
+      "bytes": 187380,
+      "blobSha": "4e26243f4983dffba97abe81537966c394028321",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-012b_orig.jpg": {
+      "path": "assets/blog/media/nl-012b_orig.jpg",
+      "bytes": 245948,
+      "blobSha": "e821ea49439a9a117d08138251c88385b9985636",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-011b_orig.jpg": {
+      "path": "assets/blog/media/nl-011b_orig.jpg",
+      "bytes": 270056,
+      "blobSha": "1491b09913600ff14b0a2c96fa2f234010534b04",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-010b_orig.jpg": {
+      "path": "assets/blog/media/nl-010b_orig.jpg",
+      "bytes": 221616,
+      "blobSha": "bdd4980f5fcc83d81f82d242e65f2820c8be703d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-010-tiktok_orig.jpg": {
+      "path": "assets/blog/media/25-post-010-tiktok_orig.jpg",
+      "bytes": 137811,
+      "blobSha": "579c69fa0eb24a40eeb40610f1d99be8870bfda1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-009d_orig.jpg": {
+      "path": "assets/blog/media/nl-009d_orig.jpg",
+      "bytes": 277329,
+      "blobSha": "61fa6205dbd45504104eb5f69b067a6f0585d4a3",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-017-num2-amazon-gratis-210525_orig.jpg": {
+      "path": "assets/blog/media/25-post-017-num2-amazon-gratis-210525_orig.jpg",
+      "bytes": 225941,
+      "blobSha": "3bb5b9329a4ffe8e4c7d103bac3f9708ea09f13d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-011-kindle-unlimited-1-disponible_orig.jpg": {
+      "path": "assets/blog/media/25-post-011-kindle-unlimited-1-disponible_orig.jpg",
+      "bytes": 201678,
+      "blobSha": "e71aaee7f5e954a9bf9dc0a0fff152ce50181b8e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-008b_orig.jpg": {
+      "path": "assets/blog/media/nl-008b_orig.jpg",
+      "bytes": 238095,
+      "blobSha": "4d8311b0f958047abcc5c58cb3380b8c39c2f00c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-003b_orig.jpg": {
+      "path": "assets/blog/media/25-post-003b_orig.jpg",
+      "bytes": 255835,
+      "blobSha": "3e00f9f9d0b4fd2ed068f8fe1910b020084f5d48",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-007b_orig.jpg": {
+      "path": "assets/blog/media/nl-007b_orig.jpg",
+      "bytes": 282568,
+      "blobSha": "1f85ae1838262f3cdb5cc86808ca1231536780ae",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/road-to-book-1-v3_orig.png": {
+      "path": "assets/blog/media/road-to-book-1-v3_orig.png",
+      "bytes": 660465,
+      "blobSha": "8a992dda8438cc55b1157f49d847d912e4caffe1",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-008-st-jordi-25_orig.jpg": {
+      "path": "assets/blog/media/25-post-008-st-jordi-25_orig.jpg",
+      "bytes": 207249,
+      "blobSha": "9aecbb32e467c3bbb23d9b993327af158d943724",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-006b_orig.jpg": {
+      "path": "assets/blog/media/nl-006b_orig.jpg",
+      "bytes": 275519,
+      "blobSha": "47f0706bf1afe71909de5569c9f94c9ce4c46f84",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-007_orig.jpg": {
+      "path": "assets/blog/media/25-post-007_orig.jpg",
+      "bytes": 237204,
+      "blobSha": "e27ab5b9e2c7ba36a862066ac516d0ce8f27284f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/disponible-en-amazon-1_orig.png": {
+      "path": "assets/blog/media/disponible-en-amazon-1_orig.png",
+      "bytes": 10572,
+      "blobSha": "c3dd615eb41ef56f7ada398fb5c3e562ef49f3b1",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-006_orig.jpg": {
+      "path": "assets/blog/media/25-post-006_orig.jpg",
+      "bytes": 219142,
+      "blobSha": "5fffbfa92e03effced1ffd639b9596076f590634",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-005b_orig.jpg": {
+      "path": "assets/blog/media/nl-005b_orig.jpg",
+      "bytes": 260178,
+      "blobSha": "2c9af111a490536cd001e82e025699c76d9565d6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-004b_orig.jpg": {
+      "path": "assets/blog/media/25-post-004b_orig.jpg",
+      "bytes": 216815,
+      "blobSha": "17166716184d4cc79a2d2a9f030baccd3d73238b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-004b_orig.jpg": {
+      "path": "assets/blog/media/nl-004b_orig.jpg",
+      "bytes": 265083,
+      "blobSha": "d25cabef6afbe2958db786fd3575ef9279b8bdbe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-003b_orig.jpg": {
+      "path": "assets/blog/media/nl-003b_orig.jpg",
+      "bytes": 211489,
+      "blobSha": "7d1d7ff3c061d46688276c0c5e9196446ed1b416",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-002b_orig.jpg": {
+      "path": "assets/blog/media/nl-002b_orig.jpg",
+      "bytes": 269506,
+      "blobSha": "569893843ac8ced5afb51d860bccc4c2aacac69b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-001_orig.jpg": {
+      "path": "assets/blog/media/25-post-001_orig.jpg",
+      "bytes": 187602,
+      "blobSha": "997c000120c34511456a3c3f5185f329398447c2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-002_orig.jpg": {
+      "path": "assets/blog/media/25-post-002_orig.jpg",
+      "bytes": 159861,
+      "blobSha": "c59774be0ef73d072db1e6d17e6ed9d24c3000b7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/skull-peubanner-1_orig.jpg": {
+      "path": "assets/blog/media/skull-peubanner-1_orig.jpg",
+      "bytes": 18971,
+      "blobSha": "87fbfa6252edf8b10a087c4c3f1bfd860b7d705d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-001b_orig.jpg": {
+      "path": "assets/blog/media/nl-001b_orig.jpg",
+      "bytes": 282124,
+      "blobSha": "a5e77a7342be6fcd82729685acd658f303324e12",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/top-web25-2_orig.png": {
+      "path": "assets/blog/media/top-web25-2_orig.png",
+      "bytes": 412820,
+      "blobSha": "8035b4e599ad61a066282efe6222ac9b2f06f8d8",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "blog"
+      },
+      "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
+      "checkedAt": "2026-12-14T01:46:45.724555+00:00",
       "source": "mirror"
     }
   },
