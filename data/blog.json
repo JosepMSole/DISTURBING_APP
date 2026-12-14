@@ -14,7 +14,7 @@
       "date": "2026-12-09",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-089_orig.jpg"
+        "assets/blog/media/nl-089_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter089"
@@ -25,7 +25,7 @@
       "date": "2026-12-02",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-088_orig.jpg"
+        "assets/blog/media/nl-088_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter088"
@@ -36,7 +36,7 @@
       "date": "2026-11-24",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-087_orig.jpg"
+        "assets/blog/media/nl-087_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter087"
@@ -47,7 +47,7 @@
       "date": "2026-11-18",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-086_orig.jpg"
+        "assets/blog/media/nl-086_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter086"
@@ -58,7 +58,7 @@
       "date": "2026-11-11",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-085_orig.jpg"
+        "assets/blog/media/nl-085_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter085"
@@ -69,7 +69,7 @@
       "date": "2026-11-05",
       "category": "Eventos",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-084_orig.jpg"
+        "assets/blog/media/nl-084_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter084"
@@ -80,20 +80,20 @@
       "date": "2026-11-02",
       "category": "Eventos",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/xperience-1-knigo-halloween26-social-11-v1_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/00-tapa_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/01_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/02_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/03_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/04_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/05_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/06_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/07-knigo_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/08_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/09_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/10_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/11_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/12_orig.jpg"
+        "assets/blog/media/xperience-1-knigo-halloween26-social-11-v1_orig.jpg",
+        "assets/blog/media/00-tapa_orig.jpg",
+        "assets/stories/211/01_orig.jpg",
+        "assets/blog/media/02_orig.jpg",
+        "assets/stories/211/03_orig.jpg",
+        "assets/blog/media/04_orig.jpg",
+        "assets/blog/media/05_orig.jpg",
+        "assets/stories/154/06_orig.jpg",
+        "assets/blog/media/07-knigo_orig.jpg",
+        "assets/blog/media/08_orig.jpg",
+        "assets/stories/211/09_orig.jpg",
+        "assets/stories/211/10_orig.jpg",
+        "assets/blog/media/11_orig.jpg",
+        "assets/blog/media/12_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/primer-disturbing-stories-experience"
@@ -104,8 +104,8 @@
       "date": "2026-10-27",
       "category": "Eventos",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-083_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/xperience-1-knigo-halloween26-social-11-v1_orig.jpg"
+        "assets/blog/media/nl-083_orig.jpg",
+        "assets/blog/media/xperience-1-knigo-halloween26-social-11-v1_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter083"
@@ -116,7 +116,7 @@
       "date": "2026-10-20",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-082_orig.jpg"
+        "assets/blog/media/nl-082_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter082"
@@ -127,7 +127,7 @@
       "date": "2026-10-13",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-081_orig.jpg"
+        "assets/blog/media/nl-081_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter081"
@@ -138,8 +138,8 @@
       "date": "2026-10-06",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-080_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-046-book6-portada_orig.jpg"
+        "assets/blog/media/nl-080_orig.jpg",
+        "assets/blog/media/26-post-046-book6-portada_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter080"
@@ -150,7 +150,7 @@
       "date": "2026-09-29",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-079_orig.jpg"
+        "assets/blog/media/nl-079_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter079"
@@ -161,7 +161,7 @@
       "date": "2026-09-22",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-078_orig.jpg"
+        "assets/blog/media/nl-078_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter078"
@@ -172,7 +172,7 @@
       "date": "2026-09-15",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-077_orig.jpg"
+        "assets/blog/media/nl-077_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter077"
@@ -183,7 +183,7 @@
       "date": "2026-09-08",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-076_orig.jpg"
+        "assets/blog/media/nl-076_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter076"
@@ -194,7 +194,7 @@
       "date": "2026-09-01",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-075_orig.jpg"
+        "assets/blog/media/nl-075_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter075"
@@ -205,7 +205,7 @@
       "date": "2026-08-25",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-074_orig.jpg"
+        "assets/blog/media/nl-074_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter074"
@@ -216,8 +216,8 @@
       "date": "2026-08-18",
       "category": "Checklist",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-073_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-031-checklist-book5_orig.jpg"
+        "assets/blog/media/nl-073_orig.jpg",
+        "assets/blog/media/26-post-031-checklist-book5_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter073"
@@ -228,8 +228,8 @@
       "date": "2026-08-11",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-072_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-030-book5-ya-a-la-venta_orig.jpg"
+        "assets/blog/media/nl-072_orig.jpg",
+        "assets/blog/media/26-post-030-book5-ya-a-la-venta_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter072"
@@ -240,7 +240,7 @@
       "date": "2026-08-04",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-071_orig.jpg"
+        "assets/blog/media/nl-071_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter071"
@@ -251,7 +251,7 @@
       "date": "2026-07-28",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-070b_orig.jpg"
+        "assets/blog/media/nl-070b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter070"
@@ -262,7 +262,7 @@
       "date": "2026-07-21",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-069_orig.jpg"
+        "assets/blog/media/nl-069_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter069"
@@ -273,7 +273,7 @@
       "date": "2026-07-14",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-068_orig.jpg"
+        "assets/blog/media/nl-068_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter068"
@@ -284,7 +284,7 @@
       "date": "2026-07-07",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-067_orig.jpg"
+        "assets/blog/media/nl-067_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter067"
@@ -295,7 +295,7 @@
       "date": "2026-06-30",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-066_orig.jpg"
+        "assets/blog/media/nl-066_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter066"
@@ -306,7 +306,7 @@
       "date": "2026-06-23",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-065_orig.jpg"
+        "assets/blog/media/nl-065_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter065"
@@ -317,7 +317,7 @@
       "date": "2026-06-16",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-064_orig.jpg"
+        "assets/blog/media/nl-064_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter064"
@@ -328,7 +328,7 @@
       "date": "2026-06-10",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-063_orig.jpg"
+        "assets/blog/media/nl-063_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter063"
@@ -339,8 +339,8 @@
       "date": "2026-06-03",
       "category": "Puntos de venta",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-062_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-025-knigo_orig.jpg"
+        "assets/blog/media/nl-062_orig.jpg",
+        "assets/blog/media/26-post-025-knigo_orig.jpg"
       ],
       "text": "Y un nuevo punto de venta autorizado en Llibreria KNIGÓ (L'Ametlla de Mar)",
       "source": "https://www.disturbingstories.com/blog/newsletter062"
@@ -351,8 +351,8 @@
       "date": "2026-05-26",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-061_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-024-book5-portada_orig.jpg"
+        "assets/blog/media/nl-061_orig.jpg",
+        "assets/blog/media/26-post-024-book5-portada_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter061"
@@ -363,7 +363,7 @@
       "date": "2026-05-19",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-060_orig.jpg"
+        "assets/blog/media/nl-060_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter060"
@@ -374,7 +374,7 @@
       "date": "2026-05-12",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-059_orig.jpg"
+        "assets/blog/media/nl-059_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter059"
@@ -385,8 +385,8 @@
       "date": "2026-05-05",
       "category": "Checklist",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-058_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-018-checklist-book4_orig.jpg"
+        "assets/blog/media/nl-058_orig.jpg",
+        "assets/blog/media/26-post-018-checklist-book4_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter058"
@@ -397,8 +397,8 @@
       "date": "2026-04-28",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-057_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-017-sant-jordi-2026_orig.jpg"
+        "assets/blog/media/nl-057_orig.jpg",
+        "assets/blog/media/26-post-017-sant-jordi-2026_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter057"
@@ -409,7 +409,7 @@
       "date": "2026-04-22",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-056_orig.jpg"
+        "assets/blog/media/nl-056_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter056"
@@ -420,7 +420,7 @@
       "date": "2026-04-14",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-055_orig.jpg"
+        "assets/blog/media/nl-055_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter055"
@@ -431,7 +431,7 @@
       "date": "2026-04-07",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-054_orig.jpg"
+        "assets/blog/media/nl-054_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter054"
@@ -442,7 +442,7 @@
       "date": "2026-03-31",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-053_orig.jpg"
+        "assets/blog/media/nl-053_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter053"
@@ -453,8 +453,8 @@
       "date": "2026-03-24",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-052_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-013-23marzo-primeraniversario_orig.jpg"
+        "assets/blog/media/nl-052_orig.jpg",
+        "assets/blog/media/26-post-013-23marzo-primeraniversario_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter052"
@@ -465,7 +465,7 @@
       "date": "2026-03-17",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-051_orig.jpg"
+        "assets/blog/media/nl-051_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter051"
@@ -476,7 +476,7 @@
       "date": "2026-03-12",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-050_orig.jpg"
+        "assets/blog/media/nl-050_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter050"
@@ -487,7 +487,7 @@
       "date": "2026-03-03",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-049_orig.jpg"
+        "assets/blog/media/nl-049_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter049"
@@ -498,7 +498,7 @@
       "date": "2026-02-24",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-048_orig.jpg"
+        "assets/blog/media/nl-048_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter048"
@@ -509,7 +509,7 @@
       "date": "2026-02-17",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-047_orig.jpg"
+        "assets/blog/media/nl-047_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter047"
@@ -520,8 +520,8 @@
       "date": "2026-02-10",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-046_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/road-to-book-4.png"
+        "assets/blog/media/nl-046_orig.jpg",
+        "assets/blog/media/road-to-book-4.png"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter046"
@@ -532,8 +532,8 @@
       "date": "2026-02-08",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-045_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ico-book-4-1_orig.jpg"
+        "assets/blog/media/nl-045_orig.jpg",
+        "assets/blog/media/ico-book-4-1_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter045"
@@ -544,8 +544,8 @@
       "date": "2026-01-29",
       "category": "Checklist",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-044_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a4-checklist-books-123-v1_orig.jpg"
+        "assets/blog/media/nl-044_orig.jpg",
+        "assets/blog/media/a4-checklist-books-123-v1_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter44"
@@ -556,8 +556,8 @@
       "date": "2026-01-20",
       "category": "Puntos de venta",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-043_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/26-post-003-book3-disponible-cipri-i-stjordi_orig.jpg"
+        "assets/blog/media/nl-043_orig.jpg",
+        "assets/blog/media/26-post-003-book3-disponible-cipri-i-stjordi_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter043"
@@ -568,7 +568,7 @@
       "date": "2026-01-13",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-042b_orig.jpg"
+        "assets/blog/media/nl-042b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter042"
@@ -579,7 +579,7 @@
       "date": "2026-01-06",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-041_orig.jpg"
+        "assets/blog/media/nl-041_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter041"
@@ -590,7 +590,7 @@
       "date": "2025-12-30",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-040_orig.jpg"
+        "assets/blog/media/nl-040_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter040"
@@ -601,7 +601,7 @@
       "date": "2025-12-25",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-036-christmas25_orig.jpg"
+        "assets/blog/media/25-post-036-christmas25_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/navidades-2025"
@@ -612,8 +612,8 @@
       "date": "2025-12-23",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-039_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-035-book3-ya-a-la-venta_orig.jpg"
+        "assets/blog/media/nl-039_orig.jpg",
+        "assets/blog/media/25-post-035-book3-ya-a-la-venta_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter-039"
@@ -624,7 +624,7 @@
       "date": "2025-12-17",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-038_orig.jpg"
+        "assets/blog/media/nl-038_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter038"
@@ -635,7 +635,7 @@
       "date": "2025-12-09",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-037_orig.jpg"
+        "assets/blog/media/nl-037_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter037"
@@ -646,7 +646,7 @@
       "date": "2025-12-07",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-036_orig.jpg"
+        "assets/blog/media/nl-036_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter036"
@@ -657,7 +657,7 @@
       "date": "2025-11-25",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-035_orig.jpg"
+        "assets/blog/media/nl-035_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter035"
@@ -668,7 +668,7 @@
       "date": "2025-11-18",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-034_orig.jpg"
+        "assets/blog/media/nl-034_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter034"
@@ -679,7 +679,7 @@
       "date": "2025-11-11",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-033_orig.jpg"
+        "assets/blog/media/nl-033_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter033"
@@ -690,8 +690,8 @@
       "date": "2025-11-08",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-032_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-031-descubre-estacion-periastro_orig.jpg"
+        "assets/blog/media/nl-032_orig.jpg",
+        "assets/blog/media/25-post-031-descubre-estacion-periastro_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter032"
@@ -702,7 +702,7 @@
       "date": "2025-10-31",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-030-halloween25_orig.jpg"
+        "assets/blog/media/25-post-030-halloween25_orig.jpg"
       ],
       "text": "¡Hoy es día de Fiesta en la Disturbing Zone! 🎃\n¡Celébralo con nosotros y déjate arrastrar por el terror de la lectura! 👻 📖",
       "source": "https://www.disturbingstories.com/blog/halloween2025"
@@ -713,7 +713,7 @@
       "date": "2025-10-28",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-031_orig.jpg"
+        "assets/blog/media/nl-031_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter031"
@@ -724,7 +724,7 @@
       "date": "2025-10-24",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-030_orig.jpg"
+        "assets/blog/media/nl-030_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter030"
@@ -735,7 +735,7 @@
       "date": "2025-10-24",
       "category": "Puntos de venta",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-029-book2-disponible-cipri-i-stjordi_orig.jpg"
+        "assets/blog/media/25-post-029-book2-disponible-cipri-i-stjordi_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/libro2-disponible-fisicamente"
@@ -746,7 +746,7 @@
       "date": "2025-10-14",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-029_orig.jpg"
+        "assets/blog/media/nl-029_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter029"
@@ -757,8 +757,8 @@
       "date": "2025-10-07",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-028_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-028-cover-book-3_orig.jpg"
+        "assets/blog/media/nl-028_orig.jpg",
+        "assets/blog/media/25-post-028-cover-book-3_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter028"
@@ -769,8 +769,8 @@
       "date": "2025-10-01",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-027_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-027-sagas_orig.jpg"
+        "assets/blog/media/nl-027_orig.jpg",
+        "assets/blog/media/25-post-027-sagas_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter027"
@@ -781,7 +781,7 @@
       "date": "2025-09-25",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-026_orig.jpg"
+        "assets/blog/media/nl-026_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter026"
@@ -792,7 +792,7 @@
       "date": "2025-09-17",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-025_orig.jpg"
+        "assets/blog/media/nl-025_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter025"
@@ -803,7 +803,7 @@
       "date": "2025-09-14",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-024_orig.jpg"
+        "assets/blog/media/nl-024_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter024"
@@ -814,7 +814,7 @@
       "date": "2025-09-08",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-025-book2-ya-a-la-venta_orig.jpg"
+        "assets/blog/media/25-post-025-book2-ya-a-la-venta_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/libro2-ya-disponible"
@@ -825,7 +825,7 @@
       "date": "2025-09-02",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-023_orig.jpg"
+        "assets/blog/media/nl-023_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter023"
@@ -836,7 +836,7 @@
       "date": "2025-08-26",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-022_orig.jpg"
+        "assets/blog/media/nl-022_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter022"
@@ -847,7 +847,7 @@
       "date": "2025-08-22",
       "category": "Puntos de venta",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-024-sant-jordi_orig.jpg"
+        "assets/blog/media/25-post-024-sant-jordi_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/llibreria-sant-jordi-segundo-punto-de-venta"
@@ -858,7 +858,7 @@
       "date": "2025-08-19",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-021_orig.jpg"
+        "assets/blog/media/nl-021_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter021"
@@ -869,7 +869,7 @@
       "date": "2025-08-12",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-020_orig.jpg"
+        "assets/blog/media/nl-020_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter020"
@@ -880,7 +880,7 @@
       "date": "2025-08-08",
       "category": "Puntos de venta",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-023-cipri_orig.jpg"
+        "assets/blog/media/25-post-023-cipri_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/papereria-cipri-primer-punto-de-venta"
@@ -891,7 +891,7 @@
       "date": "2025-08-05",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-019_orig.jpg"
+        "assets/blog/media/nl-019_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter019"
@@ -902,7 +902,7 @@
       "date": "2025-08-01",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-018_orig.jpg"
+        "assets/blog/media/nl-018_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter018"
@@ -913,7 +913,7 @@
       "date": "2025-07-28",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-017_orig.jpg"
+        "assets/blog/media/nl-017_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter017"
@@ -924,7 +924,7 @@
       "date": "2025-07-15",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-016_orig.jpg"
+        "assets/blog/media/nl-016_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter016"
@@ -935,7 +935,7 @@
       "date": "2025-07-08",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-015_orig.jpg"
+        "assets/blog/media/nl-015_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter015"
@@ -946,7 +946,7 @@
       "date": "2025-07-02",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-014_orig.jpg"
+        "assets/blog/media/nl-014_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter014"
@@ -957,8 +957,8 @@
       "date": "2025-06-24",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-013b_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-009-cover-book2-b_orig.jpg"
+        "assets/blog/media/nl-013b_orig.jpg",
+        "assets/blog/media/25-post-009-cover-book2-b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter013-portada-book2"
@@ -969,7 +969,7 @@
       "date": "2025-06-18",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-012b_orig.jpg"
+        "assets/blog/media/nl-012b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter012"
@@ -980,7 +980,7 @@
       "date": "2025-06-10",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-011b_orig.jpg"
+        "assets/blog/media/nl-011b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter011"
@@ -991,7 +991,7 @@
       "date": "2025-06-03",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-010b_orig.jpg"
+        "assets/blog/media/nl-010b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter010"
@@ -1002,7 +1002,7 @@
       "date": "2025-06-02",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-010-tiktok_orig.jpg"
+        "assets/blog/media/25-post-010-tiktok_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/nuevo-perfil-disponible-en-tiktok"
@@ -1013,7 +1013,7 @@
       "date": "2025-05-27",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-009d_orig.jpg"
+        "assets/blog/media/nl-009d_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter009"
@@ -1024,7 +1024,7 @@
       "date": "2025-05-21",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-017-num2-amazon-gratis-210525_orig.jpg"
+        "assets/blog/media/25-post-017-num2-amazon-gratis-210525_orig.jpg"
       ],
       "text": "¡Muchísimas gracias desde la Zona Perturbadora!\n¡Durante unas horas, hemos llegado a segundo eBook más descargado!",
       "source": "https://www.disturbingstories.com/blog/segundo-ebook-mas-descargado"
@@ -1035,7 +1035,7 @@
       "date": "2025-05-17",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-011-kindle-unlimited-1-disponible_orig.jpg"
+        "assets/blog/media/25-post-011-kindle-unlimited-1-disponible_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/libro1-con-kindle-unlimited"
@@ -1046,7 +1046,7 @@
       "date": "2025-05-13",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-008b_orig.jpg"
+        "assets/blog/media/nl-008b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter008"
@@ -1057,7 +1057,7 @@
       "date": "2025-05-02",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-003b_orig.jpg"
+        "assets/blog/media/25-post-003b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/desbloquea-las-5-stories-exclusivas-del-libro1"
@@ -1068,8 +1068,8 @@
       "date": "2025-04-29",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-007b_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/road-to-book-1-v3_orig.png"
+        "assets/blog/media/nl-007b_orig.jpg",
+        "assets/blog/media/road-to-book-1-v3_orig.png"
       ],
       "text": "Esta semana finaliza el período de:\n\nHasta el próximo \"Road to...\" habrá 1 solo newsletter cada 15 días.\n\nLibro #2 disponible en Halloween 2025",
       "source": "https://www.disturbingstories.com/blog/newsletter007"
@@ -1080,7 +1080,7 @@
       "date": "2025-04-23",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-008-st-jordi-25_orig.jpg"
+        "assets/blog/media/25-post-008-st-jordi-25_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/bona-diada-2025"
@@ -1091,7 +1091,7 @@
       "date": "2025-04-22",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-006b_orig.jpg"
+        "assets/blog/media/nl-006b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter006"
@@ -1102,8 +1102,8 @@
       "date": "2025-04-19",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-007_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/disponible-en-amazon-1_orig.png"
+        "assets/blog/media/25-post-007_orig.jpg",
+        "assets/blog/media/disponible-en-amazon-1_orig.png"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/libro1-ya-disponible"
@@ -1114,7 +1114,7 @@
       "date": "2025-04-18",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-006_orig.jpg"
+        "assets/blog/media/25-post-006_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/lista-disponible-en-spotify"
@@ -1125,7 +1125,7 @@
       "date": "2025-04-16",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-005b_orig.jpg"
+        "assets/blog/media/nl-005b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter005"
@@ -1136,7 +1136,7 @@
       "date": "2025-04-11",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-004b_orig.jpg"
+        "assets/blog/media/25-post-004b_orig.jpg"
       ],
       "text": "@disturbingzone",
       "source": "https://www.disturbingstories.com/blog/perfil-disponible-en-wattpad"
@@ -1147,7 +1147,7 @@
       "date": "2025-04-09",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-004b_orig.jpg"
+        "assets/blog/media/nl-004b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter004"
@@ -1158,7 +1158,7 @@
       "date": "2025-04-02",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-003b_orig.jpg"
+        "assets/blog/media/nl-003b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter003"
@@ -1169,7 +1169,7 @@
       "date": "2025-03-28",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-002b_orig.jpg"
+        "assets/blog/media/nl-002b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter002"
@@ -1180,9 +1180,9 @@
       "date": "2025-03-23",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-001_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/25-post-002_orig.jpg",
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/skull-peubanner-1_orig.jpg"
+        "assets/blog/media/25-post-001_orig.jpg",
+        "assets/blog/media/25-post-002_orig.jpg",
+        "assets/blog/media/skull-peubanner-1_orig.jpg"
       ],
       "text": "¡Sorpresa! ¡Vuelve DISTURBING STORIES!\n\nTras un tiempo en letargo, reajustando y reescribiendo, por fin llega la versión final del proyecto: ¡una colección de libros! Hoy empieza el camino hacia el primer libro, disponible a partir del 23/Abril/25\nMientras esperas, descubre dos nuevas stories cada domingo hasta entonces.\n\nDisfruta YA de las dos primeras:\n#036 – Coleccionista\n#002 – Carácteres (incluye versión AUDIO en 3 idiomas)\n\nDescubre ahora mismo la nueva web y explora el contenido, que verás cómo se amplía semana a semana:\nwww.disturbingstories.com\n\n¡BIENVENID@S A LA ZONA PERTURBADORA!",
       "source": "https://www.disturbingstories.com/blog/vuelve-disturbing-stories"
@@ -1193,7 +1193,7 @@
       "date": "2025-03-23",
       "category": "Newsletter",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/nl-001b_orig.jpg"
+        "assets/blog/media/nl-001b_orig.jpg"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/newsletter001"
@@ -1204,11 +1204,11 @@
       "date": "2025-02-17",
       "category": "",
       "images": [
-        "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/top-web25-2_orig.png"
+        "assets/blog/media/top-web25-2_orig.png"
       ],
       "text": "",
       "source": "https://www.disturbingstories.com/blog/bienvenids-a-la-zona-perturbadora"
     }
   ],
-  "updated": "2026-12-14T01:41:32.387456+00:00"
+  "updated": "2026-12-14T01:49:37.398477+00:00"
 }
