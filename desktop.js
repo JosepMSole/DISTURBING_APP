@@ -31,7 +31,7 @@
     if(panel&&toggle&&panel.classList.contains('hidden')&&!panel.dataset.dsOpened){panel.dataset.dsOpened='1';var y=window.scrollY;try{toggle.click()}catch(e){}requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},120)}
   }
 
-  /* v8.20 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
+  /* v8.21 · MASCOTAS (solo versión horizontal) · data/mascots.json (IMPORTER)
      - HOME: una mascota al azar por cada inicio de la app (distinta de la del inicio anterior).
      - STORE, +INFO y DESBLOQUEAR STORY: otra mascota al azar cada vez que se entra (nunca la misma seguida).
      - TUTORIALES: siempre MASCOTA_00 (solo aparece ahí y no entra en el sorteo).
@@ -82,7 +82,7 @@
   }
   function boot(){
     apply();
-    /* v8.20 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
+    /* v8.21 · intro horizontal: si esta pantalla no usa la versión horizontal, se usa la intro vertical */
     var iv=document.getElementById('introVideo');if(iv&&iv.getAttribute('data-ds-intro-v')&&!isDesk()){iv.setAttribute('src',iv.getAttribute('data-ds-intro-v'));try{iv.load()}catch(e){}}
     loadMascot();
     var view=document.getElementById('view');
@@ -92,5 +92,5 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
 
-/* v8.20 · la barra de filtros de TODAS LAS STORIES solo tiene fondo cuando queda fija arriba */
+/* v8.21 · la barra de filtros de TODAS LAS STORIES solo tiene fondo cuando queda fija arriba */
 (function(){let raf=0;const chk=()=>{raf=0;const z=document.getElementById('storyFilterZone');if(!z||!document.documentElement.classList.contains('ds-desk'))return;const top=parseFloat(getComputedStyle(z).top)||0;z.classList.toggle('is-stuck',z.getBoundingClientRect().top<=top+1&&scrollY>0)};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(chk)},{passive:true});addEventListener('hashchange',()=>setTimeout(chk,300))})();
