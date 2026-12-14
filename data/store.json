@@ -13,6 +13,8 @@
       "url": "https://amzn.eu/d/6fH61MD",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-1-ccc01ab22b.webp",
+      "thumbSrc": "assets/store/imatge-portada-book-1---v13c---hq.jpg",
       "bookNumber": 1
     },
     {
@@ -23,6 +25,8 @@
       "url": "https://amzn.eu/d/6OrkNU2",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-2-4ab1c7d080.webp",
+      "thumbSrc": "assets/books/book-2-front.jpg",
       "bookNumber": 2
     },
     {
@@ -33,6 +37,8 @@
       "url": "https://amzn.eu/d/1ZCINFs",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-3-fe476ddd69.webp",
+      "thumbSrc": "assets/books/book-3-front.jpg",
       "bookNumber": 3
     },
     {
@@ -43,6 +49,8 @@
       "url": "https://amzn.eu/d/03BWQF0B",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-4-5568a7ab6b.webp",
+      "thumbSrc": "assets/books/book-4-front.jpg",
       "bookNumber": 4
     },
     {
@@ -53,6 +61,8 @@
       "url": "https://amzn.eu/d/0eaVJ9O0",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-5-22d53b941b.webp",
+      "thumbSrc": "assets/books/book-5-front.jpg",
       "bookNumber": 5
     },
     {
@@ -63,6 +73,8 @@
       "url": "https://amzn.eu/d/02F5queq",
       "buttonLabel": "",
       "badge": "",
+      "thumb": "assets/store/thumbs/book-6-7937c8f43c.webp",
+      "thumbSrc": "assets/books/book-6-front.jpg",
       "bookNumber": 6
     }
   ],
@@ -78,7 +90,9 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/q8SevC87mvYS2hGj6",
       "note": "",
-      "image": "assets/store/knigo---icon_square-v2.jpg"
+      "image": "assets/store/knigo---icon_square-v2.jpg",
+      "thumb": "assets/store/thumbs/llibreria-k-nigo-43fa4a9816.webp",
+      "thumbSrc": "assets/store/knigo---icon_square-v2.jpg"
     },
     {
       "id": "llibreria-sant-jordi",
@@ -91,7 +105,9 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/yPUi1X4SBUZeXgLd9",
       "note": "",
-      "image": "assets/store/st-jordi---icon_square-v2.jpg"
+      "image": "assets/store/st-jordi---icon_square-v2.jpg",
+      "thumb": "assets/store/thumbs/llibreria-sant-jordi-ff3716acb0.webp",
+      "thumbSrc": "assets/store/st-jordi---icon_square-v2.jpg"
     },
     {
       "id": "papereria-cipri",
@@ -104,9 +120,11 @@
       "website": "",
       "mapsUrl": "https://maps.app.goo.gl/pTj8kNF2CDDZNhDY7",
       "note": "",
-      "image": "assets/store/cipri---icon_square-2.jpg"
+      "image": "assets/store/cipri---icon_square-2.jpg",
+      "thumb": "assets/store/thumbs/papereria-cipri-b1de735b58.webp",
+      "thumbSrc": "assets/store/cipri---icon_square-2.jpg"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-07T19:53:03.505519+00:00"
+  "updated": "2026-12-14T16:59:53.252288+00:00"
 }
