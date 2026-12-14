@@ -9,7 +9,13 @@
       "trailer": "https://www.youtube.com/watch?v=ce00hoq7Z-M",
       "back": "./assets/books/book-5-back.jpg",
       "front": "./assets/books/book-5-front.jpg",
-      "spine": "./assets/books/book-5-spine.jpg"
+      "spine": "./assets/books/book-5-spine.jpg",
+      "frontThumb": "./assets/books/thumbs/book-5-front-f781878892.webp",
+      "frontThumbSrc": "./assets/books/book-5-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-5-back-776874b7cf.webp",
+      "backThumbSrc": "./assets/books/book-5-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-5-spine-9c35200b76.webp",
+      "spineThumbSrc": "./assets/books/book-5-spine.jpg"
     },
     "4": {
       "amazon": "https://amzn.eu/d/03BWQF0B",
@@ -17,7 +23,13 @@
       "trailer": "https://www.youtube.com/watch?v=SWT1IJcDt28&pp=0gcJCf4LAYcqIYzv",
       "back": "./assets/books/book-4-back.jpg",
       "front": "./assets/books/book-4-front.jpg",
-      "spine": "./assets/books/book-4-spine.jpg"
+      "spine": "./assets/books/book-4-spine.jpg",
+      "frontThumb": "./assets/books/thumbs/book-4-front-115be54ef8.webp",
+      "frontThumbSrc": "./assets/books/book-4-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-4-back-930d55b97c.webp",
+      "backThumbSrc": "./assets/books/book-4-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-4-spine-fce9a9f5b2.webp",
+      "spineThumbSrc": "./assets/books/book-4-spine.jpg"
     },
     "3": {
       "amazon": "https://amzn.eu/d/1ZCINFs",
@@ -25,7 +37,13 @@
       "trailer": "https://www.youtube.com/watch?v=0Id7gKN6uIM",
       "back": "./assets/books/book-3-back.jpg",
       "front": "./assets/books/book-3-front.jpg",
-      "spine": "./assets/books/book-3-spine.jpg"
+      "spine": "./assets/books/book-3-spine.jpg",
+      "frontThumb": "./assets/books/thumbs/book-3-front-0339770b5e.webp",
+      "frontThumbSrc": "./assets/books/book-3-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-3-back-9cedbc5b41.webp",
+      "backThumbSrc": "./assets/books/book-3-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-3-spine-1e69ea5ff6.webp",
+      "spineThumbSrc": "./assets/books/book-3-spine.jpg"
     },
     "2": {
       "amazon": "https://amzn.eu/d/6OrkNU2",
@@ -33,7 +51,13 @@
       "trailer": "https://www.youtube.com/watch?v=RUQgmhH0VTo",
       "back": "./assets/books/book-2-back.jpg",
       "front": "./assets/books/book-2-front.jpg",
-      "spine": "./assets/books/book-2-spine.jpg"
+      "spine": "./assets/books/book-2-spine.jpg",
+      "frontThumb": "./assets/books/thumbs/book-2-front-a8df3297ca.webp",
+      "frontThumbSrc": "./assets/books/book-2-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-2-back-30cc7730d0.webp",
+      "backThumbSrc": "./assets/books/book-2-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-2-spine-0d203844a4.webp",
+      "spineThumbSrc": "./assets/books/book-2-spine.jpg"
     },
     "1": {
       "amazon": "https://amzn.eu/d/6fH61MD",
@@ -41,7 +65,13 @@
       "trailer": "https://www.youtube.com/watch?v=4fvgmiuTrrg&pp=0gcJCf4LAYcqIYzv",
       "back": "./assets/books/book-1-back.jpg",
       "front": "./assets/books/book-1-front.jpg",
-      "spine": "./assets/books/book-1-spine.jpg"
+      "spine": "./assets/books/book-1-spine.jpg",
+      "frontThumb": "./assets/books/thumbs/book-1-front-443516a125.webp",
+      "frontThumbSrc": "./assets/books/book-1-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-1-back-6458be4e45.webp",
+      "backThumbSrc": "./assets/books/book-1-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-1-spine-ef07c62099.webp",
+      "spineThumbSrc": "./assets/books/book-1-spine.jpg"
     },
     "6": {
       "trailer": "https://youtu.be/GKtibKyXqvY",
@@ -49,8 +79,14 @@
       "front": "./assets/books/book-6-front.jpg",
       "spine": "./assets/books/book-6-spine.jpg",
       "amazon": "https://amzn.eu/d/02F5queq",
-      "back": "./assets/books/book-6-back.jpg"
+      "back": "./assets/books/book-6-back.jpg",
+      "frontThumb": "./assets/books/thumbs/book-6-front-2c47ced09a.webp",
+      "frontThumbSrc": "./assets/books/book-6-front.jpg",
+      "backThumb": "./assets/books/thumbs/book-6-back-3e424ff8f6.webp",
+      "backThumbSrc": "./assets/books/book-6-back.jpg",
+      "spineThumb": "./assets/books/thumbs/book-6-spine-43107224b2.webp",
+      "spineThumbSrc": "./assets/books/book-6-spine.jpg"
     }
   },
-  "updated": "2026-12-07T18:56:23.496425+00:00"
+  "updated": "2026-12-14T18:34:49.253458+00:00"
 }
