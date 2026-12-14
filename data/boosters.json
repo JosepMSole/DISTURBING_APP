@@ -42,9 +42,9 @@
       "cardBack": "assets/boosters/cardback-1.webp",
       "intro": "Para premiar tu interés, aquí tienes un sobre con **{CARTAS} STORIES EXCLUSIVAS**.\n\nCuando abras el sobre y gires las cartas, esas Stories serán disponibles para ti en tu cuenta.\n\n(En esta promoción hay un total de {TOTAL} cartas distintas)",
       "created": "2026-12-08",
-      "updated": "2026-12-14 18:05"
+      "updated": "2026-12-14 18:06"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-14T17:05:39.922329+00:00"
+  "updated": "2026-12-14T17:06:16.775783+00:00"
 }
