@@ -40,11 +40,11 @@
       "titleSize": 9.5,
       "titleColor": "#f4dfb2",
       "cardBack": "assets/boosters/cardback-1.webp",
-      "intro": "Para premiar tu interés, aquí tienes un sobre con **{CARTAS} STORIES EXCLUSIVAS**.\nCuando abras el sobre y gires las cartas, esas stories serán disponibles para ti en tu cuenta.\n\n(En esta promoción hay un total de {TOTAL} cartas distintas)",
+      "intro": "Para premiar tu interés, aquí tienes un sobre con **{CARTAS} STORIES EXCLUSIVAS**.\nCuando abras el sobre y gires las cartas, esas Stories serán disponibles para ti en tu cuenta.\n\n(En esta promoción hay un total de {TOTAL} cartas distintas)",
       "created": "2026-12-08",
-      "updated": "2026-12-14 03:45"
+      "updated": "2026-12-14 03:54"
     }
   ],
   "schema": 1,
-  "updated": "2026-12-14T02:45:07.486381+00:00"
+  "updated": "2026-12-14T02:54:14.198164+00:00"
 }
