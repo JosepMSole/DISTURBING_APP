@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T14:16:25.039466+00:00",
+  "updated": "2026-12-15T14:16:33.009546+00:00",
   "stories": [
     {
       "id": "074",
@@ -3220,7 +3220,7 @@
           "sagaId": "trilogia-del-coleccionista"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/eh8bAttm0jU",
+      "publicTeaser": "https://www.youtube.com/watch?v=eh8bAttm0jU",
       "mediaAssetTags": [
         {
           "mediaId": "eh8bAttm0jU",
