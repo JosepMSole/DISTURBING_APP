@@ -319,6 +319,27 @@
           "src": "assets/stories/020/4-proyectorr_orig.jpg",
           "alt": "Picture",
           "caption": ""
+        },
+        {
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/020/carrusel-1__b.jpg",
+              "name": "1_Мозг_b.jpg"
+            },
+            {
+              "src": "assets/stories/020/carrusel-2_1.jpg",
+              "name": "2_Мозг1.jpg"
+            },
+            {
+              "src": "assets/stories/020/carrusel-3_3.jpg",
+              "name": "3_Мозг3.jpg"
+            },
+            {
+              "src": "assets/stories/020/carrusel-4__b.jpg",
+              "name": "4_Мозг_b.jpg"
+            }
+          ]
         }
       ]
     },
