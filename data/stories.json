@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T14:44:28.240807+00:00",
+  "updated": "2026-12-15T14:44:36.263041+00:00",
   "stories": [
     {
       "id": "074",
@@ -2716,7 +2716,7 @@
       ],
       "features": [],
       "readTime": 6,
-      "publicTeaser": "https://www.youtube.com/embed/vZboKLqtqhA",
+      "publicTeaser": "https://www.youtube.com/watch?v=vZboKLqtqhA",
       "contentRelations": [
         {
           "src": "assets/stories/159/bannersaga_deltafiles---int-2.jpg",
