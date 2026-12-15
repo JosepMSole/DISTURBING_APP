@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T14:28:18.133180+00:00",
+  "updated": "2026-12-15T14:28:24.198159+00:00",
   "stories": [
     {
       "id": "074",
@@ -3326,12 +3326,6 @@
         "audio": {
           "en": true,
           "ca": true
-        }
-      },
-      "mediaTitleLocales": {
-        "audio": {
-          "ca": "Caràcters",
-          "en": "Characters"
         }
       },
       "contentRelations": []
