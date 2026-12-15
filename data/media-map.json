@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T01:46:45.724555+00:00",
+  "updated": "2026-12-15T00:32:40.205964+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11597,9 +11597,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/the-delta-files-2_1.jpg": {
-      "path": "assets/stories/159/the-delta-files-2_1.jpg",
-      "bytes": 128696,
-      "blobSha": "8a099f096997be5874dae053316d5cfb855e4628",
+      "path": "assets/stories/159/bannersaga_deltafiles---int.jpg",
+      "bytes": 887351,
+      "blobSha": "77eb83955c2c79a9fe58049c20e17cfdec0572c6",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11607,7 +11607,9 @@
       },
       "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
       "checkedAt": "2026-12-06T02:14:12.666387+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-15T00:32:40.204966+00:00",
+      "previousPath": "assets/stories/159/the-delta-files-2_1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/the-delta-files-2_orig.jpg": {
       "path": "assets/stories/009/the-delta-files-2_orig.jpg",
