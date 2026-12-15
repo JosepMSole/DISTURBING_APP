@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T15:31:52.691369+00:00",
+  "updated": "2026-12-15T15:45:00.175635+00:00",
   "stories": [
     {
       "id": "074",
@@ -3023,7 +3023,7 @@
         "extra",
         "video"
       ],
-      "readTime": 3,
+      "readTime": 4,
       "mediaDurations": {
         "video": 310
       },
@@ -3075,7 +3075,9 @@
           "en": "A Dissonant Christmas Tale",
           "es": "Un Cuento de Navidad Disonante"
         }
-      }
+      },
+      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/-kSCd0b1r-A"
     },
     {
       "id": "004",
