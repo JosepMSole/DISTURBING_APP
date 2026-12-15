@@ -118,7 +118,8 @@
         },
         {
           "type": "p",
-          "text": "+ INFO:"
+          "text": "\n+ INFO:",
+          "align": "center"
         },
         {
           "type": "link",
