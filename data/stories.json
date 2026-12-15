@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T14:16:33.009546+00:00",
+  "updated": "2026-12-15T14:28:10.248630+00:00",
   "stories": [
     {
       "id": "074",
@@ -3253,7 +3253,7 @@
       "features": [
         "audio"
       ],
-      "readTime": 2,
+      "readTime": 3,
       "mediaDurations": {
         "audio": 279
       },
@@ -3299,7 +3299,7 @@
           "ca": "youtube"
         }
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=75-yvBiiFfA",
+      "publicTeaser": "https://www.youtube.com/embed/75-yvBiiFfA",
       "mediaAssetTags": [
         {
           "mediaId": "wt5eCSZ3XTc",
@@ -3333,7 +3333,8 @@
           "ca": "Caràcters",
           "en": "Characters"
         }
-      }
+      },
+      "contentRelations": []
     }
   ]
 }

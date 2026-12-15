@@ -96,18 +96,17 @@
           "text": "—El castigo amparado dentro del Movimiento de Limpieza del Espacio Virtual ha concluido. El acusado será inmediatamente puesto en libertad tan pronto como recupere el sentido. Ninguno de sus bienes ni nada de su vida personal o laboral ha sido alterado. Resumen de la Condena Número 985 del Movimiento de Limpieza del Espacio Virtual: Total de caracteres impresos: 325. Fin del caso 2286-A1205-0985. Procedan a la extracción de éste módulo, y adelante con el siguiente acusado."
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/002/openart-image-ao8e2mrp-1739117875493-raw-psd.jpg",
-          "href": "assets/stories/002/openart-image-ao8e2mrp-1739117875493-raw-psd_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/002/openart-image-p3vctgpd-1739116898827-raw-psd.jpg",
-          "href": "assets/stories/002/openart-image-p3vctgpd-1739116898827-raw-psd_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/002/fila-002---frame-2.jpg",
+              "name": "002 - FRAME 2.jpg"
+            },
+            {
+              "src": "assets/stories/002/fila-002---frame-4.jpg",
+              "name": "002 - FRAME 4.jpg"
+            }
+          ]
         }
       ]
     },
