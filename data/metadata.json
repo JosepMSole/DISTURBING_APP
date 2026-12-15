@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T18:01:05.763890+00:00",
+  "updated": "2026-12-15T18:21:13.981814+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -294,7 +294,7 @@
     "020": {
       "id": "020",
       "title": "El Proyector Cerebral",
-      "synopsis": "La Doctora Kramer, una reputada investigadora en el campo de la neurociencia, está desarrollando un proyecto que va a revolucionar los estudios que tenemos sobre el cerebro humano...",
+      "synopsis": "La Doctora Kramer está desarrollando un proyecto que va a revolucionar los estudios que tenemos sobre el cerebro humano...",
       "cover": "assets/stories/020/poster.jpg",
       "featuredImage": "assets/stories/020/proyector-4b.jpg",
       "published": "2025-04-13",
@@ -305,7 +305,7 @@
         "Ciencia Ficción"
       ],
       "status": "published",
-      "updated": "2026-12-15T02:07:07.339167+00:00",
+      "updated": "2026-12-15T18:21:13.981814+00:00",
       "draftPending": false
     },
     "021": {

@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T18:01:12.954137+00:00",
+  "updated": "2026-12-15T18:21:13.536720+00:00",
   "stories": [
     {
       "id": "074",
@@ -2928,7 +2928,7 @@
       "categories": [
         "Ciencia Ficción"
       ],
-      "synopsis": "La Doctora Kramer, una reputada investigadora en el campo de la neurociencia, está desarrollando un proyecto que va a revolucionar los estudios que tenemos sobre el cerebro humano...",
+      "synopsis": "La Doctora Kramer está desarrollando un proyecto que va a revolucionar los estudios que tenemos sobre el cerebro humano...",
       "tabLabels": [
         "LEER",
         "PORTADA",
@@ -2939,7 +2939,7 @@
       ],
       "readTime": 12,
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=cfIbgDoKG8k",
+      "publicTeaser": "https://www.youtube.com/embed/cfIbgDoKG8k",
       "mediaAssetTags": [
         {
           "mediaId": "cfIbgDoKG8k",
