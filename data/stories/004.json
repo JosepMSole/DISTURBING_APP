@@ -252,6 +252,17 @@
           "href": "assets/player/images/momento-cero-5_orig.jpg",
           "alt": "",
           "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Esta Story forma parte de:"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/004/bannersaga_darklimitsprelude---int.jpg",
+          "sagaId": "dark-limits-prelude",
+          "alt": "",
+          "caption": ""
         }
       ]
     },
