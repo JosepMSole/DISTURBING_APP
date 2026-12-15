@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-14T19:03:52.466790+00:00",
+  "updated": "2026-12-15T00:23:17.045108+00:00",
   "stories": [
     {
       "id": "074",
@@ -3019,7 +3019,7 @@
         "audio",
         "extra"
       ],
-      "readTime": 4,
+      "readTime": 5,
       "mediaDurations": {
         "audio": 300
       },
@@ -3065,7 +3065,7 @@
           "ca": "youtube"
         }
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=dR7ZlDOQh4A",
+      "publicTeaser": "https://www.youtube.com/embed/dR7ZlDOQh4A",
       "mediaAssetTags": [
         {
           "mediaId": "EhIbBEnXL5s",
@@ -3104,7 +3104,8 @@
           "ca": "Dark Limits: Moment Zero",
           "en": "Dark Limits: Zero Moment"
         }
-      }
+      },
+      "contentRelations": []
     },
     {
       "id": "036",
