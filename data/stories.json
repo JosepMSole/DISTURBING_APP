@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T15:45:00.175635+00:00",
+  "updated": "2026-12-15T15:45:07.623472+00:00",
   "stories": [
     {
       "id": "074",
@@ -3077,7 +3077,34 @@
         }
       },
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/embed/-kSCd0b1r-A"
+      "publicTeaser": "https://www.youtube.com/watch?v=-kSCd0b1r-A",
+      "mediaAssetTags": [
+        {
+          "mediaId": "vdP_EBOUZH0",
+          "kind": "video",
+          "locale": "es"
+        },
+        {
+          "mediaId": "h_wBe7hP3sU",
+          "kind": "video",
+          "locale": "es"
+        },
+        {
+          "mediaId": "LS_sSYiBKMc",
+          "kind": "video",
+          "locale": "es"
+        },
+        {
+          "mediaId": "cidT3jz-eKM",
+          "kind": "other",
+          "locale": "es"
+        },
+        {
+          "mediaId": "-kSCd0b1r-A",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "004",
