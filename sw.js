@@ -1,9 +1,9 @@
-// v8.26: imágenes en GitHub · INSTALL + User Vault safety + USER UI · caché PWA aislada y actualización network-first de contenido dinámico.
+// v8.27: imágenes en GitHub · INSTALL + User Vault safety + USER UI · caché PWA aislada y actualización network-first de contenido dinámico.
 const CACHE_PREFIX='disturbing-pwa-';
-/* v8.26 · caché de IMÁGENES permanente: no se borra al actualizar la app (otro prefijo). Stale-while-revalidate:
+/* v8.27 · caché de IMÁGENES permanente: no se borra al actualizar la app (otro prefijo). Stale-while-revalidate:
    la imagen sale al instante desde la caché y se revisa en segundo plano por si ha cambiado. */
 const MEDIA_CACHE='disturbing-media-v1',MEDIA_MAX=900;
-const CACHE=CACHE_PREFIX+'v8.26.0';
+const CACHE=CACHE_PREFIX+'v8.27.0';
 const CORE=['./','./index.html','./styles.css?v=7.7.0','./app.js?v=7.7.0','./manifest.webmanifest','./data/stories.json','./data/books.json','./data/sagas.json','./data/timeline.json','./data/extras.json','./data/player.json','./data/home.json','./data/home-highlights.json','./data/avatars.json','./data/user.json','./data/micropesadillas.json','./data/games.json','./data/legal.json','./supabase-config.js','./assets/app-icon.png','./assets/qr_app.png','./assets/storm-toggle.webm','./assets/storm-toggle-f0.webp','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-180.png','./favicon.ico','https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js','https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js','https://unpkg.com/jsqr@1.4.0/dist/jsQR.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(CORE.map(x=>c.add(x)))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&k.startsWith(CACHE_PREFIX)).map(k=>caches.delete(k)))).then(trimMedia))});
