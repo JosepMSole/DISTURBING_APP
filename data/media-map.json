@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T00:32:40.205964+00:00",
+  "updated": "2026-12-15T00:40:12.122142+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9868,9 +9868,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/la-trilogia-de-atlas-3_3.jpg": {
-      "path": "assets/stories/151/la-trilogia-de-atlas-3_3.jpg",
-      "bytes": 44812,
-      "blobSha": "92f331d0b5b8896ee3c336f8e9e75a51af87672e",
+      "path": "assets/stories/151/bannersaga_atlas---int.jpg",
+      "bytes": 583094,
+      "blobSha": "00979e101597a6bb47df408fa4b65700e64a6f97",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9878,7 +9878,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
       "checkedAt": "2026-12-06T02:09:26.019232+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-15T00:40:12.121143+00:00",
+      "previousPath": "assets/stories/151/la-trilogia-de-atlas-3_3.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/mcsuzan-classic-trilogy.jpg?1760290457": {
       "path": "assets/stories/160/mcsuzan-classic-trilogy.jpg",
