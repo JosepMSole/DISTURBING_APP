@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:53:43.442151+00:00",
+  "updated": "2026-12-15T00:55:19.408787+00:00",
   "stories": [
     {
       "id": "074",
@@ -2790,14 +2790,14 @@
       "features": [
         "audio"
       ],
-      "readTime": 7,
+      "readTime": 6,
       "mediaDurations": {
         "audio": 628
       },
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=WYpdZXQj4nw",
+      "publicTeaser": "https://www.youtube.com/embed/WYpdZXQj4nw",
       "contentRelations": [],
       "mediaAssetTags": [
         {
