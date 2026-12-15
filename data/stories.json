@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T20:56:52.181995+00:00",
+  "updated": "2026-12-15T20:56:59.674571+00:00",
   "stories": [
     {
       "id": "074",
@@ -2753,11 +2753,18 @@
       ],
       "features": [],
       "readTime": 7,
-      "publicTeaser": "https://www.youtube.com/embed/oY8HLVaUwfw",
+      "publicTeaser": "https://www.youtube.com/watch?v=oY8HLVaUwfw",
       "contentRelations": [
         {
           "src": "assets/stories/158/la-trilogia-de-atlas-3_2.jpg",
           "sagaId": "la-trilogia-de-atlas"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "oY8HLVaUwfw",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
