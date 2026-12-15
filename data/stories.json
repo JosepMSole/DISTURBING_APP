@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:33:17.209234+00:00",
+  "updated": "2026-12-15T00:42:17.893227+00:00",
   "stories": [
     {
       "id": "074",
@@ -2898,7 +2898,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 4
+      "readTime": 6,
+      "contentRelations": [
+        {
+          "src": "assets/stories/151/bannersaga_atlas---int.jpg",
+          "sagaId": "la-trilogia-de-atlas"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/zQ60K8syg8c"
     },
     {
       "id": "040",

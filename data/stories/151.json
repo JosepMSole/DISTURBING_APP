@@ -191,9 +191,10 @@
         },
         {
           "type": "image_link",
-          "src": "assets/stories/151/la-trilogia-de-atlas-3_3.jpg",
+          "src": "assets/stories/151/bannersaga_atlas---int.jpg",
           "href": "https://www.disturbingstories.com/trilogia-de-atlas.html",
-          "alt": "Foto",
+          "alt": "La Trilogía de Atlas",
+          "sagaId": "la-trilogia-de-atlas",
           "caption": ""
         }
       ]
