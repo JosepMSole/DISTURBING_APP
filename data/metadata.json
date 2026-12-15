@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T15:45:00.647688+00:00",
+  "updated": "2026-12-15T15:58:07.923630+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -608,7 +608,7 @@
     "083": {
       "id": "083",
       "title": "Aquatika",
-      "synopsis": "Bienvenidos a Aquatika, el mayor parque de vida marina que existe. Recuerden no bajar ni soltarse de su asiento bajo ningún concepto. Relájense y disfruten de este recorrido asombroso.",
+      "synopsis": "Bienvenidos a Aquatika, el mayor parque de vida marina que existe. Recuerden no bajar ni soltarse de su asiento bajo ningún concepto...",
       "cover": "assets/stories/083/poster.jpg",
       "featuredImage": "assets/stories/083/aquatika-1.jpg",
       "published": "2025-04-19",
@@ -619,7 +619,8 @@
         "Ciencia Ficción"
       ],
       "status": "published",
-      "updated": "2026-12-06T23:54:16.060201+00:00"
+      "updated": "2026-12-15T15:58:07.923630+00:00",
+      "draftPending": false
     },
     "084": {
       "id": "084",

@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T15:45:13.740612+00:00",
+  "updated": "2026-12-15T15:58:07.516608+00:00",
   "stories": [
     {
       "id": "074",
@@ -2770,14 +2770,15 @@
       "categories": [
         "Ciencia Ficción"
       ],
-      "synopsis": "Bienvenidos a Aquatika, el mayor parque de vida marina que existe. Recuerden no bajar ni soltarse de su asiento bajo ningún concepto. Relájense y disfruten de este recorrido asombroso.",
+      "synopsis": "Bienvenidos a Aquatika, el mayor parque de vida marina que existe. Recuerden no bajar ni soltarse de su asiento bajo ningún concepto...",
       "tabLabels": [
         "LEER",
         "TEASER"
       ],
       "features": [],
-      "readTime": 5,
-      "publicTeaser": "https://www.youtube.com/embed/w3jjhlGwqr8"
+      "readTime": 7,
+      "publicTeaser": "https://www.youtube.com/embed/w3jjhlGwqr8",
+      "contentRelations": []
     },
     {
       "id": "018",
