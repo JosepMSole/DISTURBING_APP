@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:23:25.027901+00:00",
+  "updated": "2026-12-15T00:23:31.278503+00:00",
   "stories": [
     {
       "id": "074",
@@ -3097,12 +3097,6 @@
         "audio": {
           "en": true,
           "ca": true
-        }
-      },
-      "mediaTitleLocales": {
-        "audio": {
-          "ca": "Dark Limits: Moment Zero",
-          "en": "Dark Limits: Zero Moment"
         }
       },
       "contentRelations": []
