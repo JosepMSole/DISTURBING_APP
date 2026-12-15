@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:53:29.741457+00:00",
+  "updated": "2026-12-15T00:53:37.648089+00:00",
   "stories": [
     {
       "id": "074",
@@ -2797,8 +2797,26 @@
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/embed/WYpdZXQj4nw",
-      "contentRelations": []
+      "publicTeaser": "https://www.youtube.com/watch?v=WYpdZXQj4nw",
+      "contentRelations": [],
+      "mediaAssetTags": [
+        {
+          "mediaId": "B_jLb9jIMug",
+          "kind": "other",
+          "locale": "es"
+        },
+        {
+          "mediaId": "B_jLb9jIMug",
+          "kind": "audio",
+          "locale": "es",
+          "sagaId": "una-historia-de-hermanos"
+        },
+        {
+          "mediaId": "WYpdZXQj4nw",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "014",
