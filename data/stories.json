@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T15:45:07.623472+00:00",
+  "updated": "2026-12-15T15:45:13.740612+00:00",
   "stories": [
     {
       "id": "074",
@@ -3025,13 +3025,23 @@
       ],
       "readTime": 4,
       "mediaDurations": {
-        "video": 310
+        "video": 930
       },
       "mediaYoutube": {
         "video": [
           {
             "videoId": "vdP_EBOUZH0",
             "url": "https://www.youtube.com/watch?v=vdP_EBOUZH0",
+            "durationSeconds": 310
+          },
+          {
+            "videoId": "h_wBe7hP3sU",
+            "url": "https://www.youtube.com/watch?v=h_wBe7hP3sU",
+            "durationSeconds": 310
+          },
+          {
+            "videoId": "LS_sSYiBKMc",
+            "url": "https://www.youtube.com/watch?v=LS_sSYiBKMc",
             "durationSeconds": 310
           }
         ]
@@ -3072,8 +3082,7 @@
       "mediaTitleLocales": {
         "video": {
           "ca": "Un Conte de Nadal Dissonant",
-          "en": "A Dissonant Christmas Tale",
-          "es": "Un Cuento de Navidad Disonante"
+          "en": "A Dissonant Christmas Tale"
         }
       },
       "contentRelations": [],
