@@ -336,6 +336,30 @@
               "name": "metanimals-side-1_orig.jpg"
             }
           ]
+        },
+        {
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/151/fila-metanimals-2025-01_orig.jpg",
+              "name": "metanimals-2025-01_orig.jpg"
+            },
+            {
+              "src": "assets/stories/151/fila-metanimals-2025-02_orig.jpg",
+              "name": "metanimals-2025-02_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/151/banner-tff-12-2.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "link",
+          "href": "https://thefakesfactory.blogspot.com/2022/05/240-metanimals-quest.html",
+          "text": "LINK AQUÍ"
         }
       ]
     },
