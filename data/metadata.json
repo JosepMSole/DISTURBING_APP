@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T21:07:54.827447+00:00",
+  "updated": "2026-12-15T21:53:34.127269+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -186,7 +186,7 @@
         "Ciencia Ficción"
       ],
       "status": "published",
-      "updated": "2026-12-15T21:07:54.827447+00:00",
+      "updated": "2026-12-15T21:53:34.127269+00:00",
       "draftPending": false
     },
     "013": {

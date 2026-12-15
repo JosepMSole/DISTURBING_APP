@@ -27,15 +27,12 @@
             {
               "src": "assets/stories/012/fila-012---frame-1.jpg",
               "name": "012 - FRAME 1.jpg"
+            },
+            {
+              "src": "assets/stories/012/fila-icarus-gif.gif",
+              "name": "icarus-gif.gif"
             }
           ]
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/012/icarus-gif.gif",
-          "href": "assets/stories/012/icarus-gif_orig.gif",
-          "alt": "",
-          "caption": ""
         },
         {
           "type": "p",
