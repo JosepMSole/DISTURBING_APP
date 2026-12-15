@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:57:54.229517+00:00",
+  "updated": "2026-12-15T00:58:01.562309+00:00",
   "stories": [
     {
       "id": "074",
@@ -2670,6 +2670,11 @@
           "kind": "audio",
           "locale": "es",
           "gameId": "icarus-racers"
+        },
+        {
+          "mediaId": "q65_M9VBldY",
+          "kind": "teaser",
+          "locale": "es"
         }
       ],
       "contentRelations": [
@@ -2678,7 +2683,7 @@
           "gameId": "icarus-racers"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/q65_M9VBldY"
+      "publicTeaser": "https://www.youtube.com/watch?v=q65_M9VBldY"
     },
     {
       "id": "159",
