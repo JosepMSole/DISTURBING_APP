@@ -283,6 +283,23 @@
           "src": "assets/stories/152/portadalastmartian_orig.jpg",
           "alt": "Picture",
           "caption": ""
+        },
+        {
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/152/carrusel-1_martian.jpg",
+              "name": "1_Martian.jpg"
+            },
+            {
+              "src": "assets/stories/152/carrusel-2_martian.jpg",
+              "name": "2_Martian.jpg"
+            },
+            {
+              "src": "assets/stories/152/carrusel-3_martian.jpg",
+              "name": "3_Martian.jpg"
+            }
+          ]
         }
       ]
     },
