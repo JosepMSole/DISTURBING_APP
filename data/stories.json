@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:55:34.488729+00:00",
+  "updated": "2026-12-15T00:57:54.229517+00:00",
   "stories": [
     {
       "id": "074",
@@ -2648,7 +2648,7 @@
       "features": [
         "audio"
       ],
-      "readTime": 6,
+      "readTime": 8,
       "mediaDurations": {
         "audio": 342
       },
@@ -2677,7 +2677,8 @@
           "src": "https://www.youtube.com/embed/b-tY8aeXmVo",
           "gameId": "icarus-racers"
         }
-      ]
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/q65_M9VBldY"
     },
     {
       "id": "159",

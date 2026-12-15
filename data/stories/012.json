@@ -195,7 +195,7 @@
       "blocks": [
         {
           "type": "iframe",
-          "src": "about:blank",
+          "src": "https://www.youtube.com/embed/q65_M9VBldY",
           "title": "Contenido multimedia"
         }
       ]
