@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T18:21:22.930289+00:00",
+  "updated": "2026-12-15T18:42:35.661887+00:00",
   "stories": [
     {
       "id": "074",
@@ -2893,7 +2893,7 @@
       "categories": [
         "Terror"
       ],
-      "synopsis": "Una chica entra en una oscura mansión abandonada y se acerca lentamente a una máquina de escribir tenuemente iluminada, donde puede verse un papel con una historia escrita...",
+      "synopsis": "Una chica entra en una oscura mansión abandonada y se acerca lentamente a una máquina de escribir tenuemente iluminada...",
       "tabLabels": [
         "LEER",
         "PORTADA",
@@ -2903,8 +2903,13 @@
         "extra"
       ],
       "readTime": 6,
-      "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=qQ72FbbPt0Q",
+      "contentRelations": [
+        {
+          "src": "assets/stories/154/bannersaga_azel---int.jpg",
+          "sagaId": "la-vida-de-azel"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/qQ72FbbPt0Q",
       "mediaAssetTags": [
         {
           "mediaId": "qQ72FbbPt0Q",

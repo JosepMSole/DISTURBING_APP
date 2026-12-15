@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T18:21:13.981814+00:00",
+  "updated": "2026-12-15T18:42:36.093067+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -940,7 +940,7 @@
     "154": {
       "id": "154",
       "title": "El Relato Robado",
-      "synopsis": "Una chica entra en una oscura mansión abandonada y se acerca lentamente a una máquina de escribir tenuemente iluminada, donde puede verse un papel con una historia escrita...",
+      "synopsis": "Una chica entra en una oscura mansión abandonada y se acerca lentamente a una máquina de escribir tenuemente iluminada...",
       "cover": "assets/stories/154/poster.jpg",
       "featuredImage": "assets/stories/154/relato-robado-3b.jpg",
       "published": "2025-04-13",
@@ -951,7 +951,7 @@
         "Terror"
       ],
       "status": "published",
-      "updated": "2026-12-15T02:15:22.008173+00:00",
+      "updated": "2026-12-15T18:42:36.093067+00:00",
       "draftPending": false
     },
     "156": {
