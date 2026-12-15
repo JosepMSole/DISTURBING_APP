@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T20:56:52.675674+00:00",
+  "updated": "2026-12-15T21:07:54.827447+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -175,7 +175,7 @@
     "012": {
       "id": "012",
       "title": "Icarus Starflight",
-      "synopsis": "Acompaña al coronel James Cunningham en un vuelo de prueba con los nuevos motores Icarus, pero algo se sobrecalienta y aumenta la velocidad de manera inusitada hasta límites insospechados...",
+      "synopsis": "Acompaña al coronel James Cunningham en un vuelo de prueba con los nuevos motores Icarus...",
       "cover": "assets/stories/012/poster.jpg",
       "featuredImage": "assets/stories/012/icarus-1_1.jpg",
       "published": "2025-04-20",
@@ -186,7 +186,7 @@
         "Ciencia Ficción"
       ],
       "status": "published",
-      "updated": "2026-12-15T00:57:54.631949+00:00",
+      "updated": "2026-12-15T21:07:54.827447+00:00",
       "draftPending": false
     },
     "013": {

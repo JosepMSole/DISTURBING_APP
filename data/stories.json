@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T20:56:59.674571+00:00",
+  "updated": "2026-12-15T21:07:54.370145+00:00",
   "stories": [
     {
       "id": "074",
@@ -2648,7 +2648,7 @@
       "categories": [
         "Ciencia Ficción"
       ],
-      "synopsis": "Acompaña al coronel James Cunningham en un vuelo de prueba con los nuevos motores Icarus, pero algo se sobrecalienta y aumenta la velocidad de manera inusitada hasta límites insospechados...",
+      "synopsis": "Acompaña al coronel James Cunningham en un vuelo de prueba con los nuevos motores Icarus...",
       "tabLabels": [
         "LEER",
         "AUDIO",
@@ -2692,7 +2692,7 @@
           "gameId": "icarus-racers"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=q65_M9VBldY"
+      "publicTeaser": "https://www.youtube.com/embed/q65_M9VBldY"
     },
     {
       "id": "159",
