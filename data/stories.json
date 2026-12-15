@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T19:24:20.500904+00:00",
+  "updated": "2026-12-15T20:16:07.331270+00:00",
   "stories": [
     {
       "id": "074",
@@ -2820,8 +2820,13 @@
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=WYpdZXQj4nw",
-      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/WYpdZXQj4nw",
+      "contentRelations": [
+        {
+          "src": "assets/stories/018/bannersaga_hermanos---int.jpg",
+          "sagaId": "una-historia-de-hermanos"
+        }
+      ],
       "mediaAssetTags": [
         {
           "mediaId": "B_jLb9jIMug",
