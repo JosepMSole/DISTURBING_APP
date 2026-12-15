@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T11:19:09.135960+00:00",
+  "updated": "2026-12-15T11:19:16.265433+00:00",
   "stories": [
     {
       "id": "074",
@@ -2964,7 +2964,7 @@
           "sagaId": "la-trilogia-de-atlas"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/zQ60K8syg8c",
+      "publicTeaser": "https://www.youtube.com/watch?v=zQ60K8syg8c",
       "mediaAssetTags": [
         {
           "mediaId": "zQ60K8syg8c",
