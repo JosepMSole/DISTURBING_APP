@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:52:11.499771+00:00",
+  "updated": "2026-12-15T00:53:29.741457+00:00",
   "stories": [
     {
       "id": "074",
@@ -2784,17 +2784,21 @@
       "synopsis": "En una antigua cinta se oye un interrogatorio de 1977 a una trabajadora de una empresa de métodos cuestionables…",
       "tabLabels": [
         "LEER",
+        "AUDIO",
         "TEASER"
       ],
-      "features": [],
-      "readTime": 5,
+      "features": [
+        "audio"
+      ],
+      "readTime": 7,
       "mediaDurations": {
         "audio": 628
       },
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/embed/WYpdZXQj4nw"
+      "publicTeaser": "https://www.youtube.com/embed/WYpdZXQj4nw",
+      "contentRelations": []
     },
     {
       "id": "014",
