@@ -237,73 +237,6 @@
           "text": "Anuncios FAKE de algunos de los juegos de Metánimals para distintas plataformas."
         },
         {
-          "type": "image",
-          "src": "assets/stories/151/metanimals-anunci-1_orig.jpg",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-1.jpg",
-          "href": "assets/stories/151/metanimals-1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-cover-2.jpg",
-          "href": "assets/stories/151/metanimals-cover-2_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-2-cover-1.jpg",
-          "href": "assets/stories/151/metanimals-2-cover-1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-3-cover-1.jpg",
-          "href": "assets/stories/151/metanimals-3-cover-1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-cover-6.jpg",
-          "href": "assets/stories/151/metanimals-cover-6_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/metanimals-side-1.jpg",
-          "href": "assets/stories/151/metanimals-side-1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/151/banner-tff-12.jpg",
-          "href": "https://thefakesfactory.blogspot.com/2022/05/240-metanimals-quest.html",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "src": "assets/stories/151/metanimals-2025-01_orig.jpg",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "src": "assets/stories/151/metanimals-2025-02_orig.jpg",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
           "type": "image_row",
           "images": [
             {
@@ -324,16 +257,16 @@
           "type": "image_row",
           "images": [
             {
+              "src": "assets/stories/151/fila-metanimals-side-1_orig.jpg",
+              "name": "metanimals-side-1_orig.jpg"
+            },
+            {
               "src": "assets/stories/151/fila-metanimals-1_orig.jpg",
               "name": "metanimals-1_orig.jpg"
             },
             {
               "src": "assets/stories/151/fila-metanimals-cover-6_orig.jpg",
               "name": "metanimals-cover-6_orig.jpg"
-            },
-            {
-              "src": "assets/stories/151/fila-metanimals-side-1_orig.jpg",
-              "name": "metanimals-side-1_orig.jpg"
             }
           ]
         },
