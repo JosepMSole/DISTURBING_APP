@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-15T00:29:58.410250+00:00",
+  "updated": "2026-12-15T00:30:06.348225+00:00",
   "stories": [
     {
       "id": "074",
@@ -2701,11 +2701,18 @@
       ],
       "features": [],
       "readTime": 6,
-      "publicTeaser": "https://www.youtube.com/embed/vZboKLqtqhA",
+      "publicTeaser": "https://www.youtube.com/watch?v=vZboKLqtqhA",
       "contentRelations": [
         {
           "src": "assets/stories/159/the-delta-files-2_1.jpg",
           "sagaId": "the-delta-files"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "vZboKLqtqhA",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
