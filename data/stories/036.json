@@ -132,6 +132,17 @@
           "href": "assets/stories/036/openart-image-rrumgnyf-1739111440225-raw_orig.jpg",
           "alt": "",
           "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Esta Story forma parte de:"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/036/bannersaga_coleccionista---int.jpg",
+          "sagaId": "trilogia-del-coleccionista",
+          "alt": "",
+          "caption": ""
         }
       ]
     },
