@@ -315,12 +315,6 @@
           "text": "La ilustración de la portada fue realizada por el artista ucrainés Bedevelskyi Viktor"
         },
         {
-          "type": "image",
-          "src": "assets/stories/020/4-proyectorr_orig.jpg",
-          "alt": "Picture",
-          "caption": ""
-        },
-        {
           "type": "carousel",
           "images": [
             {
