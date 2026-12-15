@@ -211,6 +211,27 @@
           "src": "assets/stories/151/4-copia_1.jpg",
           "alt": "Picture",
           "caption": ""
+        },
+        {
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/151/carrusel-1_-2.jpg",
+              "name": "1_Приставка (2).jpg"
+            },
+            {
+              "src": "assets/stories/151/carrusel-2_.jpg",
+              "name": "2_Приставка.jpg"
+            },
+            {
+              "src": "assets/stories/151/carrusel-3_.jpg",
+              "name": "3_Приставка.jpg"
+            },
+            {
+              "src": "assets/stories/151/carrusel-4_.jpg",
+              "name": "4_Приставка.jpg"
+            }
+          ]
         }
       ]
     },
