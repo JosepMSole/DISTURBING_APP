@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-01",
   "title": "Presentación del Proyecto",
-  "updated": "2026-12-16T01:19:27.038487+00:00",
+  "updated": "2026-12-16T01:28:38.144830+00:00",
   "tabs": {
     "bienvenid-s": {
       "label": "BIENVENID@S",
@@ -49,10 +49,6 @@
           "text": "Después de tres años de revisión, Disturbing Stories comenzó a tomar la forma que conocemos hoy. En el proceso, se definieron las pautas y las reglas que debían seguir los relatos para formar parte del proyecto. La idea era mantener la esencia de las historias de terror y ciencia ficción, con giros finales sorprendentes, siguiendo la tradición de grandes series como La Dimensión Desconocida, Más Allá del Límite, o Amazing Stories.\n \nInicialmente, el proyecto se llamaba Disturbed Tapes, y su formato original consistía en una serie de cortometrajes independientes. Sin embargo, el coste de producción de estos cortos resultó ser demasiado elevado, lo que llevó a replantearse el proyecto como una audio-serie o podcast, creando los llamados Disturbing Cassettes. Fue en ese momento cuando el nombre definitivo del proyecto se adoptó: Disturbing Stories.\n \nEn 2021, se inauguró la primera iteración oficial de este proyecto. La webserie comenzó con 8 Cassettes (relatos en audio), 2 Tapes (cortometrajes) y un total de 5 Tales (cuentos escritos), que fueron lanzados hasta mediados de 2022. Sin embargo, debido a circunstancias personales y la difícil situación económica, el proyecto sufrió un parón indefinido. Aunque parecía que el sueño se desvanecía nuevamente, algo dentro del autor lo impulsó a no dejarlo ir."
         }
       ]
-    },
-    "read": {
-      "label": "CONTENIDO",
-      "blocks": []
     }
   }
 }
