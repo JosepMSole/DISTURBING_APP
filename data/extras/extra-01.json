@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-01",
   "title": "Presentación del Proyecto",
-  "updated": "2026-12-16T01:51:57.813657+00:00",
+  "updated": "2026-12-16T02:00:08.487229+00:00",
   "cover": "assets/extras/extra-01/extra-01-presentacion-del-proyecto-v1_orig.jpg",
   "tabs": {
     "bienvenid-s": {
@@ -48,6 +48,83 @@
         {
           "type": "p",
           "text": "Después de tres años de revisión, Disturbing Stories comenzó a tomar la forma que conocemos hoy. En el proceso, se definieron las pautas y las reglas que debían seguir los relatos para formar parte del proyecto. La idea era mantener la esencia de las historias de terror y ciencia ficción, con giros finales sorprendentes, siguiendo la tradición de grandes series como La Dimensión Desconocida, Más Allá del Límite, o Amazing Stories.\n \nInicialmente, el proyecto se llamaba Disturbed Tapes, y su formato original consistía en una serie de cortometrajes independientes. Sin embargo, el coste de producción de estos cortos resultó ser demasiado elevado, lo que llevó a replantearse el proyecto como una audio-serie o podcast, creando los llamados Disturbing Cassettes. Fue en ese momento cuando el nombre definitivo del proyecto se adoptó: Disturbing Stories.\n \nEn 2021, se inauguró la primera iteración oficial de este proyecto. La webserie comenzó con 8 Cassettes (relatos en audio), 2 Tapes (cortometrajes) y un total de 5 Tales (cuentos escritos), que fueron lanzados hasta mediados de 2022. Sin embargo, debido a circunstancias personales y la difícil situación económica, el proyecto sufrió un parón indefinido. Aunque parecía que el sueño se desvanecía nuevamente, algo dentro del autor lo impulsó a no dejarlo ir."
+        }
+      ]
+    },
+    "reevaluacion": {
+      "label": "REEVALUACIÓN",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Reevaluación y el cambio de formato"
+        },
+        {
+          "type": "p",
+          "text": "La crisis económica y la falta de fondos para continuar con el proyecto fueron los grandes obstáculos a superar. Sin embargo, en lugar de abandonar todo, el autor decidió replantear nuevamente el proyecto, buscando una manera viable de sacarlo adelante. Después de mucho pensar, se dio cuenta de que el formato ideal para llevar a cabo su visión era una colección de libros, al estilo de las colecciones que muchos de nosotros solíamos disfrutar en nuestra juventud, como los de Pesadillas.\n \nEste nuevo enfoque también trajo consigo una gran pregunta: ¿quién debía ser el público objetivo de Disturbing Stories? Si bien en un principio se pensó en un público más maduro, se llegó a la conclusión de que el proyecto podría ser apto para una franja más amplia de lectores. Por tanto, se adaptó la narrativa para que fuera adecuada para jóvenes a partir de los 13 años, sin perder el toque inquietante y desafiante que caracteriza a las historias de terror y ciencia ficción.\nDurante 2024, se realizó una importante reestructuración del proyecto, con un enfoque renovado y actualizado para llegar a un público más amplio. Una de las decisiones clave fue la de ofrecer el formato digital de los relatos en plataformas de eBooks, lo que permitiría a los lectores acceder fácilmente al contenido y seguir disfrutando de Disturbing Stories desde cualquier lugar.\n \nAdemás, se planearon más formatos de libros en el futuro, incluyendo Sagas y mini-Sagas que se desarrollarán a lo largo de varios relatos. Algunas de estas historias estarán interconectadas entre sí o derivarán unas de otras, lo que permitirá expandir el universo de Disturbing Stories de una forma orgánica y sorprendente."
+        },
+        {
+          "type": "image",
+          "src": "assets/extras/extra-01/last-martian-loop-1_orig.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "heading",
+          "text": "Integrando diversos medios en la experiencia"
+        },
+        {
+          "type": "p",
+          "text": "Una de las características más innovadoras de este proyecto es su capacidad para mezclar diferentes formatos y medios. Los libros no solo incluirán las historias en formato escrito, sino también en formatos complementarios como los Cassettes de audio y los Tapes con cortometrajes. Para acceder a estos materiales, los lectores podrán utilizar códigos QR que encontrarán dentro de los libros, lo que les permitirá escuchar o ver algunas historias en sus dispositivos, ofreciendo una experiencia mucho más inmersiva.\n \nCon este enfoque, se busca que el proyecto no solo sea un ejercicio de lectura, sino también un recorrido multimedia que combine la narración escrita, el audio y el vídeo para ofrecer una experiencia única. A medida que la colección crezca, se espera que los lectores puedan disfrutar de nuevas dimensiones de las historias, como si cada libro te invitara a sumergirte en sus relatos."
+        }
+      ]
+    },
+    "objetivo": {
+      "label": "OBJETIVO",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "El objetivo final de Disturbing Stories"
+        },
+        {
+          "type": "p",
+          "text": "Lo que persigue este proyecto es muy simple: ofrecer relatos cortos, que puedan ser leídos de forma rápida en cualquier momento del día, pero que tengan la profundidad suficiente para dejar pensativ@ al/a lector/a. Sabemos que vivimos en una época en la que es difícil encontrar tiempo para leer, pero esos breves momentos en los que nos desplazamos en el transporte público o esperamos en una fila pueden ser ideales para sumergirse en una historia fascinante.\n \nPor eso, cada uno de los relatos está diseñado para ser una pieza pequeña, pero impactante, que contribuya a la construcción de un universo más grande. Se recomienda leer de 1 a 2 relatos al día, para poder reflexionar sobre ellos, como si se tratara de una serie de televisión que se disfruta poco a poco, a lo largo del tiempo. Así, se crea una experiencia que invita a la reflexión y mantiene al lector intrigado durante su viaje a través de las páginas.\n \nNo importa dónde, cómo, o cuando… ¡pero lee!"
+        },
+        {
+          "type": "image",
+          "src": "assets/extras/extra-01/extra-01-imatge-3.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "heading",
+          "text": "Sobre las portadas y la estética del proyecto"
+        },
+        {
+          "type": "p",
+          "text": "Uno de los aspectos más importantes de Disturbing Stories es la estética visual que lo acompaña. Las portadas de cada historia no son solo elementos decorativos, sino que son una parte integral de la experiencia. Cada portada es única y está diseñada con esmero, bien sea por ilustradores como el ucraniano Bedevelskyi Viktor, por artistas 3D como Jorge Asso, o también por el propio autor utilizando herramientas de IA y edición fotográfica. Cada portada tiene su propio carácter y busca transmitir el tono inquietante y misterioso que caracteriza al proyecto.\n \nEl diseño de las portadas tiene un propósito más allá de lo visual: crear una sensación de colección, como los viejos álbumes de historias que todos solíamos disfrutar. Al juntar todos los relatos, el lector irá completando una serie de portadas que formarán un mural único, algo que contribuirá a la experiencia visual y emocional del proyecto."
+        }
+      ]
+    },
+    "autor": {
+      "label": "AUTOR",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Un poco sobre el autor"
+        },
+        {
+          "type": "p",
+          "text": "Todo este gran puzzle está maquinado por un chico que ya no tiene flequillo, pero sigue manteniendo viva esa ilusión por contar historias que ha conservado con los años.\nJosep Maria Solé Bargalló (L'Ametlla de Mar, 1986) es postproductor audiovisual, especializado en grafismo y composición VFX, y compagina labores freelance con la docencia en postproducción, además de otras tareas.\n\nDesde pequeño le ha gustado esto de escribir historietas, las primeras con una máquina de escribir Olivetti de su madre, y aunque su camino profesional no le llevara exactamente a poder materializarlas (la gran mayoría), finalmente encontró la manera tras el parón (obligado) de la pandemia. Además, le encantan tanto ambos géneros que trabajó como freelance durante bastantes años realizando audiovisuales para espectáculos de terror de Reino Unido tales como Scare Kingdom Scream Park, Nightmare Nights, Fear Island...\nEl objetivo final siempre ha sido el mismo: contar historias inquietantes…\nSi con esto se logra entretenerte, ¡ya está más que satisfecho el objetivo!\n \nDesde la Zona Perturbadora queremos agradecerte profundamente que hayas decidido unirte a este viaje y acompañarnos en esta aventura.\n \nDisturbing Stories es un proyecto fascinante que se va desarrollando poco a poco, ​y nos alegra saber que formas parte de él. Continúa explorando, leyendo, y disfruta de este nuevo universo en constante expansión."
+        },
+        {
+          "type": "heading",
+          "text": "¡Nos vemos en el próximo relato!"
+        },
+        {
+          "type": "image",
+          "src": "assets/extras/extra-01/foto-05b_orig.jpg",
+          "alt": "",
+          "caption": ""
         }
       ]
     }
