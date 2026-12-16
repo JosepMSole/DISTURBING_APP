@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "extra-01",
+  "title": "Presentación del Proyecto",
+  "updated": "2026-12-16T01:13:12.163830+00:00",
+  "tabs": {
+    "bienvenid-s": {
+      "label": "BIENVENID@S",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Bienvenid@s al retorcido mundo de Disturbing Stories... "
+        },
+        {
+          "type": "p",
+          "text": "Este es un proyecto que ha ido tomando forma durante muchos años, y finalmente ha llegado a materializarse como una colección de relatos cortos dentro de una serie de libros de historias antológicas de terror y ciencia ficción.\n \nLa idea central de Disturbing Stories es ofrecer una experiencia única a los lectores mediante libros coleccionables que se publicarán anualmente, cada uno con 15 relatos nuevos. Estas historias, que forman parte de una misma línea temporal, exploran diferentes épocas, lo que permite al lector sumergirse en una narración que va tejiendo lentamente un lienzo de ¡300 relatos en total!\n\nLa estructura general sigue el esquema de una serie antológica, similar a clásicos del género, y el principal objetivo es que cada cuento aporte una pieza más al rompecabezas global que se va formando poco a poco."
+        }
+      ]
+    },
+    "origen": {
+      "label": "ORIGEN",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "El origen y la evolución del proyecto"
+        },
+        {
+          "type": "p",
+          "text": "Para entender mejor lo que hoy es Disturbing Stories, debemos retroceder un poco en el tiempo. La primera historia que el autor introdujo en lo que más tarde se convertiría en este proyecto data de 1997. En el momento de escribir estas líneas (2025), eso significa que hace 28 años el germen de estas historias comenzó a tomar forma. Sin embargo, al principio no todo estaba tan claro. El proyecto no comenzó con la variedad que ahora tiene, sino que fue un proceso largo de expansión y evolución, como un gran tetris que se fue armando pieza por pieza a lo largo de las décadas.\n \nEste proceso comenzó en sus primeros años con relatos que el autor escribió para participar en concursos de narrativa corta, algunos de los cuales lograron ser premiados. Luego, los relatos comenzaron a reorientarse para adaptarse a otro tipo de medios, como cortometrajes o webseries. Esto ocurrió en gran parte debido al rumbo profesional del autor, quien se centró en la edición, realización y postproducción audiovisual. Durante este tiempo, fueron muchos los trayectos de bus, metro, tren y avión en los que nacieron relatos. Aunque algunos de esos relatos fueron terminados, otros siguen en proceso de reescritura, y hay otros que todavía existen solo como premisas, esperando ser desarrollados los próximos años.\n \nA medida que el proyecto avanzaba, hubo una serie de parones debido a los vaivenes de la vida, como las crisis económicas y la pandemia global. Sin embargo, a pesar de las dificultades, el autor no abandonó el sueño de reunir todas esas historias en un solo universo. Fue en 2020 cuando, tras un largo periodo de reflexión, se planteó la idea de conectar una serie de proyectos paralelos que estaba desarrollando. Comenzó a revisar historias que habían sido escritas a lo largo de los 20 años anteriores, descubriendo viejos relatos guardados en libretas y cuadernos. En ese proceso, se remarcó lo importante que es el contacto directo con la escritura, el uso del papel y el bolígrafo, que siempre es recomendable para no perder la esencia de una idea. "
+        }
+      ]
+    },
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": []
+    }
+  }
+}
