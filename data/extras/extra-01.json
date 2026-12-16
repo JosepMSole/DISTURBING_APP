@@ -2,7 +2,8 @@
   "schema": 1,
   "id": "extra-01",
   "title": "Presentación del Proyecto",
-  "updated": "2026-12-16T01:28:38.144830+00:00",
+  "updated": "2026-12-16T01:51:57.813657+00:00",
+  "cover": "assets/extras/extra-01/extra-01-presentacion-del-proyecto-v1_orig.jpg",
   "tabs": {
     "bienvenid-s": {
       "label": "BIENVENID@S",
