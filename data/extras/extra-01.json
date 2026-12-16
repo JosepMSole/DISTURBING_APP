@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-01",
   "title": "Presentación del Proyecto",
-  "updated": "2026-12-16T02:00:08.487229+00:00",
+  "updated": "2026-12-16T02:00:53.765630+00:00",
   "cover": "assets/extras/extra-01/extra-01-presentacion-del-proyecto-v1_orig.jpg",
   "tabs": {
     "bienvenid-s": {
@@ -125,6 +125,11 @@
           "src": "assets/extras/extra-01/foto-05b_orig.jpg",
           "alt": "",
           "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "-----------------------------------------------\nFebrero de 2025",
+          "align": "center"
         }
       ]
     }
