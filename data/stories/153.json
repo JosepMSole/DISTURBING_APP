@@ -71,13 +71,29 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La ilustración de la portada fue realizada por el artista Jorge Asso"
+          "text": "La ilustración de la portada fue realizada por el artista Jorge Asso",
+          "align": "center"
         },
         {
-          "type": "image",
-          "src": "assets/stories/153/lighthouse-v3b_orig.jpg",
-          "alt": "Picture",
-          "caption": ""
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/153/carrusel-lighthouse_v3.jpg",
+              "name": "lighthouse_v3.jpg"
+            },
+            {
+              "src": "assets/stories/153/carrusel-lighthouse_v3b.jpg",
+              "name": "lighthouse_v3B.jpg"
+            },
+            {
+              "src": "assets/stories/153/carrusel-lighthouse_v4.jpg",
+              "name": "lighthouse_v4.jpg"
+            },
+            {
+              "src": "assets/stories/153/carrusel-lighthouse_v4b.jpg",
+              "name": "lighthouse_v4B.jpg"
+            }
+          ]
         }
       ]
     },
