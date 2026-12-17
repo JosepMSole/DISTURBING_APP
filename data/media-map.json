@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T23:52:49.253450+00:00",
+  "updated": "2026-12-17T23:53:06.909760+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10112,9 +10112,9 @@
       "previousPath": "assets/stories/033/frase-1-bk_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/frase-2-bk_orig.jpg": {
-      "path": "assets/stories/033/frase-2-bk_orig.jpg",
-      "bytes": 101733,
-      "blobSha": "c85cf524884b188bb349d0ff1d2602e61efe8630",
+      "path": "assets/stories/033/frase-2---bk.jpg",
+      "bytes": 333312,
+      "blobSha": "48b626cd2dacd199a9dff43f9e03fcf30cca9543",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -10122,7 +10122,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
       "checkedAt": "2026-12-06T02:09:47.021129+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T23:53:06.908763+00:00",
+      "previousPath": "assets/stories/033/frase-2-bk_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/gato-loopref3-gif.gif": {
       "path": "assets/stories/211/gato-loopref3-gif.gif",
