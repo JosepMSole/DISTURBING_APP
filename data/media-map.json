@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T21:00:48.567714+00:00",
+  "updated": "2026-12-17T21:01:22.822670+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -24166,6 +24166,565 @@
       },
       "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
       "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/01-distorsion4-poster02-1-lq_orig.jpg": {
+      "path": "assets/pages/media/01-distorsion4-poster02-1-lq_orig.jpg",
+      "bytes": 120834,
+      "blobSha": "38cf769d79e50441195df14794d8c19bb69b511a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/02-distorsion4-poster03-2-lq_orig.jpg": {
+      "path": "assets/pages/media/02-distorsion4-poster03-2-lq_orig.jpg",
+      "bytes": 151726,
+      "blobSha": "444b17057e09f82d373ad67685c02e0d3c92e5b1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/03-distorsion4-poster05-2_orig.jpg": {
+      "path": "assets/pages/media/03-distorsion4-poster05-2_orig.jpg",
+      "bytes": 102842,
+      "blobSha": "c142fe6f824fe295137447de6d115b75c5ff1bff",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/04-distorsion-freedom-poster4-2-lq_orig.jpg": {
+      "path": "assets/pages/media/04-distorsion-freedom-poster4-2-lq_orig.jpg",
+      "bytes": 88881,
+      "blobSha": "ca035d0ffc00a493916bbcabc9bba0b11480304b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/05-freedom-poster5-v1-2_orig.jpg": {
+      "path": "assets/pages/media/05-freedom-poster5-v1-2_orig.jpg",
+      "bytes": 73640,
+      "blobSha": "2cea2ff1cd22cdf9da223db4717536b74d459bf2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/06-freedom-poster6-v4-1_orig.jpg": {
+      "path": "assets/pages/media/06-freedom-poster6-v4-1_orig.jpg",
+      "bytes": 186567,
+      "blobSha": "2d0c092dd0acbb8ead9b2a469759b8c01c5dad4c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/07-freedom-poster14-221212-v1-1_orig.jpg": {
+      "path": "assets/pages/media/07-freedom-poster14-221212-v1-1_orig.jpg",
+      "bytes": 154033,
+      "blobSha": "2dee58c97b15812de35cee7c20f82bb25ea7f3fe",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/08-freedom-poster15-stesteve12-v1-1_orig.jpg": {
+      "path": "assets/pages/media/08-freedom-poster15-stesteve12-v1-1_orig.jpg",
+      "bytes": 115465,
+      "blobSha": "d6099b47300545803f79588bfa7150cd3940897e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster11f-pegasus-v1-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster11f-pegasus-v1-1_orig.jpg",
+      "bytes": 98862,
+      "blobSha": "8b26ac87ac44e2ff7e532999aad3154c2a58e701",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster13-v1-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster13-v1-1_orig.jpg",
+      "bytes": 77384,
+      "blobSha": "2385d5f068732e6c5bdbde5586ef334799f42aa7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster18-v2-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster18-v2-1_orig.jpg",
+      "bytes": 168478,
+      "blobSha": "cb583194f68dcf8db3b1733306cd86292f603279",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster10-v2-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster10-v2-1_orig.jpg",
+      "bytes": 448223,
+      "blobSha": "a91241b377297faa44699fd370fea765517869b7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-dvdcover-v2_orig.jpg": {
+      "path": "assets/pages/media/freedom-dvdcover-v2_orig.jpg",
+      "bytes": 324085,
+      "blobSha": "39ab4a7e902ef57b648f934e1e9716b5d88c1315",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-dvdcover-v3_orig.jpg": {
+      "path": "assets/pages/media/freedom-dvdcover-v3_orig.jpg",
+      "bytes": 262011,
+      "blobSha": "600e10a303d7198ce02a536a24f9987c1cdb95cc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/kesse-01_orig.jpg": {
+      "path": "assets/pages/media/kesse-01_orig.jpg",
+      "bytes": 70498,
+      "blobSha": "f8946f3a92b9d9d6661fae98040445a331af4932",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/kesse-02.jpg": {
+      "path": "assets/pages/media/kesse-02.jpg",
+      "bytes": 14262,
+      "blobSha": "743e3d0a1666b648ff830103d73e85b2929ccc68",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/kesse-03_orig.jpg": {
+      "path": "assets/pages/media/kesse-03_orig.jpg",
+      "bytes": 74183,
+      "blobSha": "3d213e7366c271a87249e1db00b7dea8a84dffd1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster7a-v2-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster7a-v2-1-lq_orig.jpg",
+      "bytes": 79989,
+      "blobSha": "614902a59cc4991e8124cb02ac3e65b7c6fb21a7",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster7b-v2-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster7b-v2-1_orig.jpg",
+      "bytes": 149183,
+      "blobSha": "14c82b437af712a325334175e38663ab6c89e1ea",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster8a-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster8a-v1-1-lq_orig.jpg",
+      "bytes": 111548,
+      "blobSha": "7404d0b4a9ac470bf63e210e6cbb0aa358152378",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster8b-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster8b-v1-1-lq_orig.jpg",
+      "bytes": 114162,
+      "blobSha": "a897a3dc92cfba2438c4aee3ebc5f5ac040fd288",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster8c-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster8c-v1-1-lq_orig.jpg",
+      "bytes": 108591,
+      "blobSha": "2c4e3cea68a26c4e355cd9989fbd8054d6e9b49f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster9-v1-2-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster9-v1-2-lq_orig.jpg",
+      "bytes": 82987,
+      "blobSha": "6b5589eefbf4a2143626586944c8f14f0dca71cb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster11b-providence-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster11b-providence-v1-1-lq_orig.jpg",
+      "bytes": 103597,
+      "blobSha": "81d0a8056c3dc44aae1c2ab2a05756a93408554b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster11c-lancer-v1-2-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster11c-lancer-v1-2-lq_orig.jpg",
+      "bytes": 98132,
+      "blobSha": "820a7f4b3ed8b0a62645bbd432d44664df87fbbc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster11d-rawhide-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster11d-rawhide-v1-1-lq_orig.jpg",
+      "bytes": 97802,
+      "blobSha": "4bd4b25aa290f763648f3cf8b842a2cd8e09babf",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster11e-deacon-v1-1-lq_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster11e-deacon-v1-1-lq_orig.jpg",
+      "bytes": 96868,
+      "blobSha": "7192a89e3525a631d0813f4787fce3a531c58f4d",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/freedom-poster16-v2-1_orig.jpg": {
+      "path": "assets/pages/media/freedom-poster16-v2-1_orig.jpg",
+      "bytes": 133083,
+      "blobSha": "9d8963261ebff33a1f93317a6666e6d7dd8dfdad",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/deacon_orig.png": {
+      "path": "assets/pages/media/deacon_orig.png",
+      "bytes": 29165,
+      "blobSha": "77b6c09f1e6aa566ff2021db5a4b28f9b430b219",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/desmond-5_orig.png": {
+      "path": "assets/pages/media/desmond-5_orig.png",
+      "bytes": 24604,
+      "blobSha": "46d345c613cfaebd4eff770f9f72a8784b7dc84f",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/landen_orig.png": {
+      "path": "assets/pages/media/landen_orig.png",
+      "bytes": 29642,
+      "blobSha": "bdf300242c2303d635d0c944bffe1bc8b556f015",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/cliente_orig.png": {
+      "path": "assets/pages/media/cliente_orig.png",
+      "bytes": 19613,
+      "blobSha": "08f1f7d4059eb6240b0bee6995d8151e8d6c2016",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/eagle_orig.png": {
+      "path": "assets/pages/media/eagle_orig.png",
+      "bytes": 22681,
+      "blobSha": "0c5819de44f7b43f24008b2a785fa929b69d8839",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/providence_orig.png": {
+      "path": "assets/pages/media/providence_orig.png",
+      "bytes": 9819,
+      "blobSha": "ad41530d391385e65c7ffb96ca8df96ee775072d",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/lancer_orig.png": {
+      "path": "assets/pages/media/lancer_orig.png",
+      "bytes": 25565,
+      "blobSha": "8541f00178ef59bdd2a097b72cc6bd0a30ac1b3d",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/rawhide_orig.png": {
+      "path": "assets/pages/media/rawhide_orig.png",
+      "bytes": 20677,
+      "blobSha": "1bf6dae86288acf7f19ea73d1e2712b84ea976f8",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/vigia_orig.png": {
+      "path": "assets/pages/media/vigia_orig.png",
+      "bytes": 26687,
+      "blobSha": "7e32a93d6aab9b6cfd3f495af7771b373326660e",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/espia_orig.png": {
+      "path": "assets/pages/media/espia_orig.png",
+      "bytes": 20431,
+      "blobSha": "70270221a7754d50a4405a12a321abfb6687c3dc",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/owen_orig.png": {
+      "path": "assets/pages/media/owen_orig.png",
+      "bytes": 28023,
+      "blobSha": "a8f12a2f491b3bd99242c98e9b997dc8a97ff7a5",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mistery_orig.png": {
+      "path": "assets/pages/media/mistery_orig.png",
+      "bytes": 17833,
+      "blobSha": "002cbe692c503629d98792336e06c63ffafe7b6a",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/encapuchado_orig.png": {
+      "path": "assets/pages/media/encapuchado_orig.png",
+      "bytes": 12464,
+      "blobSha": "0f3da7982f9442440609c08966cdcd68ae4651fd",
+      "contentType": "image/png",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/evolucion-phelps_orig.jpg": {
+      "path": "assets/pages/media/evolucion-phelps_orig.jpg",
+      "bytes": 143933,
+      "blobSha": "6c901bcadd94bde2e15d3c1b622ba50c3dd5d4b2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-webserie1013_7.jpg": {
+      "path": "assets/pages/media/banner-distorsion-webserie1013_7.jpg",
+      "bytes": 37476,
+      "blobSha": "8bf6250fb0ba6a5e29f1830147d8d5648094866c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:01:22.822670+00:00",
+      "checkedAt": "2026-12-17T21:01:22.822670+00:00",
       "source": "mirror"
     }
   },
