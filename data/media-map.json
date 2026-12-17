@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T20:59:51.318695+00:00",
+  "updated": "2026-12-17T21:00:24.497107+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -23802,6 +23802,45 @@
       },
       "mirroredAt": "2026-12-17T20:59:51.318695+00:00",
       "checkedAt": "2026-12-17T20:59:51.318695+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/vol-3_9.jpg": {
+      "path": "assets/pages/media/vol-3_9.jpg",
+      "bytes": 180754,
+      "blobSha": "246a256b58a38ab52be53e4e2be5f459a7ddcd31",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:24.497107+00:00",
+      "checkedAt": "2026-12-17T21:00:24.497107+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a-dismiss-posters-personatges_7.jpg": {
+      "path": "assets/pages/media/a-dismiss-posters-personatges_7.jpg",
+      "bytes": 189006,
+      "blobSha": "b01247d3754d07537ac0e33a1c6dac21cd657a5b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:24.497107+00:00",
+      "checkedAt": "2026-12-17T21:00:24.497107+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-webserie1013_3.jpg": {
+      "path": "assets/pages/media/banner-distorsion-webserie1013_3.jpg",
+      "bytes": 37476,
+      "blobSha": "8bf6250fb0ba6a5e29f1830147d8d5648094866c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:24.497107+00:00",
+      "checkedAt": "2026-12-17T21:00:24.497107+00:00",
       "source": "mirror"
     }
   },
