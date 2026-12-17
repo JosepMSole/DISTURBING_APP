@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T12:31:25.614331+00:00",
+  "updated": "2026-12-17T16:05:18.210569+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -86,7 +86,8 @@
         "Oscuras"
       ],
       "status": "published",
-      "updated": "2026-12-06T23:54:16.059203+00:00"
+      "updated": "2026-12-17T16:05:18.210569+00:00",
+      "draftPending": false
     },
     "006": {
       "id": "006",

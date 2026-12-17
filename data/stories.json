@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T12:31:33.013600+00:00",
+  "updated": "2026-12-17T16:05:17.634111+00:00",
   "stories": [
     {
       "id": "074",
@@ -2382,7 +2382,7 @@
         "audio",
         "extra"
       ],
-      "readTime": 3,
+      "readTime": 4,
       "mediaDurations": {
         "audio": 912
       },
@@ -2443,7 +2443,14 @@
           "ca": "La Màquina d'Escriure",
           "en": "The Typewriter"
         }
-      }
+      },
+      "contentRelations": [
+        {
+          "src": "assets/stories/005/bannersaga_azel---int.jpg",
+          "sagaId": "la-vida-de-azel"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/bGP2hDRLzR4"
     },
     {
       "id": "069",
