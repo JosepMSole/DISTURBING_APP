@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T16:50:50.690224+00:00",
+  "updated": "2026-12-17T16:50:58.835620+00:00",
   "stories": [
     {
       "id": "074",
@@ -2332,7 +2332,14 @@
           "sagaId": "dominus-doloris"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/NIw-oLblnCA"
+      "publicTeaser": "https://www.youtube.com/watch?v=NIw-oLblnCA",
+      "mediaAssetTags": [
+        {
+          "mediaId": "NIw-oLblnCA",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "028",
