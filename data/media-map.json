@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T19:49:51.807955+00:00",
+  "updated": "2026-12-17T20:58:06.442117+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -22593,6 +22593,318 @@
       },
       "mirroredAt": "2026-12-14T01:46:45.724555+00:00",
       "checkedAt": "2026-12-14T01:46:45.724555+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-1.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-1.jpg",
+      "bytes": 118400,
+      "blobSha": "ae7116a171250ff7f47ed9ca0f4c49d7c32c858f",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-2.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-2.jpg",
+      "bytes": 133220,
+      "blobSha": "70edb0a7ea66f9dd0bbcdaa3b122c5756c554e24",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-3.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-3.jpg",
+      "bytes": 174694,
+      "blobSha": "eed4598f67998ccf168a71a5163844ec202152cb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-4.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-4.jpg",
+      "bytes": 146115,
+      "blobSha": "f0c5f5f39d4c6fcef6a5b49a03df401c2fc30b47",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-5.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-5.jpg",
+      "bytes": 141878,
+      "blobSha": "184fbd2c2b39d57f595e1620ae5e9ab548233994",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-6.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-6.jpg",
+      "bytes": 134316,
+      "blobSha": "42daab87b9b6f4433288124cda04c7eb9ff2901b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-7.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-7.jpg",
+      "bytes": 123798,
+      "blobSha": "d21174443dfb5d5bd1050030ba9aff4ffd91c1c1",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-8.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-8.jpg",
+      "bytes": 132413,
+      "blobSha": "60eb81ac2c7e08090337333358f0cf6e1b024183",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-9.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-9.jpg",
+      "bytes": 135440,
+      "blobSha": "af11b30339d1587c0c5ded9213451f9b76742364",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-10.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-10.jpg",
+      "bytes": 130892,
+      "blobSha": "ebd47ff23e901807698d976772d4316e2d346302",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-11.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-11.jpg",
+      "bytes": 136751,
+      "blobSha": "b6f4f6ff580c8c448d759a17628bbe356ea62604",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-12.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-12.jpg",
+      "bytes": 135376,
+      "blobSha": "e11f861f02f014b35a8f9c1687415a58ff3e9f24",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-13.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-13.jpg",
+      "bytes": 136959,
+      "blobSha": "5252253ae2dea102e43367646160ea0d006dfccc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-14.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-14.jpg",
+      "bytes": 108916,
+      "blobSha": "285a1f0951a11af26c022f3638ffcc587d368a60",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-15b.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-15b.jpg",
+      "bytes": 83938,
+      "blobSha": "046233fa22012df3bc4f94026eb675b8ab90bfcc",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-chapters-codab.jpg": {
+      "path": "assets/pages/media/distorsion-chapters-codab.jpg",
+      "bytes": 135459,
+      "blobSha": "10bb7f019adab59f9559f1b7ff8fe4cacdb1755e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/069-v1.jpg": {
+      "path": "assets/pages/media/069-v1.jpg",
+      "bytes": 202107,
+      "blobSha": "b276fdc9b5da23db3c1060bebd697149e9ff679c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/007-square-v1.jpg": {
+      "path": "assets/pages/media/007-square-v1.jpg",
+      "bytes": 143425,
+      "blobSha": "29545ee98fd376a32b39efbc8d41ae7f97658230",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/016-square-v1.jpg": {
+      "path": "assets/pages/media/016-square-v1.jpg",
+      "bytes": 209048,
+      "blobSha": "de9b5665fd255e4e7f4fc984cd4b035e05185099",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/026-square-v1-blocked.jpg": {
+      "path": "assets/pages/media/026-square-v1-blocked.jpg",
+      "bytes": 200648,
+      "blobSha": "fb22a6ee782777110069ccbb11450664d80d8952",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-05-v2-blocked.jpg": {
+      "path": "assets/pages/media/extra-05-v2-blocked.jpg",
+      "bytes": 195739,
+      "blobSha": "450126d8626968ea90011a630a40e791e41f641e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2_7.jpg": {
+      "path": "assets/pages/media/distorsion-2_7.jpg",
+      "bytes": 33386,
+      "blobSha": "0709ba4fbc6a3d44f7ab590923caf039d9397dbb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-webserie1013.jpg": {
+      "path": "assets/pages/media/banner-distorsion-webserie1013.jpg",
+      "bytes": 50769,
+      "blobSha": "22e26a41af07d617ad8602c4cf9a33c908b4b496",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dna-orbit-animated.gif": {
+      "path": "assets/pages/media/dna-orbit-animated.gif",
+      "bytes": 1451803,
+      "blobSha": "50d2650ec4aabdd68d641c0aece655968037831f",
+      "contentType": "image/gif",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
+      "checkedAt": "2026-12-17T20:58:06.442117+00:00",
       "source": "mirror"
     }
   },
