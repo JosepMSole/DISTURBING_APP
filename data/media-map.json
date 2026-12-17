@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T21:00:37.838615+00:00",
+  "updated": "2026-12-17T21:00:48.567714+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -23867,6 +23867,305 @@
       },
       "mirroredAt": "2026-12-17T21:00:37.838615+00:00",
       "checkedAt": "2026-12-17T21:00:37.838615+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dismiss-poster2_orig.jpg": {
+      "path": "assets/pages/media/dismiss-poster2_orig.jpg",
+      "bytes": 254733,
+      "blobSha": "9ebecf0193cd6084c19de8ee660a7c12efcfd1af",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dismiss-cartell6-lq_orig.jpg": {
+      "path": "assets/pages/media/dismiss-cartell6-lq_orig.jpg",
+      "bytes": 218750,
+      "blobSha": "3f7d1a871fd03f4307ce242308e8d80c7ecc6fa2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dismiss-cartell10-v3-4_orig.jpg": {
+      "path": "assets/pages/media/dismiss-cartell10-v3-4_orig.jpg",
+      "bytes": 142570,
+      "blobSha": "d93e1a2a36aeb8af2891405c0ba963d669a3d477",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dismiss-dvdcover-v2_orig.jpg": {
+      "path": "assets/pages/media/dismiss-dvdcover-v2_orig.jpg",
+      "bytes": 355973,
+      "blobSha": "75e9207b73da1a037d96fafaa4f7e8a0f565b644",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dismiss-bdcover-v2-2_orig.jpg": {
+      "path": "assets/pages/media/dismiss-bdcover-v2-2_orig.jpg",
+      "bytes": 264382,
+      "blobSha": "6fe6da284eb319b274bc33bee78ac7afeee67795",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/vol-3_orig.jpg": {
+      "path": "assets/pages/media/vol-3_orig.jpg",
+      "bytes": 180754,
+      "blobSha": "246a256b58a38ab52be53e4e2be5f459a7ddcd31",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/mateo-3-lq_orig.jpg": {
+      "path": "assets/pages/media/mateo-3-lq_orig.jpg",
+      "bytes": 162738,
+      "blobSha": "c293413fa29999b0fa08f5aafb727875fc9d8cc2",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/colla-2-lq_orig.jpg": {
+      "path": "assets/pages/media/colla-2-lq_orig.jpg",
+      "bytes": 160554,
+      "blobSha": "907e4794a66e51224028f26ee8f4b3033edf017e",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/marc-1-lq_orig.jpg": {
+      "path": "assets/pages/media/marc-1-lq_orig.jpg",
+      "bytes": 153646,
+      "blobSha": "68be9f8b7656737bb4fb87181541fa94ea59e796",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/socia-3-2-lq_orig.jpg": {
+      "path": "assets/pages/media/socia-3-2-lq_orig.jpg",
+      "bytes": 134234,
+      "blobSha": "36d89b858752442721d716d63650b8f105bd6845",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ricardo-2-lq_orig.jpg": {
+      "path": "assets/pages/media/ricardo-2-lq_orig.jpg",
+      "bytes": 152353,
+      "blobSha": "49a1c422e609490cca75ecf687c6dcb1bb63b327",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a-dismiss-posters-personatges_orig.jpg": {
+      "path": "assets/pages/media/a-dismiss-posters-personatges_orig.jpg",
+      "bytes": 189006,
+      "blobSha": "b01247d3754d07537ac0e33a1c6dac21cd657a5b",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/12-v1-lq_orig.jpg": {
+      "path": "assets/pages/media/12-v1-lq_orig.jpg",
+      "bytes": 135030,
+      "blobSha": "8b47f4c62a70bd82a9fd403d98e831712996b936",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/13-v1-lq_orig.jpg": {
+      "path": "assets/pages/media/13-v1-lq_orig.jpg",
+      "bytes": 138091,
+      "blobSha": "1f68ab01ea3fffe41046abb81d1f71145324a78a",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/viandagrafica-v1-lq_orig.jpg": {
+      "path": "assets/pages/media/viandagrafica-v1-lq_orig.jpg",
+      "bytes": 166459,
+      "blobSha": "e99226c2071eecd9d5e7bde1110da82bbd815340",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/desmond-1.jpg": {
+      "path": "assets/pages/media/desmond-1.jpg",
+      "bytes": 5086,
+      "blobSha": "69df07e95047c1cc99bcd6b460baac5583d4f2ef",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/owen.jpg": {
+      "path": "assets/pages/media/owen.jpg",
+      "bytes": 5333,
+      "blobSha": "acbe9df280e542ccdfd88c0f894b37d08f8d51fb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/deacon.jpg": {
+      "path": "assets/pages/media/deacon.jpg",
+      "bytes": 4107,
+      "blobSha": "9f74acbf21161f405efa6ce425e37f0cca4d0f1c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/desmond-2.jpg": {
+      "path": "assets/pages/media/desmond-2.jpg",
+      "bytes": 4925,
+      "blobSha": "de87f8e2b120196f877f0a2413049bdd9ebe7170",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/desmond-3.jpg": {
+      "path": "assets/pages/media/desmond-3.jpg",
+      "bytes": 6239,
+      "blobSha": "a39cfd39d914a84e7b63c3a06013485bafca6025",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/clon-1.jpg": {
+      "path": "assets/pages/media/clon-1.jpg",
+      "bytes": 5337,
+      "blobSha": "6b6c086cf64be95027b7840918fae79ec41ff1d6",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/interior-clon-1.jpg": {
+      "path": "assets/pages/media/interior-clon-1.jpg",
+      "bytes": 10845,
+      "blobSha": "650d8e37a6d410f13784bf00df304279658e42e0",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-webserie1013_4.jpg": {
+      "path": "assets/pages/media/banner-distorsion-webserie1013_4.jpg",
+      "bytes": 37476,
+      "blobSha": "8bf6250fb0ba6a5e29f1830147d8d5648094866c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:48.567714+00:00",
+      "checkedAt": "2026-12-17T21:00:48.567714+00:00",
       "source": "mirror"
     }
   },
