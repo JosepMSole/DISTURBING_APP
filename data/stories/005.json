@@ -92,14 +92,37 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La ilustración de la portada fue realizada por el artista ucrainés Bedevelskyi Viktor"
+          "text": "La ilustración de la portada fue realizada por el artista ucrainés Bedevelskyi Viktor",
+          "align": "center"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/005/viktorrelato-6.jpg",
-          "href": "assets/stories/005/viktorrelato-6_orig.jpg",
-          "alt": "Picture",
-          "caption": ""
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_1.jpg",
+              "name": "ViktorRelato_1.jpg"
+            },
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_2.jpg",
+              "name": "ViktorRelato_2.jpg"
+            },
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_3.jpg",
+              "name": "ViktorRelato_3.jpg"
+            },
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_4.jpg",
+              "name": "ViktorRelato_4.jpg"
+            },
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_5.jpg",
+              "name": "ViktorRelato_5.jpg"
+            },
+            {
+              "src": "assets/stories/005/carrusel-viktorrelato_6.jpg",
+              "name": "ViktorRelato_6.jpg"
+            }
+          ]
         }
       ]
     },
