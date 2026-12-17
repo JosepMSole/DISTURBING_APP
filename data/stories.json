@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T11:39:07.349791+00:00",
+  "updated": "2026-12-17T11:39:15.137646+00:00",
   "stories": [
     {
       "id": "074",
@@ -2598,7 +2598,14 @@
       "features": [],
       "readTime": 6,
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/embed/rh5X9NIXF-I"
+      "publicTeaser": "https://www.youtube.com/watch?v=rh5X9NIXF-I",
+      "mediaAssetTags": [
+        {
+          "mediaId": "rh5X9NIXF-I",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "152",
