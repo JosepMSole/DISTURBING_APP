@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T11:39:15.137646+00:00",
+  "updated": "2026-12-17T11:45:51.151292+00:00",
   "stories": [
     {
       "id": "074",
@@ -2521,7 +2521,7 @@
       "features": [
         "video"
       ],
-      "readTime": 6,
+      "readTime": 8,
       "mediaDurations": {
         "video": 374
       },
@@ -2573,7 +2573,14 @@
           "ca": "El Pilot",
           "es": "El Piloto"
         }
-      }
+      },
+      "contentRelations": [
+        {
+          "src": "assets/stories/009/bannersaga_deltafiles---int.jpg",
+          "sagaId": "the-delta-files"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/_6b0zYUGRb4"
     },
     {
       "id": "184",
