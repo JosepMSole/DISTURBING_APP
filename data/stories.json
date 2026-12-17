@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T23:38:33.515209+00:00",
+  "updated": "2026-12-17T23:54:16.663029+00:00",
   "stories": [
     {
       "id": "074",
@@ -2343,7 +2343,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 8
+      "readTime": 11,
+      "contentRelations": [
+        {
+          "src": "assets/stories/033/frase-1---bk.jpg",
+          "microId": "004"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/BsDu8j8-5vM"
     },
     {
       "id": "021",
