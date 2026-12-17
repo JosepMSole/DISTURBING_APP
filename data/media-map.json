@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T21:00:24.497107+00:00",
+  "updated": "2026-12-17T21:00:37.838615+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -23841,6 +23841,32 @@
       },
       "mirroredAt": "2026-12-17T21:00:24.497107+00:00",
       "checkedAt": "2026-12-17T21:00:24.497107+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/4-freedom-poster-v9_3.jpg": {
+      "path": "assets/pages/media/4-freedom-poster-v9_3.jpg",
+      "bytes": 125729,
+      "blobSha": "fe89a89991aac7bec058703498e9cba9923f7e26",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:37.838615+00:00",
+      "checkedAt": "2026-12-17T21:00:37.838615+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/banner-distorsion-webserie1013_6.jpg": {
+      "path": "assets/pages/media/banner-distorsion-webserie1013_6.jpg",
+      "bytes": 37476,
+      "blobSha": "8bf6250fb0ba6a5e29f1830147d8d5648094866c",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T21:00:37.838615+00:00",
+      "checkedAt": "2026-12-17T21:00:37.838615+00:00",
       "source": "mirror"
     }
   },
