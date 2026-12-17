@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T23:06:31.447869+00:00",
+  "updated": "2026-12-17T23:51:56.368562+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -8802,9 +8802,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/a4-v4-2_orig.jpg": {
-      "path": "assets/stories/033/a4-v4-2_orig.jpg",
-      "bytes": 371574,
-      "blobSha": "101c11111f7bc3b5c2252d4572841cc6b46d853e",
+      "path": "assets/stories/033/a4---v4_2.jpg",
+      "bytes": 2602982,
+      "blobSha": "b9a2b28a8fe255e9d175fe437149cccdbc7bceac",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -8812,7 +8812,9 @@
       },
       "mirroredAt": "2026-12-06T02:06:48.927361+00:00",
       "checkedAt": "2026-12-06T02:06:48.927361+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T23:51:56.365571+00:00",
+      "previousPath": "assets/stories/033/a4-v4-2_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/aquatika-1.jpg": {
       "path": "assets/stories/083/aquatika-1.jpg",
