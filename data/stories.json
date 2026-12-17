@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T23:38:25.656648+00:00",
+  "updated": "2026-12-17T23:38:33.515209+00:00",
   "stories": [
     {
       "id": "074",
@@ -2130,11 +2130,18 @@
         "extra"
       ],
       "readTime": 18,
-      "publicTeaser": "https://www.youtube.com/embed/EcYjSdAYtZs",
+      "publicTeaser": "https://www.youtube.com/watch?v=EcYjSdAYtZs",
       "contentRelations": [
         {
           "src": "assets/stories/163/bannersaga_raven---int.jpg",
           "sagaId": "la-trilogia-de-raven"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "EcYjSdAYtZs",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
