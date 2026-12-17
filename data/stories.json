@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T16:16:46.578381+00:00",
+  "updated": "2026-12-17T16:27:34.801892+00:00",
   "stories": [
     {
       "id": "074",
@@ -2335,7 +2335,14 @@
         "TEASER"
       ],
       "features": [],
-      "readTime": 10
+      "readTime": 14,
+      "contentRelations": [
+        {
+          "src": "assets/stories/028/bannersaga_hermanos---int.jpg",
+          "sagaId": "una-historia-de-hermanos"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/uodkghxUuGI"
     },
     {
       "id": "153",
