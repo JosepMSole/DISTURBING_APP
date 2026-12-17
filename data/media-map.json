@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T11:44:27.074446+00:00",
+  "updated": "2026-12-17T16:04:47.405590+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10338,9 +10338,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/la-vida-de-azel-4_orig.jpg": {
-      "path": "assets/stories/005/la-vida-de-azel-4_orig.jpg",
-      "bytes": 68547,
-      "blobSha": "ab75e2c6f90284a3df070f5188ac1488ee987def",
+      "path": "assets/stories/005/bannersaga_azel---int.jpg",
+      "bytes": 488264,
+      "blobSha": "0cf6d8ffd53ae955a53c7cabda62d6600a06fdb1",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -10348,7 +10348,9 @@
       },
       "mirroredAt": "2026-12-06T02:10:44.322806+00:00",
       "checkedAt": "2026-12-06T02:10:44.322806+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T16:04:47.404592+00:00",
+      "previousPath": "assets/stories/005/la-vida-de-azel-4_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/libromisterioso-michel_orig.jpg": {
       "path": "assets/stories/097/libromisterioso-michel_orig.jpg",
