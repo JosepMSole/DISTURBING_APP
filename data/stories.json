@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T16:05:17.634111+00:00",
+  "updated": "2026-12-17T16:05:25.547157+00:00",
   "stories": [
     {
       "id": "074",
@@ -2450,7 +2450,29 @@
           "sagaId": "la-vida-de-azel"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/bGP2hDRLzR4"
+      "publicTeaser": "https://www.youtube.com/watch?v=bGP2hDRLzR4",
+      "mediaAssetTags": [
+        {
+          "mediaId": "ikRtpP0ID1o",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "UDleEikyuhY",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "oRVkSR6YJqI",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "bGP2hDRLzR4",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "069",
