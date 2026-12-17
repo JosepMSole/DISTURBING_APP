@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T16:34:25.466155+00:00",
+  "updated": "2026-12-17T16:34:33.247913+00:00",
   "stories": [
     {
       "id": "074",
@@ -2382,7 +2382,7 @@
           "sagaId": "dark-limits-prelude"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/HKSTH3NxNjE",
+      "publicTeaser": "https://www.youtube.com/watch?v=HKSTH3NxNjE",
       "mediaAssetTags": [
         {
           "mediaId": "HKSTH3NxNjE",
