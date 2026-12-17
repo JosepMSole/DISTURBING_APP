@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:04:47.405590+00:00",
+  "updated": "2026-12-17T16:16:04.794167+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9569,9 +9569,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-prelude-1_orig.jpg": {
-      "path": "assets/stories/023/dark-limits-prelude-1_orig.jpg",
-      "bytes": 102374,
-      "blobSha": "6da3669fa4c4fdf869eee43ff4553d1455bfddad",
+      "path": "assets/stories/153/bannersaga_darklimitsprelude---int.jpg",
+      "bytes": 684263,
+      "blobSha": "ed015c00c8f1cc9a9360a7d5a0b187a50c70ebdd",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9579,7 +9579,9 @@
       },
       "mirroredAt": "2026-12-06T02:08:35.711102+00:00",
       "checkedAt": "2026-12-06T02:08:35.711102+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T16:16:04.793169+00:00",
+      "previousPath": "assets/stories/023/dark-limits-prelude-1_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/dark-limits-prelude-4_orig.jpg": {
       "path": "assets/stories/287/dark-limits-prelude-4_orig.jpg",
