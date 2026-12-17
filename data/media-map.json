@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:16:04.794167+00:00",
+  "updated": "2026-12-17T16:27:02.132170+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11685,9 +11685,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/una-historia-de-hermanos-1_orig.jpg": {
-      "path": "assets/stories/028/una-historia-de-hermanos-1_orig.jpg",
-      "bytes": 119357,
-      "blobSha": "f8e91898c07c82af8fcc3ad7819c002d6f5cc71a",
+      "path": "assets/stories/028/bannersaga_hermanos---int.jpg",
+      "bytes": 718898,
+      "blobSha": "2b90714a961da38575f850dda349992fe5af28df",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11695,7 +11695,9 @@
       },
       "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
       "checkedAt": "2026-12-06T02:14:12.666387+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T16:27:02.131174+00:00",
+      "previousPath": "assets/stories/028/una-historia-de-hermanos-1_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/web-stjordi-turisme_orig.jpg": {
       "path": "assets/stories/162/web-stjordi-turisme_orig.jpg",
