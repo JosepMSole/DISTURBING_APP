@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T16:27:02.132170+00:00",
+  "updated": "2026-12-17T19:49:51.807955+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11421,9 +11421,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/simbols-reis-obscurs-3-part-1.jpg?1748683796": {
-      "path": "assets/stories/274/simbols-reis-obscurs-3-part-1.jpg",
-      "bytes": 59754,
-      "blobSha": "562ab503b566733683bb11aef7dba4a7b93e2f37",
+      "path": "assets/stories/274/reis-obscurs---part-1.jpg",
+      "bytes": 1145569,
+      "blobSha": "a9548bcd73d65a7308d07ed91224ab1765015350",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11431,7 +11431,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
       "checkedAt": "2026-12-06T02:13:52.487742+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T19:49:51.805960+00:00",
+      "previousPath": "assets/stories/274/simbols-reis-obscurs-3-part-1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/titol-exclusivo-libro-x.png?1741803462": {
       "path": "assets/stories/018/titol-exclusivo-libro-x.png",
