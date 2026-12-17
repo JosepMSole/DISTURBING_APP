@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "id": "freedom_expanded",
+  "title": "FREEDOM_EXPANDED",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "EXPANDED INFO"
+        },
+        {
+          "type": "heading",
+          "text": "CAPÍTULOS (x3)"
+        },
+        {
+          "type": "p",
+          "text": "07 / 03 / 2013",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/NzY6Tibttt8",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "14 / 03 / 2013",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/Yq-8JfhQj9w",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "21 / 03 / 2013",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/czVSYEXKjWw",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "The Making of Distorsion 4"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/8zYLJzkFoA0",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "El cuarto volumen de la webserie pidió más, mucho más que los volúmenes anteriores.\n\nEn números cuenta con: 1 año para la realización del proyecto en global, 13 actores de distintos lugares (Tarragona, Barcelona, Cambrils, l'Ametlla de Mar), la participación del conocido actor de Tv3 Oriol Grau, banda sonora original compuesta por Carles Torrent (Girona) y colaboración del grupo Metropol (Valencia) con su canción \"Silent Rockets\".",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Tras Distorsion: Dismiss (el volumen 3) la serie necesitaba empezar a ensancharse y contar más historias aparte de los científicos que crearon el virus, así que apareció el Grupo Pegasus con sus 5 protagonistas.\n\nPersonalmente, y como director del proyecto, Freedom para mi finalizó una etapa y una manera de hacer las cosas. Seria como una conclusión de lo que hemos estado haciendo los últimos 4 años.",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/7_bDcW5ye94",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "La idea es que a partir de ahora la serie cambie de estilo y sea más adulta. Por este motivo era necesario todo lo que ha supuesto Freedom. Todas y cada una de las personas que se han involucrado o colaborado han realizado de manera genial su tarea, empezando por la postproducción y 3D del maestro Xavier Solans, hasta las actuaciones de todos los actores y actrices (hasta ahora no habían salido chicas en la serie!), pasando por amigos que han colaborado en alguno de los rodajes, y hasta toda la gente que ha apoyado el proyecto desde el principio y día a día.\n\n​No es fácil hacer esto cuando no se tiene \"padrinos\" ni dinero, pero al final las ganas de hacer las cosas son lo que cuenta, y el resultado son 20 minutos con distintas tramas y subtramas que conforme avanzan se van conectando y nos dan una nueva perspectiva de la historia del virus. Como nota friki, finalmente se pudo cumplir la \"gracia\" de poner coches voladores por encima de la Catedral de Tarragona, algo que no había hecho nunca nadie.\n\nTras la experiencia de Freedom y viendo que cada volumen cuesta más tiempo y requiere más esfuerzo, se planteó que el próximo volumen se estrenara a finales de 2014 y no a principios como se ha ido haciendo hasta ahora.\n\nA partir de este punto, el proyecto WEBSERIE DISTORSION entró en un hiato indefinido, en gran parte debido a la crisis económica de la época y sus consecuencia en el tiempo...",
+          "align": "justify"
+        },
+        {
+          "type": "heading",
+          "text": "Vianda Grafica"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/3raAhEI0ngs",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "Teaser-Pósters (Marzo-Diciembre 2012)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/01-distorsion4-poster02-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/02-distorsion4-poster03-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/03-distorsion4-poster05-2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/04-distorsion-freedom-poster4-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/05-freedom-poster5-v1-2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/06-freedom-poster6-v4-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/07-freedom-poster14-221212-v1-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/08-freedom-poster15-stesteve12-v1-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster11f-pegasus-v1-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster13-v1-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster18-v2-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster10-v2-1_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "DVD Cover"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/freedom-dvdcover-v2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-dvdcover-v3_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Proyección Sala Kesse (Tarragona) (27/Abril/2013)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/kesse-01_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/kesse-02.jpg"
+            },
+            {
+              "src": "assets/pages/media/kesse-03_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pósters de Personajes"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/freedom-poster7a-v2-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster7b-v2-1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster8a-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster8b-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster8c-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster9-v1-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster11b-providence-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster11c-lancer-v1-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster11d-rawhide-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster11e-deacon-v1-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/freedom-poster16-v2-1_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Personajes Vol. 4 (Spoilers!)"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/deacon_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DEACON\nMarc Giraldes\nLíder del Grupo Pegasus. Su trama en Freedom comienza cuando recibe una llamada de su anterior cliente informándole que la muestra entregada de virus Distorsion fué un fracaso.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/desmond-5_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DR. DESMOND PHELPS (5)\nJavi Coll\nUno de los responsables de la creación del virus. Su vida se arruinó a causa de ello, y desde entonces su único objetivo fue el de encontrar una cura para su hijo. Experimentar con clones empezó a darle resultados. Su tiempo se acaba.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/landen_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DR. MICHAEL LANDEN\nJavier Guelbenzu\nAntiguo amigo de Desmond Phelps. Cuando se enteró de lo que le pasó, empezó a ayudarle con la creación de una cura para el virus. Phelps le tiene mucha confianza.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/cliente_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "CLIENTE\nOriol Grau\nMisterioso personaje que encargó la creación de un virus y su antídoto al Grupo Pegasus, con bastante reputación en este campo.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/eagle_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EAGLE\nEric Palau\nSe trata del novato en el Grupo Pegasus. Es el \"protegido\" de Providence.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/providence_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "PROVIDENCE\nEstrella Ros\nMiembro del Grupo Pegasus. De alguna manera tutela la entrada del nuevo miembro: Eagle.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/lancer_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "LANCER\nJosep Maria Pallisé\nMiembro del Grupo Pegasus. Es un personaje muy seguro de sí mismo y muy curtido.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/rawhide_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "RAWHIDE\nMarta Gutiérrez\nMiembro del Grupo Pegasus. Es la informática del equipo y pocas cosas escapan a su control.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/vigia_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "VIGÍA\nBiel Capdevila\nMilitar que se encuentra en su puesto de vigilancia en medio de unas maniobras del ejército en las playas de Cheleken, en Turkmenistán.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/espia_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "ESPÍA\nJose Antonio Hostert Nso\nSe infiltra con la misión de hacer una prueba en campo real de la aplicación del virus Distorsion.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/owen_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "OWEN PHELPS\nDavid Pallisé\nEl hijo del Dr. Desmond Phelps, que se contagió por error del virus 5 años atrás. El tiempo ha pasado y está creciendo todavía enchufado a unas máquinas. El tiempo se va acabando.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/mistery_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "PERSONAJE MISTERIOSO\nAntonio Castellano\nEste personaje aparece en dos momentos que son bastante claves y que hasta el final no descubrimos de quien se trata.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/encapuchado_orig.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "ENCAPUCHADO\nAbel Corts\nEl típico matón a sueldo, que va a hacer algo muy feo.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/evolucion-phelps_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013_7.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}

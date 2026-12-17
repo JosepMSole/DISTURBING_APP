@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "dismiss",
+  "title": "DISMISS",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/pages/media/vol-3_9.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Desmond Phelps es un científico privado al que pagan por investigar y desarrollar cosas que no todo el mundo está dispuesto a investigar. Su vida cambiará para siempre el día que un hombre con traje le ofrece un nuevo trabajo...",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/AiEt2TozIrE",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/L8HQJ6SYYsc",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/N67mNDgyRgo",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/g5VFf29cqJc",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/kbrUByjUnVY",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/Pm_Ssopa0Fo",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/-_1C5jWJkZw",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/kDS1udwVhDI",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/cX3rY9S2UNs",
+          "title": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/a-dismiss-posters-personatges_7.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "page_link",
+          "href": "#/page/dismiss_expanded",
+          "label": "CLIC AQUÍ PARA ACCEDER A INFO AMPLIADA"
+        },
+        {
+          "type": "heading",
+          "text": "2012"
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013_3.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}

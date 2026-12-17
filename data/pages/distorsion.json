@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "distorsion",
+  "title": "DISTORSION",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Distorsion empieza con la historia de Desmond Phelps y de un virus nacido en secreto que va a cambiarlo todo.\nNadie sabe cómo detenerlo, nadie sabe qué deja atrás, y cada nuevo caso demuestra que lo peor aún no ha empezado...",
+          "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Descubre la historia completa, formada por 15 capítulos + CODA final:",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/distorsion-chapters-1.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-2.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-3.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-4.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-5.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-6.jpg",
+              "href": "#/story/007"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-7.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-8.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-9.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-10.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-11.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-12.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-13.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-14.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-15b.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/distorsion-chapters-codab.jpg",
+              "href": "#/story/026"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Esta historia tiene su origen en la WEBSERIE DISTORSION, un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas. El problema fueron las crisis económicas de esa época, que imposibilitaron continuarlo. Años después, Distorsion encuentra un nuevo hogar en Disturbing Stories, donde se explica la historia completa a través de 4 intensos relatos: Phelps, Infection, Virus y Vendetta (+ el epílogo interactivo \"CODA\")",
+          "align": "justify"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/069-v1.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/007-square-v1.jpg",
+              "href": "#/story/007"
+            },
+            {
+              "src": "assets/pages/media/016-square-v1.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/026-square-v1-blocked.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/extra-05-v2-blocked.jpg",
+              "href": "#/extra/extra-05"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Haz clic en el siguiente banner para ir a la actual SAGA Distorsion de Disturbing Stories (2025-2026):",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/distorsion-2_7.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/saga/distorsion"
+        },
+        {
+          "type": "p",
+          "text": "Haz clic en el siguiente banner para ver el proyecto original de la WEBSERIE Distorsion (2010-2013):",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/banner-distorsion-webserie1013.jpg",
+              "href": "#/page/distorsion-webserie"
+            },
+            {
+              "src": "assets/pages/media/dna-orbit-animated.gif"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "PROYECTO DISTORSION\n2010 - 2026",
+          "align": "center"
+        }
+      ]
+    }
+  }
+}

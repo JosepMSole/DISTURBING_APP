@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "id": "dismiss_expanded",
+  "title": "DISMISS_EXPANDED",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "EXPANDED INFO"
+        },
+        {
+          "type": "heading",
+          "text": "CAPÍTULOS (x2)"
+        },
+        {
+          "type": "p",
+          "text": "24 / 02 / 2012",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/UyLp8pltgP4",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "02 / 03 / 2012",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/IJC78Ir_TA8",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "The Making of Distorsion 3"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/kDS1udwVhDI",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "​DISMISS fue un arduo proceso de reconversión de la serie.\n\nCRONOSTUDIOS necesitaba dar un cambio radical en sus producciones ya que el formato HD estaba más establecido.\n\nComo la historia de las dos primeras temporadas se cerraba en REDEMPTIA, se profundizó más en los hechos que llevaron a tal situación, así que siguiendo también las reglas de las terceras partes, se optó por una precuela.\n\nDISMISS nos cuenta la vida anterior del doctor Desmond Phelps. Descubrimos el trabajo con su socio y el motivo por el que aceptan, así como la relación del doctor con su hijo.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "El tercer volumen de DISTORSION necesitó mucho más trabajo que cualquier otra producción de CRONOSTUDIOS hasta la fecha. Asimismo fué el empuje definitivo para que pasaramos a ser un colectivo.\n\nDe nuevo destacar a Xavier Solans con su gran destreza en la creación 3D y a Laura Massagué por el gran trabajo que realizó en materia de caracterización.\n\nLa historia se presentó en dos capítulos: \"La Vida Anterior\" y \"Renacimiento\", pero finalmente (tal y como se planeó desde un principio) se juntaron en un solo cortometraje de 12 minutos que enviamos a doblar profesionalmente al catalán y castellano, adquiriendo una nueva dimensión.\n\nPor primera vez DISTORSION tenía un volumen que funcionaba de manera autónoma, sin necesidad de ver nada de lo anterior. Así se cumplia ese deseo de CRONOSTUDIOS de poder hacer un antes y un después con las producciones realizadas en SD (Definición Estandard).",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Fotos de Producción:",
+          "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Cabe destacar que este tercer volumen de DISTORSION se mantuvo en secreto durante un año y hasta el cuarto video promocional no se desveló que se trataba de la continuación de DISTORSION.\n\n​El apartado gráfico también tuvo un camino, un proceso que duró un año y medio y que podéis ver en el video \"Dismiss - Vianda Grafica\" (más abajo)\n\nComo anécdota, compramos un hámster para las escenas de laboratorio al que, tras el rodaje, conseguimos encontrarle un hogar. Ahora vive en l'Ametlla de Mar junto con otros hamsters. Gracias Bibiana.\n\nEn definitiva: DISMISS cumplió la espectativas que queríamos conseguir y se conviritió en el punto diferencial de las producciones de CRONOSTUDIOS en 2012.",
+          "align": "justify"
+        },
+        {
+          "type": "heading",
+          "text": "Vianda Grafica"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/cX3rY9S2UNs",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "Teaser-Pósters (Enero-Diciembre 2011)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/dismiss-poster2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/dismiss-cartell6-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/dismiss-cartell10-v3-4_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "DVD Cover"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/dismiss-dvdcover-v2_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DVD Cover",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/dismiss-bdcover-v2-2_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "BluRay Cover",
+          "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Pósters Oficiales (Diciembre 2011 - Enero 2012)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/vol-3_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/mateo-3-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/colla-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/marc-1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/socia-3-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/ricardo-2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/a-dismiss-posters-personatges_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Portadas Cómics QR (Octubre 2012)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/12-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/13-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/viandagrafica-v1-lq_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Motion-Poster (Diciembre 2011)",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/zIHpknprfaw",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "Fotogramas"
+        },
+        {
+          "type": "heading",
+          "text": "Personajes Vol. 3 (Spoilers!)"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/desmond-1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DESMOND PHELPS (1)\nJavi Coll\nUn científico privado que se dedica a investigar y desarrollar cosas que no todo el mundo está dispuesto a investigar. Trabaja con su socio, Walter Lirdnam, y a ambos les cambiará la vida para siempre cuando logran crear el virus Distorsion.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/owen.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "OWEN PHELPS\nMateo Garcia\nEl hijo del Dr. Desmond Phelps. Es lo único que le queda a Phelps y por eso todo lo que le ha motivado hasta ahora es el hecho de intentar que no le faltara de nada, añorando poder formar una familia el día de mañana.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/deacon.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DEACON\nMarc Giraldes\nUn misterioso personaje que aparece para cambiar la vida a los protagonistas. Conoceremos más acerca de Deacon en el volumen 4.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/desmond-2.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DESMOND PHELPS (2)\nJavi Coll\nEl doctor empieza a tener secuelas físicas por su contagio con el virus. Lleva 2 años intentando buscar una cura para su hijo, pero de momento solo ha conseguido inhibidores temporales para los efectos.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/desmond-3.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DESMOND PHELPS (3)\nJavi Coll\nTras 5 años de experimentos logra crear un clon suyo con el que cree poder generar una composición viable para erradicar los efectos del virus, pero su camino va a ser mucho más largo y difícil.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/clon-1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "CLON #1\nJavi Coll\nSe trata de la última opción que contempla de manera viable el Dr. Desmond Phelps para poder generar una cura para el virus. El problema está en que cuando despierta resulta tener la mente totalmente afectada y no ve más que sufrimiento y agonía.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/interior-clon-1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "INTERIOR DEL CLON #1\nJavi Coll\nLas imágenes de desesperación, sufrimiento y agonía que sufre el primer clon del Dr. Phelps están ejemplificadas en este personaje.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013_4.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}

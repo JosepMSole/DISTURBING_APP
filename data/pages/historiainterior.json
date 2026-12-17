@@ -1,0 +1,437 @@
+{
+  "schema": 1,
+  "id": "historiainterior",
+  "title": "HISTORIAINTERIOR",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/pages/media/vol-1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Descubre los 8 capítulos que conformaron la primera temporada, titulada \"LA HISTORIA INTERIOR\", donde conoceremos unos extraños personajes mudos...",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/Fh20BlXkTs4",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "TEMPORADA COMPLETA"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/videoseries?si=98u2CrYP8hEWdv-Q&list=PL8D01836A999E46A2",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "CAPÍTULOS (x8)"
+        },
+        {
+          "type": "p",
+          "text": "07 / 03 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/NIM1rlRH2Wc",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "15 / 03 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/i98PVPlglXM",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "22 / 03 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/2e-yvrW2V_I",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "29 / 03 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/zswSPoWZUps",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "05 / 04 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/W1mS6m0sn6I",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "11 / 04 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/NQcADWZYB7o",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "19 / 04 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/SZGO9uP2o_s",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "26 / 04 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/p7P6uSIhIbg",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "The Making of Distorsion 1"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/Rz8LjRh7SQQ",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "​En Marzo de 2010 empezó la gran aventura de DISTORSION con la aparición de un cortometraje titulado \"12\" que narraba una acción muy simple: un joven al que disparan mientras hacía footing, con su posterior agonía hasta la muerte.\n\nEste corto que no tenía más pretensiones que la de probar unos filtros de postproducción y unos cuantos trasfocos con nuestra vieja cámara PANASONIC, se convirtió en el primer capítulo de una trilogía de cortos, que posteriormente eran 5 partes hasta llegar a los 8 capítulos que la conforman.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Para nosotros fue un ejercicio de creatividad muy bueno, porque fuimos sacando una serie de tramas y subtramas interconectadas entre sí y con un final inesperado. Nos gustó mucho la presión que nos autoimpusimos para sacar un capítulo cada domingo por la noche (marzo y abril de 2010), hecho que nos obligaba a grabar dos capítulos en un sábado para poder estrenar uno domingo y el otro pasada una semana.\n\nTambién hay que destacar que cada capítulo cuenta con un filtro distinto, característica que alimentaba la rareza y creatividad de la serie.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "La webserie DISTORSION se convirtió en un experimento audiovisual con el que pudimos probar (y aprender) muchas cosas.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/fairplay.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "CURIOSIDADES (spoilers)\n\nLos nombres de los capítulos (que eran números) originalmente tenían una explicación (que ya sale en los posters QR de Octubre de 2012):\n​\n- Los 12 últimos latidos de una vida\n- 3 Tiros\n- 5 litros de gasolina\n- Depósito a 0\n- 2 yós\n- 7 Cuchilladas\n- 1 Solo\n- Sekakmat (significa Jaque Mate en Malayo)",
+          "align": "justify"
+        },
+        {
+          "type": "heading",
+          "text": "Vianda Grafica"
+        },
+        {
+          "type": "p",
+          "text": "Portadas Originales (Marzo-Abril 2010)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/12-01_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/3-01_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/5-01_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/0-01-fbook.jpg"
+            },
+            {
+              "src": "assets/pages/media/2-02_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/poster-7-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/poster-1-3-copia-2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/sakakmat-01_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Construye tus gafas 3D"
+        },
+        {
+          "type": "p",
+          "text": "​Guarda la plantilla e imprímela para construir tus gafas 3D (para la intro del Capítulo 7)",
+          "align": "justify"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/697596370.gif"
+            },
+            {
+              "src": "assets/pages/media/poster-1-3-copia-2.jpg"
+            },
+            {
+              "src": "assets/pages/media/distorsion-ulleres-3d_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "DVD Cover"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/distorsion1-exteriorb_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Exterior",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/distorsion1-interior_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Interior",
+          "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Portadas Nueva Versión (Septiembre 2010)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/1-12-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/2-3-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/3-5-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/4-0-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/5-2-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/6-7-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/7-1-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/8-s2-copia_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Portadas Cómics QR (Octubre 2012)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/01-v2-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/02-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/03-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/04-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/05-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/06-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/07-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/08-v1-lq_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Personajes Vol. 1 (Spoilers!)"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/temp1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Uno de los factores que nos gustó más cuando hicimos el primer volumen fue el hecho de jugar con el estilo \"cliffhanger\", es decir, terminar cada capítulo con una sorpresa que se resuelve en el próximo capítulo.\n​\nSi quieres ver primero los 8 capítulos sin saber nada, entonces no leas más. Si por el contrario ya los has visto (o te da igual) entonces aquí tienes la descripción de todos los personajes:",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/corredor_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL CORREDOR\n​Es el punto cero del volumen 1 y de la serie. A partir de lo que le pasa a él se originan todos los hechos que vienen después. Significa que, al ser el primer contacto entre las personalidades de Globeca, es el inicio del fin de ese sujeto.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/asesino_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL ASESINO\n​Esta figura encarna nuestros deseos de venganza y casi siempre está identificado por ir encapuchado y armado. Es un personaje importante tanto en el primer como en el segundo volumen. Sobre sus acciones se enlazan muchas otras.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/conductor_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL CONDUCTOR\nUn personaje que también sufre un destino distinto al que le tocaba al interactuar con otra de las personalidades. No tiene más función que la de nexo entre otras personalidades.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/curioso_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL CURIOSO\nUn tipo al que le sorprende tanto ver a otro como él que empieza a seguirlo motivado por su curiosidad hasta abrazar su destino final de manera repentina y explosiva.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/macabro_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL MACABRO\nMezcla de locura, ira y no saber que línea separa lo bueno de lo malo, este personaje no sabe siquiera porqué existe. Él es otro personaje clave del primer y segundo volumen y sobre su camino se enlazan otras historias de las otras personalidades.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/ying_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL YING\nAl final del último capítulo vemos a dos personajes jugando una partida de ajedrez. Esto representa nuestro YING y nuestro YANG, lo bueno y lo malo, jugando varias estrategias, usando como fichas nuestras personalidades.\n​El Ying, debe asumir su derrota.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/yang_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "EL YANG\nAl final del último capítulo vemos a dos personajes jugando una partida de ajedrez. Esto representa nuestro YING y nuestro YANG, lo bueno y lo malo, jugando varias estrategias usando como fichas nuestras personalidades.\n​El Yang, está muy seguro de sus movimientos.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/globeca.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "GLOBECA\nEl loco que aparece al final con camisa de fuerza, es el contenedor de todas estas personalidades. Este personaje lo conoceremos más a fondo en el volumen 2 y veremos el porqué de su creación en el volumen 4.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
+          "align": "center"
+        },
+        {
+          "type": "heading",
+          "text": "2010"
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013_1.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}

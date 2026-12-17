@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "freedom",
+  "title": "FREEDOM",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/pages/media/4-freedom-poster-v9_3.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "En 2010 dos científicos privados desarrollaron un terrible virus (por encargo) que quisieron llamar Distorsion. Al Dr. Desmond Phelps, uno de los culpables de esta creación, le cambia la vida completamente y empieza una cuenta atrás para encontrar una cura para su hijo, contagiado \"accidentalmente\". Conoceremos también quien está detrás de este encargo y las fatales consecuencias del virus...",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/uLdD6uWnRMc",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/eelIWVLHoBg",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/DZYyFHN4pY8",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/DDqYJEWh25s",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/LmsEoXf9oh8",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/8zYLJzkFoA0",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/3raAhEI0ngs",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/7_bDcW5ye94",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/FKL8XpB2JuY",
+          "title": ""
+        },
+        {
+          "type": "page_link",
+          "href": "#/page/freedom_expanded",
+          "label": "CLIC AQUÍ PARA ACCEDER A INFO AMPLIADA"
+        },
+        {
+          "type": "heading",
+          "text": "2013"
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013_6.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "distorsion-webserie",
+  "title": "DISTORSION WEBSERIE",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La webserie DISTORSION fue un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas.",
+          "align": "justify"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/disturbing-stories-distorsion-webserie-2010-13_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/distorsion-lawebserie-postergeneric2012-1-3_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A continuación encontrarás los capítulos originales del proyecto realizado entre 2010-2013.\n​Entra en la temporada que quieras pinchando en la imagen:",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/webserie-vol1b_orig.jpg",
+              "href": "#/page/historiainterior"
+            },
+            {
+              "src": "assets/pages/media/webserie-vol2_orig.jpg",
+              "href": "#/page/redemptia"
+            },
+            {
+              "src": "assets/pages/media/webserie-vol3c_orig.jpg",
+              "href": "#/page/dismiss"
+            },
+            {
+              "src": "assets/pages/media/webserie-vol4_orig.jpg",
+              "href": "#/page/freedom"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "NOTA: Debido a un tema de derechos de imagen, por ahora, la webserie completa (que ya se realizó entre 2010 y 2013), NO puede formar parte de los capítulos oficiales de Disturbing Stories, pero SÍ que puedes visionar los cortos originales que se subieron en su día, para que te ayude a contextualizar la historia.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Este proyecto pretendía llegar a los 9 volúmenes, pero debido a la situación continuada de crisis de la época, tuvo que detenerse la producción. Ahora, más de 10 años después del estreno del último capítulo, la historia oficial de DISTORSION sigue a partir de aquí, y terminará de explicar el relato completo a lo largo de 4 intensas DISTURBING STORIES .",
+          "align": "justify"
+        },
+        {
+          "type": "page_link",
+          "href": "#/saga/distorsion",
+          "label": "4 intensas DISTURBING STORIES"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/distorsion-full-saga-v2_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Haz clic en el siguiente banner para ir a la actual saga Distorsion de Disturbing Stories (2025-2026):",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/distorsion-2_1.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/saga/distorsion"
+        }
+      ]
+    }
+  }
+}

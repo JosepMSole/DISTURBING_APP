@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "id": "redemptia",
+  "title": "REDEMPTIA",
+  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "cover": "",
+  "tabs": {
+    "read": {
+      "label": "CONTENIDO",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/pages/media/redemptia-cartell9-copia-web_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "\"REDEMPTIA\", el segundo volumen de la webserie, sentó las bases de la historia de Distorsion para llevarla más allá a partir de Dismiss...",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/iuwyfbbPlhk",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/5oiZF_Att50",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/joQqLtiFV8Q",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/vgIStFSYFKg",
+          "title": ""
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/LYtdGl_sQXM",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "TEMPORADA COMPLETA"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/videoseries?si=CzVmYvxS8froPqn3&list=PL73E334050A5F4648",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "CAPÍTULOS (x3)"
+        },
+        {
+          "type": "p",
+          "text": "25 / 12 / 2010",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/kaTKLSnzPGQ",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "01 / 01 / 2011",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/V4IMZ0TYj3k",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "06 / 01 / 2011",
+          "align": "center"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/5swIZa_9J5A",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "The Making of Distorsion 2"
+        },
+        {
+          "type": "p",
+          "text": "​Cuando terminó \"La Historia Interior\", vimos que a muchas personas de nuestro entorno les gustó que hiciéramos una serie, así que estuvimos todo el verano de 2010 dándole vueltas a una posible historia que continuara la trama de DISTORSION, con el final abierto dejado por la primera temporada. De esta manera se escribió el guion de esta segunda tanda que se tituló REDEMPTIA.\n\nQuisimos hacer menos cantidad, pero de mejor calidad (para la época), así que hicimos una cosa que nunca habíamos probado: ¡rodamos bajo el agua! La experiencia fue muy enriquecedora. Esta vez las localizaciones se dividieron entre l'Ametlla de Mar y Tarragona.",
+          "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/zNfC9cVFZns",
+          "title": ""
+        },
+        {
+          "type": "p",
+          "text": "Lo que también nos gustó mucho fue el hecho de ampliar escenas que habíamos rodado en la primera temporada, con algunas acciones iguales, pero desde otro punto de vista. También hubo un gran trabajo de maquillaje y caracterización por parte de nuestra compañera Laura Massagué, así como el toque de efectos especiales de nuestro compañero Xavier Solans.\n\nTambién hay que citar a Jose Antonio Segura, que nos hizo una sesión de fotos muy buena en el Fortí de la Reina (Tarragona), y a Javier Sitjas, que realizó una magnífica ilustración del protagonista y que se convirtió en uno de los posters.\n\nQueríamos dar las gracias a los dos patrocinadores de l'Ametlla de Mar que nos ayudaron: el Restaurante Lorena y el Pub Forum, que nos respaldaron económicamente cuando las cosas no iban tan mal.\n\nFinalmente los tres capítulos se estrenaron en fechas navideñas.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Sesión a cargo de Jose A. Segura:",
+          "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Fotos de Producción:",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/02-agonia.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Micro-cortometraje \"Agonia\"\n​Aprovechando la grabación bajo el agua, rodamos un micro-corto para un concurso de Halloween de Port Aventura en 2010 (que no ganamos, pero que nos divertimos haciendo) que está dentro del mismo universo de Distorsion."
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/COMfPqlw_9U",
+          "title": ""
+        },
+        {
+          "type": "heading",
+          "text": "Vianda Grafica"
+        },
+        {
+          "type": "p",
+          "text": "Teaser-Pósters (Septiembre-Diciembre 2010)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/redemptia-cartell4-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell6-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell8-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell10-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell11-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-capitols-2_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-posterweb-seriesinternet_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell7-copia_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "DVD Cover"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/redemptia-dvdcoverb-v1_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/promo-dvd-redemptia_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pósters Oficiales (Diciembre 2010)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/1redemptia-arena-v3-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/2redemptia-aqua-v3-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/3redemptia-globeca-v2-copia_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/redemptia-cartell9-copia-web_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Portadas Cómics QR (Octubre 2012)",
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/09-v1-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/10-v4-lq_orig.jpg"
+            },
+            {
+              "src": "assets/pages/media/11-v3-lq_orig.jpg"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Personajes Vol. 2 (Spoilers!)"
+        },
+        {
+          "type": "p",
+          "text": "Los personajes nuevos y principales que aparecen en el volumen 2 son los siguientes (El resto que aparece son del volumen 1):",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/globeca_orig.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "GLOBECA\nEl nexo del volumen. Es ver un poco la historia del primer volumen pero desde la prespectiva externa. Posee un desequilibrio tan avanzado que puede llegar a interactuar con esas otras realidades internas.\n\n​El porqué de su creación lo veremos en el volumen 4.",
+          "align": "justify"
+        },
+        {
+          "type": "image",
+          "src": "assets/pages/media/desmond-4.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "DESMOND PHELPS (4)\nEste personaje aparece al final del volumen para dar una nueva perspectiva de la historia. A partir del momento en que aparece es donde realmente empieza la historia global de la webserie.\n​\n​Veremos su historia completa entre los volúmenes 3 y 4.",
+          "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "Ambos personajes también están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
+          "align": "center"
+        },
+        {
+          "type": "heading",
+          "text": "2011"
+        },
+        {
+          "type": "p",
+          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "align": "center"
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/media/banner-distorsion-webserie1013.jpg",
+          "alt": "",
+          "caption": "",
+          "href": "#/page/distorsion-webserie"
+        }
+      ]
+    }
+  }
+}
