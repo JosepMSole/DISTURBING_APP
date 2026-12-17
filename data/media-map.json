@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T20:58:06.442117+00:00",
+  "updated": "2026-12-17T20:58:42.765209+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -22905,6 +22905,110 @@
       },
       "mirroredAt": "2026-12-17T20:58:06.442117+00:00",
       "checkedAt": "2026-12-17T20:58:06.442117+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/disturbing-stories-distorsion-webserie-2010-13_orig.jpg": {
+      "path": "assets/pages/media/disturbing-stories-distorsion-webserie-2010-13_orig.jpg",
+      "bytes": 138619,
+      "blobSha": "97d5e0e1464420f0771a4b1debcfb845e82e7555",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-lawebserie-postergeneric2012-1-3_orig.jpg": {
+      "path": "assets/pages/media/distorsion-lawebserie-postergeneric2012-1-3_orig.jpg",
+      "bytes": 49871,
+      "blobSha": "57a15a2173cca3a64cf625335f07cfa6dac59140",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/webserie-vol1b_orig.jpg": {
+      "path": "assets/pages/media/webserie-vol1b_orig.jpg",
+      "bytes": 124511,
+      "blobSha": "453b10a9af31b15f3f475ea2f1da8ebfe03d0d35",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/webserie-vol2_orig.jpg": {
+      "path": "assets/pages/media/webserie-vol2_orig.jpg",
+      "bytes": 74523,
+      "blobSha": "30ae7d805071b3fbe89153046f5a94c1b84f7d57",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/webserie-vol3c_orig.jpg": {
+      "path": "assets/pages/media/webserie-vol3c_orig.jpg",
+      "bytes": 146250,
+      "blobSha": "df3d4c604d35b178200cab6cfb5218e9f73cfef5",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/webserie-vol4_orig.jpg": {
+      "path": "assets/pages/media/webserie-vol4_orig.jpg",
+      "bytes": 79389,
+      "blobSha": "cb13186cad79c010dedc9b06bafa9ca3ff7f58d8",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/distorsion-full-saga-v2_orig.jpg": {
+      "path": "assets/pages/media/distorsion-full-saga-v2_orig.jpg",
+      "bytes": 247434,
+      "blobSha": "7bf5b97bce56c5e4fced03a62d2c59cf391a4099",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
+      "source": "mirror"
+    },
+    "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2_1.jpg": {
+      "path": "assets/pages/media/distorsion-2_1.jpg",
+      "bytes": 33386,
+      "blobSha": "0709ba4fbc6a3d44f7ab590923caf039d9397dbb",
+      "contentType": "image/jpeg",
+      "owner": {
+        "kind": "section",
+        "id": "pages"
+      },
+      "mirroredAt": "2026-12-17T20:58:42.765209+00:00",
+      "checkedAt": "2026-12-17T20:58:42.765209+00:00",
       "source": "mirror"
     }
   },
