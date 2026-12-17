@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T23:51:56.368562+00:00",
+  "updated": "2026-12-17T23:52:49.253450+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10097,9 +10097,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/frase-1-bk_orig.jpg": {
-      "path": "assets/stories/033/frase-1-bk_orig.jpg",
-      "bytes": 37046,
-      "blobSha": "7ce2503c9c164d4841dfe13a0bbecef2cc4f2e1f",
+      "path": "assets/stories/033/frase-1---bk.jpg",
+      "bytes": 499169,
+      "blobSha": "3f74717158f85fe6223d6b5d921274e54e1e5fcb",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -10107,7 +10107,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
       "checkedAt": "2026-12-06T02:09:47.021129+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-17T23:52:49.252451+00:00",
+      "previousPath": "assets/stories/033/frase-1-bk_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/frase-2-bk_orig.jpg": {
       "path": "assets/stories/033/frase-2-bk_orig.jpg",
