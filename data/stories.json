@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T20:04:45.217604+00:00",
+  "updated": "2026-12-17T20:04:53.120411+00:00",
   "stories": [
     {
       "id": "074",
@@ -2224,7 +2224,7 @@
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/embed/yOoztMOcA38",
+      "publicTeaser": "https://www.youtube.com/watch?v=yOoztMOcA38",
       "mediaTitleLocales": {
         "audio": {
           "en": "Neuromadness",
@@ -2249,7 +2249,29 @@
           "en": true
         }
       },
-      "contentRelations": []
+      "contentRelations": [],
+      "mediaAssetTags": [
+        {
+          "mediaId": "6D_RCmh_JxU",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "2oJ-K4S4yV4",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "UjIHN6y4RYg",
+          "kind": "audio",
+          "locale": "es"
+        },
+        {
+          "mediaId": "yOoztMOcA38",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "033",
