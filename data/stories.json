@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T11:45:58.644850+00:00",
+  "updated": "2026-12-17T11:46:04.893727+00:00",
   "stories": [
     {
       "id": "074",
@@ -2523,13 +2523,23 @@
       ],
       "readTime": 8,
       "mediaDurations": {
-        "video": 374
+        "video": 1122
       },
       "mediaYoutube": {
         "video": [
           {
             "videoId": "0sEKsil_z0Q",
             "url": "https://www.youtube.com/watch?v=0sEKsil_z0Q",
+            "durationSeconds": 374
+          },
+          {
+            "videoId": "be4XSESSA2A",
+            "url": "https://www.youtube.com/watch?v=be4XSESSA2A",
+            "durationSeconds": 374
+          },
+          {
+            "videoId": "-cGDOr4I6r0",
+            "url": "https://www.youtube.com/watch?v=-cGDOr4I6r0",
             "durationSeconds": 374
           }
         ]
@@ -2570,8 +2580,7 @@
       "mediaTitleLocales": {
         "video": {
           "en": "The Pilot",
-          "ca": "El Pilot",
-          "es": "El Piloto"
+          "ca": "El Pilot"
         }
       },
       "contentRelations": [
