@@ -37,8 +37,8 @@
     {
       "id": "distorsion-webserie",
       "title": "DISTORSION WEBSERIE",
-      "cover": "",
-      "updated": "2026-12-17T20:58:04.299847+00:00",
+      "cover": "assets/pages/distorsion-webserie/banner_distorsion_webserie1013.jpg",
+      "updated": "2026-12-18T02:51:47.418412+00:00",
       "saga": "distorsion",
       "parent": "distorsion",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T02:45:50.789434+00:00"
+  "updated": "2026-12-18T02:51:47.418412+00:00"
 }

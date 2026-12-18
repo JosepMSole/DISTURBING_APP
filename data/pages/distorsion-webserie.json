@@ -2,36 +2,33 @@
   "schema": 1,
   "id": "distorsion-webserie",
   "title": "DISTORSION WEBSERIE",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
-  "cover": "",
+  "updated": "2026-12-18T02:51:47.418412+00:00",
+  "cover": "assets/pages/distorsion-webserie/banner_distorsion_webserie1013.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
       "blocks": [
         {
           "type": "p",
-          "text": "La webserie DISTORSION fue un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013.",
+          "text": "La webserie DISTORSION fue un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas.",
           "align": "justify"
         },
         {
-          "type": "p",
-          "text": "Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas.",
-          "align": "justify"
-        },
-        {
-          "type": "gallery",
+          "type": "image_row",
           "images": [
             {
-              "src": "assets/pages/media/disturbing-stories-distorsion-webserie-2010-13_orig.jpg"
+              "src": "assets/pages/distorsion-webserie/fila-distorsion-lawebserie-postergeneric2012-1-3_orig.jpg",
+              "name": "distorsion-lawebserie-postergeneric2012-1-3_orig.jpg"
             },
             {
-              "src": "assets/pages/media/distorsion-lawebserie-postergeneric2012-1-3_orig.jpg"
+              "src": "assets/pages/distorsion-webserie/fila-disturbing-stories-distorsion-webserie-2010-13_orig.jpg",
+              "name": "disturbing-stories-distorsion-webserie-2010-13_orig.jpg"
             }
           ]
         },
         {
           "type": "p",
-          "text": "A continuación encontrarás los capítulos originales del proyecto realizado entre 2010-2013.\n​Entra en la temporada que quieras pinchando en la imagen:",
+          "text": "A continuación encontrarás los capítulos originales del proyecto realizado entre 2010-2013. ​Entra en la temporada que quieras pinchando en la imagen:",
           "align": "center"
         },
         {
@@ -66,11 +63,6 @@
           "align": "justify"
         },
         {
-          "type": "page_link",
-          "href": "#/saga/distorsion",
-          "label": "4 intensas DISTURBING STORIES"
-        },
-        {
           "type": "image",
           "src": "assets/pages/media/distorsion-full-saga-v2_orig.jpg",
           "alt": "",
@@ -78,15 +70,15 @@
         },
         {
           "type": "p",
-          "text": "Haz clic en el siguiente banner para ir a la actual saga Distorsion de Disturbing Stories (2025-2026):",
+          "text": "Accede a la actual saga Distorsion de Disturbing Stories (2025-2026):",
           "align": "center"
         },
         {
           "type": "image_link",
           "src": "assets/pages/media/distorsion-2_1.jpg",
+          "href": "#/saga/distorsion",
           "alt": "",
-          "caption": "",
-          "href": "#/saga/distorsion"
+          "caption": ""
         }
       ]
     }
