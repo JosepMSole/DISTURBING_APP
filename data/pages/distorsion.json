@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T15:34:36.743462+00:00",
+  "updated": "2026-12-18T16:15:33.621439+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -143,7 +143,7 @@
         },
         {
           "type": "p",
-          "text": "---------------------------------------------------------\nPROYECTO DISTORSION\n2010 - 2026",
+          "text": "---------------------------------\nPROYECTO DISTORSION\n2010 - 2026",
           "align": "center"
         }
       ]
