@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T00:52:36.444133+00:00",
+  "updated": "2026-12-18T01:03:00.939393+00:00",
   "stories": [
     {
       "id": "074",
@@ -2641,11 +2641,11 @@
       "synopsis": "El Doctor Desmond Phelps recibe un encargo que marcará su vida para siempre…",
       "tabLabels": [
         "LEER",
-        "1 / \"LA VIDA ANTERIOR\"",
-        "2 / \"RENACIMIENTO\"",
-        "3 / \"COBAYAS\"",
-        "4 / \"LIBERTAD\"",
-        "5 / \"PEGASUS\"",
+        "CAP.1",
+        "CAP.2",
+        "CAP.3",
+        "CAP.4",
+        "CAP.5",
         "MATERIAL ADICIONAL",
         "TEASER"
       ],
@@ -2654,7 +2654,7 @@
       ],
       "readTime": 29,
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=fbFarXAmY4c",
+      "publicTeaser": "https://www.youtube.com/embed/fbFarXAmY4c",
       "mediaAssetTags": [
         {
           "mediaId": "fbFarXAmY4c",

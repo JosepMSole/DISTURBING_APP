@@ -694,7 +694,7 @@
       ]
     },
     "1-la-vida-anterior": {
-      "label": "1 / \"LA VIDA ANTERIOR\"",
+      "label": "CAP.1",
       "blocks": [
         {
           "type": "heading",
@@ -733,19 +733,19 @@
       ]
     },
     "2-renacimiento": {
-      "label": "2 / \"RENACIMIENTO\"",
+      "label": "CAP.2",
       "blocks": []
     },
     "3-cobayas": {
-      "label": "3 / \"COBAYAS\"",
+      "label": "CAP.3",
       "blocks": []
     },
     "4-libertad": {
-      "label": "4 / \"LIBERTAD\"",
+      "label": "CAP.4",
       "blocks": []
     },
     "5-pegasus": {
-      "label": "5 / \"PEGASUS\"",
+      "label": "CAP.5",
       "blocks": []
     },
     "material-adicional": {
