@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T00:05:42.705806+00:00",
+  "updated": "2026-12-18T00:15:35.385273+00:00",
   "stories": [
     {
       "id": "074",
@@ -2350,7 +2350,7 @@
           "microId": "004"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=BsDu8j8-5vM",
+      "publicTeaser": "https://www.youtube.com/embed/BsDu8j8-5vM",
       "mediaAssetTags": [
         {
           "mediaId": "BsDu8j8-5vM",
