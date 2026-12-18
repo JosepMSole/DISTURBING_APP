@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T23:28:08.345810+00:00",
+  "updated": "2026-12-18T23:28:16.408772+00:00",
   "stories": [
     {
       "id": "074",
@@ -2070,7 +2070,14 @@
           "sagaId": "black-zodiak"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/rboTw4qxepc"
+      "publicTeaser": "https://www.youtube.com/watch?v=rboTw4qxepc",
+      "mediaAssetTags": [
+        {
+          "mediaId": "rboTw4qxepc",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "274",
