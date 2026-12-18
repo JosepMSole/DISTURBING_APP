@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dismiss_expanded",
   "title": "DISMISS_EXPANDED",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "updated": "2026-12-18T18:58:52.905485+00:00",
   "cover": "",
   "tabs": {
     "read": {
@@ -14,27 +14,25 @@
         },
         {
           "type": "heading",
-          "text": "CAPÍTULOS (x2)"
+          "text": "LAS 2 PARTES ORIGINALES"
         },
         {
           "type": "p",
-          "text": "24 / 02 / 2012",
+          "text": "Parte 1 - 24 / 02 / 2012",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/UyLp8pltgP4",
-          "title": ""
+          "src": "https://www.youtube.com/embed/UyLp8pltgP4"
         },
         {
           "type": "p",
-          "text": "02 / 03 / 2012",
+          "text": "Parte 2 - 02 / 03 / 2012",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/IJC78Ir_TA8",
-          "title": ""
+          "src": "https://www.youtube.com/embed/IJC78Ir_TA8"
         },
         {
           "type": "heading",
@@ -42,8 +40,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/kDS1udwVhDI",
-          "title": ""
+          "src": "https://www.youtube.com/embed/kDS1udwVhDI"
         },
         {
           "type": "p",
@@ -71,8 +68,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/cX3rY9S2UNs",
-          "title": ""
+          "src": "https://www.youtube.com/embed/cX3rY9S2UNs"
         },
         {
           "type": "p",
@@ -94,8 +90,9 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "DVD Cover"
+          "type": "p",
+          "text": "DVD & Bluray Covers",
+          "align": "center"
         },
         {
           "type": "image",
@@ -113,11 +110,6 @@
           "src": "assets/pages/media/dismiss-bdcover-v2-2_orig.jpg",
           "alt": "",
           "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "BluRay Cover",
-          "align": "center"
         },
         {
           "type": "p",
@@ -176,12 +168,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/zIHpknprfaw",
-          "title": ""
-        },
-        {
-          "type": "heading",
-          "text": "Fotogramas"
+          "src": "https://www.youtube.com/embed/zIHpknprfaw"
         },
         {
           "type": "heading",
@@ -266,15 +253,15 @@
         },
         {
           "type": "p",
-          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "text": "---\nCLICA EN EL BANNER PARA VOLVER ATRÁS:",
           "align": "center"
         },
         {
           "type": "image_link",
           "src": "assets/pages/media/banner-distorsion-webserie1013_4.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }
