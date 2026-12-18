@@ -82,10 +82,6 @@
           "type": "carousel",
           "images": [
             {
-              "src": "assets/stories/021/carrusel-1_.jpg",
-              "name": "1_РОБОТ.jpg"
-            },
-            {
               "src": "assets/stories/021/carrusel-2_.jpg",
               "name": "2_РОБОТ.jpg"
             },
