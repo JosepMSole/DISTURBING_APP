@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "dismiss",
   "title": "DISMISS",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
-  "cover": "",
+  "updated": "2026-12-18T18:45:54.596193+00:00",
+  "cover": "assets/pages/dismiss/3_dismiss---poster---v9.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
@@ -20,49 +20,62 @@
           "align": "justify"
         },
         {
+          "type": "heading",
+          "text": "TRAILER:"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/N67mNDgyRgo"
+        },
+        {
+          "type": "heading",
+          "text": "VOLUMEN COMPLETO:"
+        },
+        {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/AiEt2TozIrE",
-          "title": ""
+          "title": "CASTELLANO"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/L8HQJ6SYYsc",
-          "title": ""
+          "title": "CATALÀ"
         },
         {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/N67mNDgyRgo",
-          "title": ""
+          "type": "heading",
+          "text": "TEASERS:"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/g5VFf29cqJc",
-          "title": ""
+          "title": "1"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/kbrUByjUnVY",
-          "title": ""
+          "title": "2"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/Pm_Ssopa0Fo",
-          "title": ""
+          "title": "3"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/-_1C5jWJkZw",
-          "title": ""
+          "title": "4"
+        },
+        {
+          "type": "heading",
+          "text": "MAKING OF:"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/kDS1udwVhDI",
-          "title": ""
+          "src": "https://www.youtube.com/embed/kDS1udwVhDI"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/cX3rY9S2UNs",
-          "title": ""
+          "src": "https://www.youtube.com/embed/cX3rY9S2UNs"
         },
         {
           "type": "image",
@@ -81,15 +94,15 @@
         },
         {
           "type": "p",
-          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "text": "---\n2012\n---\nCLICA EN EL BANNER PARA VOLVER ATRÁS:",
           "align": "center"
         },
         {
           "type": "image_link",
           "src": "assets/pages/media/banner-distorsion-webserie1013_3.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }

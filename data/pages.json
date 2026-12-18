@@ -15,8 +15,8 @@
     {
       "id": "dismiss",
       "title": "DISMISS",
-      "cover": "",
-      "updated": "2026-12-17T20:58:04.299847+00:00",
+      "cover": "assets/pages/dismiss/3_dismiss---poster---v9.jpg",
+      "updated": "2026-12-18T18:45:54.596193+00:00",
       "saga": "distorsion",
       "parent": "distorsion-webserie",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T18:42:10.843187+00:00"
+  "updated": "2026-12-18T18:45:54.596193+00:00"
 }
