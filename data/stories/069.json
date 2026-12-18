@@ -693,6 +693,61 @@
         }
       ]
     },
+    "1-la-vida-anterior": {
+      "label": "1 / \"LA VIDA ANTERIOR\"",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CAPÍTULO 1: La Vida Anterior"
+        },
+        {
+          "type": "p",
+          "text": "Hace tiempo yo era un científico privado. Me pagaban por investigar y desarrollar... cosas... que no todo el mundo estaba dispuesto a investigar. Tenía un socio, y estábamos bien compenetrados... pero todo tiene un final.\n\nMe llamo Desmond Phelps, y mi historia empieza un día en que un hombre con traje me ofrece desarrollar un nuevo tipo de virus a cambio de una importante suma de dinero. El trato me pareció justo, así que acepté.\n\nMi vida durante los últimos años se resumía en situaciones parecidas a esa. Tenía que hacer lo que fuera para que a mi hijo no le faltara nada. Él era la razón por la que me levantaba cada día con ganas de trabajar, aunque procuraba que no supiera en qué trabajo exactamente. Para él yo era simplemente... doctor…\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-1.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Enseguida le comenté a mi socio el nuevo encargo, y se alegró mucho, ya que hacía un par de meses que no teníamos nada nuevo. El objetivo del encargo era simple y a la vez muy complejo: crear un virus y su antídoto.\n\nNecesitábamos algo innovador, un tipo de infección aún desconocido, así que optamos por atacar donde más miedo causa: la mente. Teníamos que crear un virus que atacara la mente de las personas y les hiciera entrar en conflicto interno consigo mismos.\n\nTeníamos la suerte de que ambos habíamos desarrollado ya algunos virus y ensayos, y habíamos estudiado el campo de la neurociencia. Empezamos a trabajar... y así pasaron dos meses.\n\nFinalmente lo teníamos: la primera versión de ese terrible virus que decidimos llamar: “Distorsion”\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-2.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Era una potente y contagiosa droga neuronal que hacía que la mente del individuo comenzara a dividirse, generando realidades paralelas que para él eran todas reales. Como si todas las personalidades internas comenzaran a enfrentarse. En pocos días, el sujeto quedaba reducido a un estado casi vegetativo, con la mente totalmente distorsionada…\n\nAcordamos con el socio que primero haríamos ensayos electrónicos antes de probarlo en seres vivos. Acordamos…. (sarcasmo)… sin que yo lo supiera, una noche mi socio entró en el laboratorio y extrajo una muestra del virus para inyectarla a un hámster, sin saber que yo me lo llevaría al día siguiente a casa (porque ni siquiera lo estábamos usando para nada). Mi hijo, a la mañana siguiente, vio que el hámster estaba raro, así que hizo lo que haría cualquier crío: abrazar y querer a ese pequeño ratoncito, sin saber que en ese instante se estaba contagiando…\n\nTodo empezó con fiebre y sudores. Pensé que era una gripe, hasta que comenzaron los gritos. Mi hijo perdió la noción del mundo, tenía la mirada vacía mientras gritaba aterrorizado. 24 horas después empecé a notar los síntomas… eran los del virus que nosotros mismos habíamos creado: Distorsion…\n\nEnseguida localicé a mi socio y, muy nervioso y enfadado, le conté lo que había pasado... pero en ese momento, y sin esperarlo, me golpeó tan fuerte en la cabeza que perdí el conocimiento.\n”\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-3.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
+    "2-renacimiento": {
+      "label": "2 / \"RENACIMIENTO\"",
+      "blocks": []
+    },
+    "3-cobayas": {
+      "label": "3 / \"COBAYAS\"",
+      "blocks": []
+    },
+    "4-libertad": {
+      "label": "4 / \"LIBERTAD\"",
+      "blocks": []
+    },
+    "5-pegasus": {
+      "label": "5 / \"PEGASUS\"",
+      "blocks": []
+    },
     "material-adicional": {
       "label": "MATERIAL ADICIONAL",
       "blocks": [
@@ -717,6 +772,11 @@
           "href": "https://www.disturbingstories.com/distorsion-webserie.html",
           "alt": "Picture",
           "caption": ""
+        },
+        {
+          "type": "page_link",
+          "href": "#/page/distorsion",
+          "label": "ABRIR"
         }
       ]
     },
