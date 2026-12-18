@@ -783,7 +783,52 @@
     },
     "3-cobayas": {
       "label": "CAP.3",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CAPÍTULO 3: Cobayas"
+        },
+        {
+          "type": "p",
+          "text": "En una oscura habitación de un edificio escondido, un chico joven se está haciendo el nudo de la corbata frente a un espejo. Detrás de él aparece una señora vestida también con un traje y unas gafas de sol.\n\n-\tHa habido un largo proceso de selección y tú has sido el vencedor.\n\nEl chico termina de hacerse el nudo y se gira. Vemos cómo ella le da una pastilla y un vaso de agua.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-8.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "-\tNo me hagas perder el tiempo, - mientras se lo da - ahora ya no hay vuelta atrás.\n\nEl chico la mira un instante, coge la pastilla y se la toma con el agua.\n\n….\n\nLa acción cambia a una nueva ubicación: una playa de Cheleken, en el Turkmenistán. Nos encontramos en una playa de arena fina donde hay un solo soldado patrullando esa zona, mientras de fondo se ven aviones de combate, y se oyen disparos de un conflicto muy cercano. Ese soldado no ha advertido de la presencia de alguien camuflado tras unos arbustos… parece que está esperando para hacer algo. \n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-9.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "El soldado llega al final de un montículo de piedra y se da la vuelta para seguir hacia el otro lado. Su objetivo era velar para que no hubiera infiltraciones marítimas a través de ese punto concreto de la costa, porque desestabilizaría el conflicto… pero no esperaba que el ataque viniera por la espalda.\n\nAprovechando un momento de distracción del soldado, el camuflado se abalanza sobre él y tras un poco de forcejeo, consigue reducirlo. Cuando está en el suelo, le clava una jeringa en el cuello y se aparta.\n\nEl soldado empieza a sufrir convulsiones y espasmos hasta que finalmente pierde el conocimiento.\n\nEl agente camuflado se levanta y hace una llamada indicando que no se han obtenido los resultados esperados. El objetivo ha tenido convulsiones, pero ha fallecido...Y justo en ese momento se abren de par en par los ojos del soldado y se levanta completamente desquiciado, gritando, y lanzándose sobre él. Le da un golpe que lo deja en el suelo.\n\nLuego empieza a correr por esa playa hasta que de un salto sobrehumano el soldado reduce por la espalda al agente camuflado. En ese momento le propina una brutal paliza hasta que acaba con él. Finalmente, el loco emite un grito desgarrador hacia el cielo, mientras su cuerpo vuelve a tener convulsiones.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-10.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "….\n\nEn otra ubicación, una pequeña ciudad, suena un teléfono móvil en un tejado. Una figura enfundada en un traje y con gafas de sol saca el dispositivo de su bolsillo interior y descuelga. Ese personaje no era otro que Deacon, el que encargó la creación del virus al Dr Phelps.\n\nComprobamos que levanta levemente la ceja cuando observa el número del remitente de la llamada, como extrañándose. Enseguida contesta y sin mediar palabra, oye una enfurecida y conocida voz:\n\n-\tEl primer experimento en campo real ha fallado...\n\nMalas noticias, muy malas noticias que el mismísimo Uriel Grade, uno de los jefazos de Aura First Innovations, le llamara sin previo aviso. Estaba realmente enfadado.\n\n-\tSeñor... uh... ¿qué ha pasado?\n\n-\tA las 13 horas de hoy un soldado camuflado nuestro se infiltró en las líneas enemigas en Cheleken, Turkmenistán, aprovechando otras maniobras que tenemos en marcha, para probar la muestra del virus Distorsion que nos proporcionaron... Ha sido un fracaso terrible... nuestro hombre ha sido brutalmente asesinado...\n\n-\tSeñor... todas las pruebas que hicimos indicaban lo contrario...\n\n-\tEspero que podamos encontrar una solución que no me obligue a hacer tambalear la reputación del grupo Pegasus, ¿estamos?\n\nLa llamada se corta de forma abrupta y su frente se llenó con un sudor frío. No estaba permitido fallar de esa manera en su organización, y mucho menos con clientes de esa talla. Decide ir a buscar al resto del equipo… hay que celebrar una reunión de urgencia...\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-11.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     "4-libertad": {
       "label": "CAP.4",
@@ -835,5 +880,13 @@
         }
       ]
     }
-  }
+  },
+  "readTabs": [
+    "read",
+    "1-la-vida-anterior",
+    "2-renacimiento",
+    "3-cobayas",
+    "4-libertad",
+    "5-pegasus"
+  ]
 }
