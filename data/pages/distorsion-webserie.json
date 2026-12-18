@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion-webserie",
   "title": "DISTORSION WEBSERIE",
-  "updated": "2026-12-18T02:51:47.418412+00:00",
+  "updated": "2026-12-18T17:19:50.773019+00:00",
   "cover": "assets/pages/distorsion-webserie/banner_distorsion_webserie1013.jpg",
   "tabs": {
     "read": {
@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "La webserie DISTORSION fue un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas.",
+          "text": "La webserie DISTORSION fue un largo proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas.",
           "align": "justify"
         },
         {
@@ -77,6 +77,20 @@
           "type": "image_link",
           "src": "assets/pages/media/distorsion-2_1.jpg",
           "href": "#/saga/distorsion",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol1.jpg",
+          "href": "#/page/historiainterior",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol2.jpg",
+          "href": "#/page/redemptia",
           "alt": "",
           "caption": ""
         }
