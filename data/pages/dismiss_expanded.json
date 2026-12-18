@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dismiss_expanded",
   "title": "DISMISS [EXPANDED]",
-  "updated": "2026-12-18T19:01:07.375917+00:00",
+  "updated": "2026-12-18T19:31:49.732027+00:00",
   "cover": "assets/pages/dismiss_expanded/3_dismiss---poster---v9.jpg",
   "tabs": {
     "read": {
@@ -92,11 +92,6 @@
           "caption": ""
         },
         {
-          "type": "p",
-          "text": "DVD Cover",
-          "align": "center"
-        },
-        {
           "type": "image",
           "src": "assets/pages/media/dismiss-bdcover-v2-2_orig.jpg",
           "alt": "",
@@ -173,7 +168,7 @@
         },
         {
           "type": "p",
-          "text": "DESMOND PHELPS (1)\nJavi Coll\nUn científico privado que se dedica a investigar y desarrollar cosas que no todo el mundo está dispuesto a investigar. Trabaja con su socio, Walter Lirdnam, y a ambos les cambiará la vida para siempre cuando logran crear el virus Distorsion.",
+          "text": "DESMOND PHELPS (1)\nJavi Coll\n\nUn científico privado que se dedica a investigar y desarrollar cosas que no todo el mundo está dispuesto a investigar. Trabaja con su socio, Walter Lirdnam, y a ambos les cambiará la vida para siempre cuando logran crear el virus Distorsion.",
           "align": "justify"
         },
         {
@@ -184,7 +179,7 @@
         },
         {
           "type": "p",
-          "text": "OWEN PHELPS\nMateo Garcia\nEl hijo del Dr. Desmond Phelps. Es lo único que le queda a Phelps y por eso todo lo que le ha motivado hasta ahora es el hecho de intentar que no le faltara de nada, añorando poder formar una familia el día de mañana.",
+          "text": "OWEN PHELPS\nMateo Garcia\n\nEl hijo del Dr. Desmond Phelps. Es lo único que le queda a Phelps y por eso todo lo que le ha motivado hasta ahora es el hecho de intentar que no le faltara de nada, añorando poder formar una familia el día de mañana.",
           "align": "justify"
         },
         {
@@ -195,7 +190,7 @@
         },
         {
           "type": "p",
-          "text": "DEACON\nMarc Giraldes\nUn misterioso personaje que aparece para cambiar la vida a los protagonistas. Conoceremos más acerca de Deacon en el volumen 4.",
+          "text": "DEACON\nMarc Giraldes\n\nUn misterioso personaje que aparece para cambiar la vida a los protagonistas. Conoceremos más acerca de Deacon en el volumen 4.",
           "align": "justify"
         },
         {
@@ -206,7 +201,7 @@
         },
         {
           "type": "p",
-          "text": "DESMOND PHELPS (2)\nJavi Coll\nEl doctor empieza a tener secuelas físicas por su contagio con el virus. Lleva 2 años intentando buscar una cura para su hijo, pero de momento solo ha conseguido inhibidores temporales para los efectos.",
+          "text": "DESMOND PHELPS (2)\nJavi Coll\n\nEl doctor empieza a tener secuelas físicas por su contagio con el virus. Lleva 2 años intentando buscar una cura para su hijo, pero de momento solo ha conseguido inhibidores temporales para los efectos.",
           "align": "justify"
         },
         {
@@ -217,7 +212,7 @@
         },
         {
           "type": "p",
-          "text": "DESMOND PHELPS (3)\nJavi Coll\nTras 5 años de experimentos logra crear un clon suyo con el que cree poder generar una composición viable para erradicar los efectos del virus, pero su camino va a ser mucho más largo y difícil.",
+          "text": "DESMOND PHELPS (3)\nJavi Coll\n\nTras 5 años de experimentos logra crear un clon suyo con el que cree poder generar una composición viable para erradicar los efectos del virus, pero su camino va a ser mucho más largo y difícil.",
           "align": "justify"
         },
         {
@@ -228,7 +223,7 @@
         },
         {
           "type": "p",
-          "text": "CLON #1\nJavi Coll\nSe trata de la última opción que contempla de manera viable el Dr. Desmond Phelps para poder generar una cura para el virus. El problema está en que cuando despierta resulta tener la mente totalmente afectada y no ve más que sufrimiento y agonía.",
+          "text": "CLON #1\nJavi Coll\n\nSe trata de la última opción que contempla de manera viable el Dr. Desmond Phelps para poder generar una cura para el virus. El problema está en que cuando despierta resulta tener la mente totalmente afectada y no ve más que sufrimiento y agonía.",
           "align": "justify"
         },
         {
@@ -239,7 +234,7 @@
         },
         {
           "type": "p",
-          "text": "INTERIOR DEL CLON #1\nJavi Coll\nLas imágenes de desesperación, sufrimiento y agonía que sufre el primer clon del Dr. Phelps están ejemplificadas en este personaje.",
+          "text": "INTERIOR DEL CLON #1\nJavi Coll\n\nLas imágenes de desesperación, sufrimiento y agonía que sufre el primer clon del Dr. Phelps están ejemplificadas en este personaje.",
           "align": "justify"
         },
         {
