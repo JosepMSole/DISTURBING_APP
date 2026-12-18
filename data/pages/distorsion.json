@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T16:15:33.621439+00:00",
+  "updated": "2026-12-18T16:19:46.982645+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -12,6 +12,36 @@
           "type": "p",
           "text": "Distorsion empieza con la historia de Desmond Phelps y de un virus nacido en secreto que va a cambiarlo todo. Nadie sabe cómo detenerlo, nadie sabe qué deja atrás, y cada nuevo caso demuestra que lo peor aún no ha empezado...",
           "align": "center"
+        },
+        {
+          "type": "p",
+          "text": "Esta historia tiene su origen en la WEBSERIE DISTORSION, un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas. El problema fueron las crisis económicas de esa época, que imposibilitaron continuarlo.\n\nAños después, Distorsion encuentra un nuevo hogar en Disturbing Stories, donde se explica la historia completa a través de 4 intensos relatos: Phelps, Infection, Virus y Vendetta (+ el epílogo interactivo \"CODA\")",
+          "align": "justify"
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/pages/media/069-v1.jpg",
+              "href": "#/story/069"
+            },
+            {
+              "src": "assets/pages/media/007-square-v1.jpg",
+              "href": "#/story/007"
+            },
+            {
+              "src": "assets/pages/media/016-square-v1.jpg",
+              "href": "#/story/016"
+            },
+            {
+              "src": "assets/pages/media/026-square-v1-blocked.jpg",
+              "href": "#/story/026"
+            },
+            {
+              "src": "assets/pages/media/extra-05-v2-blocked.jpg",
+              "href": "#/extra/extra-05"
+            }
+          ]
         },
         {
           "type": "p",
@@ -84,36 +114,6 @@
             {
               "src": "assets/pages/media/distorsion-chapters-codab.jpg",
               "href": "#/story/026"
-            }
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Esta historia tiene su origen en la WEBSERIE DISTORSION, un ambicioso proyecto llevado a cabo por el autor de Disturbing Stories entre 2010 y 2013. Lo que empezó como un breve corto mudo, luego se amplió y expandió, hasta que se logró crear un proyecto de serie, de la que se pudieron realizar 4 pequeñas temporadas. El problema fueron las crisis económicas de esa época, que imposibilitaron continuarlo.\n\nAños después, Distorsion encuentra un nuevo hogar en Disturbing Stories, donde se explica la historia completa a través de 4 intensos relatos: Phelps, Infection, Virus y Vendetta (+ el epílogo interactivo \"CODA\")",
-          "align": "justify"
-        },
-        {
-          "type": "gallery",
-          "images": [
-            {
-              "src": "assets/pages/media/069-v1.jpg",
-              "href": "#/story/069"
-            },
-            {
-              "src": "assets/pages/media/007-square-v1.jpg",
-              "href": "#/story/007"
-            },
-            {
-              "src": "assets/pages/media/016-square-v1.jpg",
-              "href": "#/story/016"
-            },
-            {
-              "src": "assets/pages/media/026-square-v1-blocked.jpg",
-              "href": "#/story/026"
-            },
-            {
-              "src": "assets/pages/media/extra-05-v2-blocked.jpg",
-              "href": "#/extra/extra-05"
             }
           ]
         },
