@@ -58,9 +58,9 @@
     },
     {
       "id": "freedom_expanded",
-      "title": "FREEDOM_EXPANDED",
-      "cover": "",
-      "updated": "2026-12-17T20:58:04.299847+00:00",
+      "title": "FREEDOM [EXPANDED]",
+      "cover": "assets/pages/freedom_expanded/4_freedom---poster---sense-logo.jpg",
+      "updated": "2026-12-18T18:37:09.264001+00:00",
       "saga": "distorsion",
       "parent": "freedom",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T17:53:15.953500+00:00"
+  "updated": "2026-12-18T18:37:09.264001+00:00"
 }

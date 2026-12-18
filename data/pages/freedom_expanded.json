@@ -1,50 +1,43 @@
 {
   "schema": 1,
   "id": "freedom_expanded",
-  "title": "FREEDOM_EXPANDED",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
-  "cover": "",
+  "title": "FREEDOM [EXPANDED]",
+  "updated": "2026-12-18T18:37:09.264001+00:00",
+  "cover": "assets/pages/freedom_expanded/4_freedom---poster---sense-logo.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
       "blocks": [
         {
           "type": "heading",
-          "text": "EXPANDED INFO"
-        },
-        {
-          "type": "heading",
-          "text": "CAPÍTULOS (x3)"
+          "text": "LOS CAPÍTULOS ORIGINALES (x3)"
         },
         {
           "type": "p",
-          "text": "07 / 03 / 2013",
+          "text": "Parte 1 - 07 / 03 / 2013",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/NzY6Tibttt8",
-          "title": ""
+          "src": "https://www.youtube.com/embed/NzY6Tibttt8"
         },
         {
           "type": "p",
-          "text": "14 / 03 / 2013",
+          "text": "Parte 2 - 14 / 03 / 2013",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/Yq-8JfhQj9w",
-          "title": ""
+          "src": "https://www.youtube.com/embed/Yq-8JfhQj9w"
         },
         {
           "type": "p",
-          "text": "21 / 03 / 2013",
+          "text": "Parte 3 - 21 / 03 / 2013",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/czVSYEXKjWw",
-          "title": ""
+          "src": "https://www.youtube.com/embed/czVSYEXKjWw"
         },
         {
           "type": "heading",
@@ -52,8 +45,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/8zYLJzkFoA0",
-          "title": ""
+          "src": "https://www.youtube.com/embed/8zYLJzkFoA0"
         },
         {
           "type": "p",
@@ -67,8 +59,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/7_bDcW5ye94",
-          "title": ""
+          "src": "https://www.youtube.com/embed/7_bDcW5ye94"
         },
         {
           "type": "p",
@@ -81,8 +72,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/3raAhEI0ngs",
-          "title": ""
+          "src": "https://www.youtube.com/embed/3raAhEI0ngs"
         },
         {
           "type": "p",
@@ -131,8 +121,9 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "DVD Cover"
+          "type": "p",
+          "text": "DVD Covers",
+          "align": "center"
         },
         {
           "type": "gallery",
@@ -165,8 +156,9 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "Pósters de Personajes"
+          "type": "p",
+          "text": "Pósters de Personajes",
+          "align": "center"
         },
         {
           "type": "gallery",
@@ -367,9 +359,9 @@
         {
           "type": "image_link",
           "src": "assets/pages/media/banner-distorsion-webserie1013_7.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }
