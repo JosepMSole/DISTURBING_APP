@@ -49,7 +49,7 @@
       "id": "freedom",
       "title": "FREEDOM",
       "cover": "assets/pages/freedom/4_freedom---poster---sense-logo.jpg",
-      "updated": "2026-12-18T18:42:10.843187+00:00",
+      "updated": "2026-12-18T18:51:19.627895+00:00",
       "saga": "distorsion",
       "parent": "distorsion-webserie",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T18:46:06.039342+00:00"
+  "updated": "2026-12-18T18:51:19.627895+00:00"
 }
