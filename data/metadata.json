@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T23:28:08.737925+00:00",
+  "updated": "2026-12-18T23:32:12.526725+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -416,7 +416,7 @@
     "032": {
       "id": "032",
       "title": "El Método 32",
-      "synopsis": "Shh… desde aquí podrá presenciar el final de una de las sesiones… le recuerdo que todo lo que escuche o vea es confidencial…",
+      "synopsis": "Shh… le recuerdo que todo lo que escuche o vea es confidencial…",
       "cover": "assets/stories/032/poster.jpg",
       "featuredImage": "assets/stories/032/032-metodo-32-frame-4.jpg",
       "published": "2025-12-14",
@@ -428,7 +428,8 @@
         "Oscuras"
       ],
       "status": "published",
-      "updated": "2026-12-06T23:54:16.060201+00:00"
+      "updated": "2026-12-18T23:32:12.526725+00:00",
+      "draftPending": false
     },
     "033": {
       "id": "033",

@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T23:28:16.408772+00:00",
+  "updated": "2026-12-18T23:32:12.090569+00:00",
   "stories": [
     {
       "id": "074",
@@ -1565,14 +1565,15 @@
         "Ciencia Ficción",
         "Oscuras"
       ],
-      "synopsis": "Shh… desde aquí podrá presenciar el final de una de las sesiones… le recuerdo que todo lo que escuche o vea es confidencial…",
+      "synopsis": "Shh… le recuerdo que todo lo que escuche o vea es confidencial…",
       "tabLabels": [
         "LEER",
         "TEASER"
       ],
       "features": [],
-      "readTime": 6,
-      "publicTeaser": "https://www.youtube.com/embed/W81M_XTbc00"
+      "readTime": 8,
+      "publicTeaser": "https://www.youtube.com/embed/W81M_XTbc00",
+      "contentRelations": []
     },
     {
       "id": "001",
