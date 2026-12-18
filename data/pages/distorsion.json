@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T10:26:03.442057+00:00",
+  "updated": "2026-12-18T10:31:44.585903+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -119,7 +119,7 @@
         },
         {
           "type": "p",
-          "text": "Haz clic en el siguiente banner para ir a la actual SAGA Distorsion de Disturbing Stories (2025-2026):",
+          "text": "La actual SAGA Distorsion de Disturbing Stories (2025-2026):",
           "align": "center"
         },
         {
@@ -131,13 +131,13 @@
         },
         {
           "type": "p",
-          "text": "Haz clic en el siguiente banner para ver el proyecto original de la WEBSERIE Distorsion (2010-2013):",
+          "text": "El proyecto original de la WEBSERIE Distorsion (2010-2013):",
           "align": "center"
         },
         {
           "type": "image_link",
           "src": "assets/pages/distorsion/banner_distorsion_webserie1013.jpg",
-          "href": "#/saga/distorsion-webserie",
+          "href": "#/saga/distorsionwebserie",
           "alt": "",
           "caption": ""
         },
