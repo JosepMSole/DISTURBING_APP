@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T23:32:21.117719+00:00",
+  "updated": "2026-12-18T23:36:57.406701+00:00",
   "stories": [
     {
       "id": "074",
@@ -1606,14 +1606,14 @@
       "features": [
         "audio"
       ],
-      "readTime": 3,
+      "readTime": 5,
       "mediaDurations": {
         "audio": 364
       },
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=DWSxTQWFcbs",
+      "publicTeaser": "https://www.youtube.com/embed/DWSxTQWFcbs",
       "mediaDurationLocales": {
         "audio": {
           "en": 360,
@@ -1686,7 +1686,13 @@
           "en": "My First Tape",
           "ca": "La meva Primera Cinta"
         }
-      }
+      },
+      "contentRelations": [
+        {
+          "src": "assets/stories/001/bannersaga_raven---int.jpg",
+          "sagaId": "la-trilogia-de-raven"
+        }
+      ]
     },
     {
       "id": "003",
