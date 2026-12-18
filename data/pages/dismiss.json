@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "dismiss",
   "title": "DISMISS",
-  "updated": "2026-12-18T18:45:54.596193+00:00",
+  "updated": "2026-12-18T18:46:06.039342+00:00",
   "cover": "assets/pages/dismiss/3_dismiss---poster---v9.jpg",
   "tabs": {
     "read": {
@@ -87,10 +87,6 @@
           "type": "page_link",
           "href": "#/page/dismiss_expanded",
           "label": "CLIC AQUÍ PARA ACCEDER A INFO AMPLIADA"
-        },
-        {
-          "type": "heading",
-          "text": "2012"
         },
         {
           "type": "p",
