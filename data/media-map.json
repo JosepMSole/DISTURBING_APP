@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T19:14:09.239568+00:00",
+  "updated": "2026-12-18T21:13:18.840960+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9729,9 +9729,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/black-zodiak-2.jpg?1759585373": {
-      "path": "assets/stories/275/black-zodiak-2.jpg",
-      "bytes": 48587,
-      "blobSha": "173c6d4298d2168bc565739bb2891159ecfa3cda",
+      "path": "assets/stories/275/bannersaga_blackzodiak---int.jpg",
+      "bytes": 884136,
+      "blobSha": "af39ea442e92e153b103fef765da169087182472",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9739,7 +9739,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
       "checkedAt": "2026-12-06T02:09:06.653205+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-18T21:13:18.838966+00:00",
+      "previousPath": "assets/stories/275/black-zodiak-2.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/black-zodiak-2_3.jpg": {
       "path": "assets/stories/277/black-zodiak-2_3.jpg",
