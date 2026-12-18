@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T16:49:32.373452+00:00",
+  "updated": "2026-12-18T16:54:00.396434+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -11,7 +11,7 @@
         {
           "type": "p",
           "text": "Distorsion empieza con la historia de Desmond Phelps y de un virus nacido en secreto que va a cambiarlo todo. Nadie sabe cómo detenerlo, nadie sabe qué deja atrás, y cada nuevo caso demuestra que lo peor aún no ha empezado...",
-          "align": "center"
+          "align": "justify"
         },
         {
           "type": "p",
