@@ -2,15 +2,15 @@
   "schema": 1,
   "id": "historiainterior",
   "title": "LA HISTORIA INTERIOR",
-  "updated": "2026-12-18T17:43:31.439398+00:00",
-  "cover": "",
+  "updated": "2026-12-18T19:17:48.554958+00:00",
+  "cover": "assets/pages/historiainterior/1_la-historia-interior---poster---v4-2.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
       "blocks": [
         {
           "type": "image",
-          "src": "assets/pages/historiainterior/1_la-historia-interior---poster---v4.jpg",
+          "src": "assets/pages/historiainterior/vol-1.jpg",
           "alt": "",
           "caption": ""
         },
@@ -29,11 +29,7 @@
         },
         {
           "type": "heading",
-          "text": "TEMPORADA COMPLETA"
-        },
-        {
-          "type": "heading",
-          "text": "CAPÍTULOS (x8)"
+          "text": "LOS 8 CAPÍTULOS ORIGINALES:"
         },
         {
           "type": "p",
@@ -180,13 +176,14 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "Construye tus gafas 3D"
+          "type": "p",
+          "text": "Construye tus gafas 3D",
+          "align": "center"
         },
         {
           "type": "p",
           "text": "​Guarda la plantilla e imprímela para construir tus gafas 3D (para la intro del Capítulo 7)",
-          "align": "justify"
+          "align": "center"
         },
         {
           "type": "gallery",
@@ -203,8 +200,9 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "DVD Cover"
+          "type": "p",
+          "text": "DVD Cover",
+          "align": "center"
         },
         {
           "type": "image",
@@ -213,20 +211,10 @@
           "caption": ""
         },
         {
-          "type": "p",
-          "text": "Exterior",
-          "align": "center"
-        },
-        {
           "type": "image",
           "src": "assets/pages/media/distorsion1-interior_orig.jpg",
           "alt": "",
           "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "Interior",
-          "align": "center"
         },
         {
           "type": "p",
@@ -299,12 +287,6 @@
         {
           "type": "heading",
           "text": "Personajes Vol. 1 (Spoilers!)"
-        },
-        {
-          "type": "image",
-          "src": "assets/pages/media/temp1.jpg",
-          "alt": "",
-          "caption": ""
         },
         {
           "type": "p",
@@ -401,12 +383,12 @@
         },
         {
           "type": "p",
-          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.\n\n\n-------------------\n2010",
+          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
           "align": "center"
         },
         {
           "type": "p",
-          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "text": "-\n2010\n-\nCLICA EN EL BANNER PARA VOLVER ATRÁS:",
           "align": "center"
         },
         {
