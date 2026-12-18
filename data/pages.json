@@ -4,8 +4,8 @@
     {
       "id": "distorsion",
       "title": "DISTORSION",
-      "cover": "",
-      "updated": "2026-12-17T20:58:04.299847+00:00",
+      "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
+      "updated": "2026-12-18T02:45:50.789434+00:00",
       "saga": "distorsion",
       "parent": "",
       "root": true,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-17T20:58:04.299847+00:00"
+  "updated": "2026-12-18T02:45:50.789434+00:00"
 }
