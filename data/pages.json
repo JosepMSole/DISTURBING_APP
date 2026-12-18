@@ -71,7 +71,7 @@
       "id": "historiainterior",
       "title": "LA HISTORIA INTERIOR",
       "cover": "assets/pages/historiainterior/1_la-historia-interior---poster---v4-2.jpg",
-      "updated": "2026-12-18T19:17:48.554958+00:00",
+      "updated": "2026-12-18T19:27:38.456384+00:00",
       "saga": "distorsion",
       "parent": "distorsion-webserie",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T19:17:48.554958+00:00"
+  "updated": "2026-12-18T19:27:38.456384+00:00"
 }

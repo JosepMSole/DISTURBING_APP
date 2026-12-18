@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "historiainterior",
   "title": "LA HISTORIA INTERIOR",
-  "updated": "2026-12-18T19:17:48.554958+00:00",
+  "updated": "2026-12-18T19:27:38.456384+00:00",
   "cover": "assets/pages/historiainterior/1_la-historia-interior---poster---v4-2.jpg",
   "tabs": {
     "read": {
@@ -383,7 +383,7 @@
         },
         {
           "type": "p",
-          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
+          "text": "----------------------------\nTodos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
           "align": "center"
         },
         {
