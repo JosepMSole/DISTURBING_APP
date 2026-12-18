@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T19:02:47.310060+00:00",
+  "updated": "2026-12-18T19:14:09.239568+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -23020,9 +23020,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/vol-1.jpg": {
-      "path": "assets/pages/historiainterior/1_la-historia-interior---poster---v4.jpg",
-      "bytes": 1348438,
-      "blobSha": "b0daf0c248754a18d603e4181853e563e5fcb121",
+      "path": "assets/pages/historiainterior/vol-1.jpg",
+      "bytes": 212873,
+      "blobSha": "c06e23e288abf75c33357c99b12fba0d2a4aa7ee",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "section",
@@ -23031,8 +23031,8 @@
       "mirroredAt": "2026-12-17T20:58:59.849252+00:00",
       "checkedAt": "2026-12-17T20:58:59.849252+00:00",
       "source": "manual",
-      "replacedAt": "2026-12-18T17:38:26.199943+00:00",
-      "previousPath": "assets/pages/media/vol-1.jpg"
+      "replacedAt": "2026-12-18T19:14:09.239568+00:00",
+      "previousPath": "assets/pages/historiainterior/1_la-historia-interior---poster---v4.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/fairplay.jpg": {
       "path": "assets/pages/media/fairplay.jpg",
