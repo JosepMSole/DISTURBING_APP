@@ -832,11 +832,121 @@
     },
     "4-libertad": {
       "label": "CAP.4",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CAPÍTULO 4: Libertad"
+        },
+        {
+          "type": "p",
+          "text": "En un oscuro sótano entra un personaje ataviado con una sudadera que le cubre la cara. Se mueve tranquilamente a través de ese interior poco iluminado y lleno de trastos viejos. En la mano lleva un sobre acolchado con algo en su interior.\nLlega frente a una televisión encendida con señal estática que tiene conectado un viejo reproductor VHS. Saca del sobre una cinta en la que se puede leer en la etiqueta “Proyecto Distorsion”, y la introduce."
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-12.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Los cabezales y engranajes del antiguo aparato se ponen en marcha y empieza la reproducción de forma automática. Ese personaje se sienta enfrente mientras observa todo lo que va a aparecer.\n\nA los pocos segundos, desaparece el ruido de imagen y empieza a verse en pantalla la cara de un señor de unos cuarenta años, probando la handycam con la que estaba grabando esto. La pone en un trípode y el plano pasa a estar fijo. Entonces se corta y dos segundos después ya se puede ver a ese señor bien puesto frente a la cámara mientras, detrás, se puede ver a otro señor más viejo. Ambos se encuentran en unos laboratorios. \n\n-\tSoy el Doctor Michael Landen y estoy acompañado por el Doctor Desmond Phelps. - se le ve de fondo, pero no está muy dispuesto a salir en la cinta - Hemos decidido hacer este vídeo-diario para poder plasmar todo el proceso que llevamos haciendo desde hace 2 años para encontrar una cura para el virus conocido como Distorsion, creado por el Dr. Phelps - lo señala - y su anterior socio, Walter Lirdnam.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-13.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Entonces acaba esa presentación, y por corte pasamos al siguiente “set”. Se puede ver al Dr. Landen delante de una cámara que contiene el cuerpo de un chico de unos 12 años que está dentro del líquido transparente y conectado con unos tubos a esa gran máquina.\n-\tEn esta cámara está Owen Phelps, el hijo de Desmond. Hace 7 años, en 2010, se contagió del virus por error. Este... es el principal motivo de tantos esfuerzos por hallar una cura...\n\nVuelve a cambiar la escena. Esta vez se ve un cuerpo encima de una camilla.\n\n-\tEste es Globeca, el segundo clon del Dr. Phelps, después de que su primer intento fuera un fracaso. Presenta una estructura mucho más fuerte que la del primero, lo que lo convierte en el sujeto ideal para generar una cura para el virus. Durante los primeros días respondía bien a nuestras pruebas... hasta que llegó esta pasada noche. Globeca empezó a sufrir un grave desequilibrio mental que lo llevó lejos, muy lejos en su psique. Esta mañana descubrimos que se había escapado y comenzamos a buscarlo por la periferia.\n\nMediante otro corte pasamos a otro lugar del laboratorio en el que puede verse al Dr. Landen en primer término con cara triste y agotada, y detrás suyo el viejo Dr Phelps maldiciendo en voz alta.\n\n-\t22 horas después lo encontramos, perdido, desorientado, ciego y con una crisis interior irreparable. Desmond está abatido y sin esperanzas, porqué decidió acabar con su sufrimiento. Ha sido un golpe muy duro para él, que día tras día se va muriendo por dentro y por fuera. De poco le sirven los inhibidores que creó...\n\nPor corte vemos a Phelps hundido, y a Landen grabándolo a escondidas. Cuando lo ve, se gira y grita: “¡Deja la maldita cámara!” mientras le tira un tarro de cristal del que solo se oye el ruido de romperse hasta que vuelve a cortarse la escena.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-14.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Extrañamente hay unos segundos más de ruido esta vez, hasta que vuelve la imagen. Se puede ver de nuevo al Dr. Landen con signos de cansancio, pero con un extraño brillo en los ojos.\n\n-\tHan pasado 3 años y finalmente hemos creado el tercer y último clon, que hemos querido llamar Libertad porque, según los ensayos previos, debería poder generar una composición de antídoto viable al 100%...\n\nLuego se ven varios cortes sin ninguna descripción en la que se puede observar el cuerpo de este nuevo clon, que parece igual a los anteriores (versiones más jóvenes del mismo doctor Phelps).\nFinalmente, el último corte muestra una imagen en plano general des del medio del laboratorio en el que tenemos nuevamente delante al Dr Landen, detrás está un Phelps muy viejo ya, y detrás se puede ver completamente la máquina que mantiene vivo a Owen. Esta vez, con una amplia sonrisa en la cara, Michael Landen empieza a decir:\n\n-\tHoy estoy muy contento de poder decir las siguientes palabras: el cerrojo de la prisión de Owen ya tiene llave.\n\nEn ese momento se ve la mano de Desmond que lo agarra del hombro y lo gira hacia él lentamente.\n\n-\tMichael, tendrás que hacerlo tú. Yo no puedo...\n\n-\tDesmond, no...\n\n-\tCállate y escucha. No tienes ni idea de lo que es levantarte cada mañana y ver en el espejo una imagen que no te representa. Tengo 39 años, Michael... no quiero que mi hijo me recuerde así... además, siento que mi camino termina aquí… Quiero pedirte un último favor... como el mejor amigo que has demostrado que he tenido... quiero que te hagas cargo de Owen. Sé el padre que yo no he podido ser para él... es lo único que me queda en este mundo. – y empiezan a caerle unas lágrimas de tristeza por esas ajadas mejillas.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-15.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Michael lo mira y con los ojos se lo dice todo. Se dirige a la cápsula e introduce una jeringa con un líquido naranja en el interior de un vial. Ese líquido fluye hasta la máquina de Owen y los resultados parecen ser visibles a los pocos segundos. Lentamente, el cuerpo de Owen vuelve a moverse de nuevo. En ese momento, unas luces verdes y unos mensajes de confirmación aparecen en los monitores: “Muestra viable, erradicación completa del virus en curso”. Entonces se oyen unos ruidos de compuertas y se vacía el agua de la cámara.\n\nDesmond observa toda aquella escena sin apenas moverse, emocionado por lo que está a punto de suceder. Cuando el agua ha sido completamente retirada, la pesada compuerta de entrada empieza a abrirse verticalmente mientras emergen vapores del interior de la cámara.\n\nCuando termina de abrirse Owen abre los ojos, pero le fallan las piernas y se pone de rodillas. Se queda mirando a su padre a los ojos sin saber qué decir, y en ese momento Desmond susurra: “mi hijo...” y muere. Su cuerpo y su mente ya no pueden seguir más, aunque en esos instantes finales encuentra una suerte de paz interior al haber logrado curar a su hijo de ese tremendo error que marcó su vida…\n\nMichael, que estaba también observando la resurrección del joven Owen, se gira y advierte que su compañero y amigo acaba de fallecer. Cuando quiere acercarse a su cuerpo, el joven se desmaya en ese momento, pero Michael decide fugazmente y logra recogerlo antes de que toque el suelo. Y así, con el cuerpo de Owen Phelps devuelto a la vida, y el cuerpo presente de Desmond observando ese triste y bonito final para su historia, Michael se queda llorando desconsolado, pero un poco feliz de que tantos años de esfuerzo tuvieran su recompensa final.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-16.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     "5-pegasus": {
       "label": "CAP.5",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CAPÍTULO 5: Pegasus"
+        },
+        {
+          "type": "p",
+          "text": "En un pequeño piso franco de una pequeña ciudad de costa, el chico joven de la corbata entra junto con la mujer que le dio la pastilla unas horas antes.\n\n-\tEste es nuestro piso franco actual. Este es Lancer, esta es Rawhide – señalándolos - y ahora conocerás a Deacon.\nLancer, un señor de unos 50 años, estaba limpiando un arma parecida a una escopeta con un semblante tranquilo, mientras que Rawhide, su compañera, estaba rastreando unas señales satélite en su ordenador perfectamente preparado para ese tipo de tareas.\n\n-\tBienvenido al grupo Pegasus, chaval – dice Lancer mientras le da una palmadita en la espalda.\n\nEn ese momento entra Deacon muy serio en la sala.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-17.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Todos paran de hacer lo que están haciendo y empieza diciendo:\n\n-\tSeñores, he recibido una llamada de nuestro anterior cliente, el señor Uriel Grade... la versión del virus Distorsion que entregamos ha sido probada en campo de batalla... y ha sido un fracaso... Ha habido una baja...\n\n-\t¿Cómo es posible? Las pruebas eran concluyentes... – dice Rawhide muy sorprendida - Walter Lirdnam fue muy claro cuando nos entregó las muestras...\n\n-\tPues parece que no eran tan concluyentes...  – entonces gira su vista hacia el chico joven - ¿Este es el novato?\n\n-\tSí, señor, elegí el nombre de Eagle - extiende la mano, pero Deacon no se la da, se lo queda mirando con simple apatía.\n\n-\tPues pon atención, Eagle, te vamos a explicar la situación. Una organización como el grupo Pegasus no puede permitirse fallos como este.\n\n-\tNos dedicamos a hacer de enlace entre grandes corporaciones y ciertos productos o servicios que necesitan. – aporta Rawhide.\n\n-\tEn teoría, no existimos. – espeta Lancer.\n\n-\tEn el caso de este cliente en concreto nos pidió un virus, y lo encargamos a varios científicos privados. – dice la mujer de la que todavía no sabemos su nombre.\n\n-\tEl Dr. Desmond Phelps y su anterior socio, Walter Lirdnam, consiguieron crearlo, y lo bautizaron como Distorsion – sentencia Deacon.\n\n-\tNosotros entregamos la muestra al cliente, - continúa Lancer - una muestra que, en teoría, debía ser viable para usar en seres vivos... – y mira a Deacon.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-18.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "\n-\t...pero que provocó unos resultados distintos a los esperados en el sujeto, que terminó asesinando al agente infiltrado.\n\n\nAnte tal volumen de información, el joven Eagle está ansioso por demostrar su valía.\n\n-\t¿Qué hacemos?\n\n-\tPropongo enviar el virus para perfeccionarlo – dice Rawhide.\n\n-\t¿Tenemos algún contacto en la zona que sea competente, Providence? – pregunta Deacon, desvelando finalmente el nombre de esa señora.\n-\tDisponemos de dos, en la parte alta de la ciudad.\n\n-\tYo puedo ir a hablar con uno. – dice Lancer.\n\n-\tYo iré a por el otro... ¿Tenemos maletas disponibles? – pregunta Rawhide.\n\n-\tSí, como siempre. – mientras coge una de las maletas llenas de dinero que tienen preparadas. - No puede haber errores esta vez.\n\n-\tNo los habrá. – dice intimidantemente Lancer.\n\n-\tOtra cosa, ¿sabemos dónde está Walter Lirdnam?\n\n-\tCuando se le entregó el resto del dinero, desapareció... – contesta Providence.\n\n-\tHaz lo que sea, mueve cielo y tierra, pero encuéntralo... No puede quedar ningún cabo suelto en este asunto...\n\n-\tTan pronto como vuelva, me pongo a buscarlo. – contesta Rawhide.\n\n-\tDeacon, hay otro tema... – añade Lancer - Respecto a la historia de Desmond Phelps, tenemos novedades...\n\n-\t¿Qué novedades?\n\n-\tParece que un antiguo amigo suyo lo ha estado ayudando con el tema de su hijo... hasta que recientemente murió...\n\n-\t¿El hijo?\n\n-\tNo, el doctor Phelps... pero antes de morir ha conseguido un antídoto para el niño y esa primera versión tan inestable del virus... Las últimas noticias que tenemos es que el amigo y el niño viven en un apartamento de la ciudad…parece que este hombre se ha hecho cargo de él...\n\n\nDeacon se queda mirando por unos instantes el suelo, para luego levantar su mirada con un semblante serio y el ceño fruncido. Solamente abre la boca para dejar claras dos únicas palabras: “Sin pruebas”.\n\n….\n\nLa acción cambia a otro punto de esa ciudad, en un piso normal cerca del centro. En un gran sofá está Michael Landen, y a su lado el joven Owen Phelps al que está enseñando a escribir mediante unos cuadernos de caligrafía, y a hablar, porque de los 5 a los 15 años ese niño no había tenido la oportunidad de hacerlo.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-19.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "\n-\tMuy bien... ca-sa, fantástico, Owen.\n\nIntercambian miradas tiernas sin percatarse de que alguien ha entrado en su casa de una manera completamente silenciosa. Lentamente se acercan dos encapuchados desconocidos por su espalda, aproximándose lentamente al sofá de la sala de estar.\n\nEl que va delante tiene una cuerda de piano preparada y tensada en ambas manos con la que pretende dejar fuera de combate a Michael, mientras que la idea es que el otro inmovilice al joven.\n\nNinguna de las dos cosas acaba llevándose a cabo, porque un disparo con silenciador sobresalta al hombre y al joven, que se levantan del sofá como dos muelles para observar como el cuerpo de ese encapuchado cae al suelo, abatido por su propio compañero. No están entendiendo nada de lo que acaba de pasar. Entonces, el otro encapuchado baja su arma y se quita el pasamontañas de la cabeza para descubrir que se trata, ni más ni menos, que de Eagle, que parece que tenía unos planes distintos a los del Grupo Pegasus. De manera seria y directa les dice:\n\n-\tDebemos irnos de aquí enseguida. Si os quedáis, os matarán…\n\nLa mirada de Eagle, respirando pesadamente, se cruza con la de Michael, mientras Owen se queda en el fondo de la sala, agachado en el suelo y medio llorando.\n\nEl destino del Dr Landen, pero sobretodo el del joven Phelps, dependía en esos momentos de la inesperada ayuda de Eagle. Ahora este inesperado trio deberá desaparecer de los ojos y oídos de Aura por un largo tiempo...\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-20.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Y ese tiempo, nos lleva de nuevo al año 2030, donde volvemos a esa figura con sudadera encapuchada que estuvo observando las cintas VHS de los experimentos del Dr. Desmond Phelps y Michael Landen.\n\nEsa figura se encuentra ahora andando en un descampado en el que, al fondo, puede verse el skyline de la ciudad, que tiene un ligero tráfico de los nuevos aero-vehículos, y los suaves sonidos de los motores eléctricos se acaban mezclando con las brisas del aire que pueden oírse debajo de ese almendro, en el que hay una modesta lápida.\n\nEsa persona llega delante y se arrodilla. Retira la capucha hacia atrás mientras puede observarse un dispositivo de alta tecnología en su muñeca. Entonces, con un tono solemne, empieza a hablar:\n\n-\tHan pasado 10 años desde que te fuiste... Sé que un padre debe hacer lo que sea para que a su familia no le falte nada... lo que sea. Nunca podré decírtelo en persona, papá, pero solo quiero que sepas que entiendo todo lo que hiciste. – el rostro de ese Owen adulto se emociona recordándolo - El tío Michael cumplió con todo lo que le pediste, pero siempre supe que toda esta historia era solo la punta del iceberg de futuros eventos. He estado pendiente de las noticias todos estos años, y se han detectado casos con síntomas muy parecidos... pero en diferentes lugares del mundo. Con las conversaciones con el otro Desmond he entendido que han seguido con los experimentos con el virus Distorsion, y parece que se está abriendo una caja de Pandora... así que sólo vengo a decirte que yo mismo voy a terminar con tu trabajo de una vez por todas…\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-21.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     "material-adicional": {
       "label": "MATERIAL ADICIONAL",
