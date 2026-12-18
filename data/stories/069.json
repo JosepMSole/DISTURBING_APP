@@ -26,22 +26,26 @@
           "type": "image_row",
           "images": [
             {
+              "src": "assets/stories/069/fila-069---v1.jpg",
+              "name": "069 - v1.jpg"
+            },
+            {
               "src": "assets/stories/069/fila-distorsion_chapters_1.jpg",
               "name": "DISTORSION_CHAPTERS_1.jpg"
             },
             {
               "src": "assets/stories/069/fila-distorsion_chapters_2.jpg",
               "name": "DISTORSION_CHAPTERS_2.jpg"
-            },
-            {
-              "src": "assets/stories/069/fila-distorsion_chapters_3.jpg",
-              "name": "DISTORSION_CHAPTERS_3.jpg"
             }
           ]
         },
         {
           "type": "image_row",
           "images": [
+            {
+              "src": "assets/stories/069/fila-distorsion_chapters_3-2.jpg",
+              "name": "DISTORSION_CHAPTERS_3.jpg"
+            },
             {
               "src": "assets/stories/069/fila-distorsion_chapters_4.jpg",
               "name": "DISTORSION_CHAPTERS_4.jpg"
@@ -99,8 +103,10 @@
       "label": "CAP.2",
       "blocks": [
         {
-          "type": "heading",
-          "text": "CAPÍTULO 2: Renacimiento"
+          "type": "image",
+          "src": "assets/stories/069/distorsion_chapters_2.jpg",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
@@ -148,8 +154,10 @@
       "label": "CAP.3",
       "blocks": [
         {
-          "type": "heading",
-          "text": "CAPÍTULO 3: Cobayas"
+          "type": "image",
+          "src": "assets/stories/069/distorsion_chapters_3.jpg",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
@@ -197,8 +205,10 @@
       "label": "CAP.4",
       "blocks": [
         {
-          "type": "heading",
-          "text": "CAPÍTULO 4: Libertad"
+          "type": "image",
+          "src": "assets/stories/069/distorsion_chapters_4.jpg",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
@@ -256,8 +266,10 @@
       "label": "CAP.5",
       "blocks": [
         {
-          "type": "heading",
-          "text": "CAPÍTULO 5: Pegasus"
+          "type": "image",
+          "src": "assets/stories/069/distorsion_chapters_5.jpg",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
