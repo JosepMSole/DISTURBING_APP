@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "freedom_expanded",
   "title": "FREEDOM [EXPANDED]",
-  "updated": "2026-12-18T18:52:51.846516+00:00",
+  "updated": "2026-12-18T19:34:44.284775+00:00",
   "cover": "assets/pages/freedom_expanded/4_freedom---poster---sense-logo.jpg",
   "tabs": {
     "read": {
@@ -210,7 +210,7 @@
         },
         {
           "type": "p",
-          "text": "DEACON\nMarc Giraldes\nLíder del Grupo Pegasus. Su trama en Freedom comienza cuando recibe una llamada de su anterior cliente informándole que la muestra entregada de virus Distorsion fué un fracaso.",
+          "text": "DEACON\nMarc Giraldes\n\nLíder del Grupo Pegasus. Su trama en Freedom comienza cuando recibe una llamada de su anterior cliente informándole que la muestra entregada de virus Distorsion fué un fracaso.",
           "align": "justify"
         },
         {
@@ -221,7 +221,7 @@
         },
         {
           "type": "p",
-          "text": "DR. DESMOND PHELPS (5)\nJavi Coll\nUno de los responsables de la creación del virus. Su vida se arruinó a causa de ello, y desde entonces su único objetivo fue el de encontrar una cura para su hijo. Experimentar con clones empezó a darle resultados. Su tiempo se acaba.",
+          "text": "DR. DESMOND PHELPS (5)\nJavi Coll\n\nUno de los responsables de la creación del virus. Su vida se arruinó a causa de ello, y desde entonces su único objetivo fue el de encontrar una cura para su hijo. Experimentar con clones empezó a darle resultados. Su tiempo se acaba.",
           "align": "justify"
         },
         {
@@ -232,7 +232,7 @@
         },
         {
           "type": "p",
-          "text": "DR. MICHAEL LANDEN\nJavier Guelbenzu\nAntiguo amigo de Desmond Phelps. Cuando se enteró de lo que le pasó, empezó a ayudarle con la creación de una cura para el virus. Phelps le tiene mucha confianza.",
+          "text": "DR. MICHAEL LANDEN\nJavier Guelbenzu\n\nAntiguo amigo de Desmond Phelps. Cuando se enteró de lo que le pasó, empezó a ayudarle con la creación de una cura para el virus. Phelps le tiene mucha confianza.",
           "align": "justify"
         },
         {
@@ -243,7 +243,7 @@
         },
         {
           "type": "p",
-          "text": "CLIENTE\nOriol Grau\nMisterioso personaje que encargó la creación de un virus y su antídoto al Grupo Pegasus, con bastante reputación en este campo.",
+          "text": "CLIENTE\nOriol Grau\n\nMisterioso personaje que encargó la creación de un virus y su antídoto al Grupo Pegasus, con bastante reputación en este campo.",
           "align": "justify"
         },
         {
@@ -254,7 +254,7 @@
         },
         {
           "type": "p",
-          "text": "EAGLE\nEric Palau\nSe trata del novato en el Grupo Pegasus. Es el \"protegido\" de Providence.",
+          "text": "EAGLE\nEric Palau\n\nSe trata del novato en el Grupo Pegasus. Es el \"protegido\" de Providence.",
           "align": "justify"
         },
         {
@@ -265,7 +265,7 @@
         },
         {
           "type": "p",
-          "text": "PROVIDENCE\nEstrella Ros\nMiembro del Grupo Pegasus. De alguna manera tutela la entrada del nuevo miembro: Eagle.",
+          "text": "PROVIDENCE\nEstrella Ros\n\nMiembro del Grupo Pegasus. De alguna manera tutela la entrada del nuevo miembro: Eagle.",
           "align": "justify"
         },
         {
@@ -276,7 +276,7 @@
         },
         {
           "type": "p",
-          "text": "LANCER\nJosep Maria Pallisé\nMiembro del Grupo Pegasus. Es un personaje muy seguro de sí mismo y muy curtido.",
+          "text": "LANCER\nJosep Maria Pallisé\n\nMiembro del Grupo Pegasus. Es un personaje muy seguro de sí mismo y muy curtido.",
           "align": "justify"
         },
         {
@@ -287,7 +287,7 @@
         },
         {
           "type": "p",
-          "text": "RAWHIDE\nMarta Gutiérrez\nMiembro del Grupo Pegasus. Es la informática del equipo y pocas cosas escapan a su control.",
+          "text": "RAWHIDE\nMarta Gutiérrez\n\nMiembro del Grupo Pegasus. Es la informática del equipo y pocas cosas escapan a su control.",
           "align": "justify"
         },
         {
@@ -298,7 +298,7 @@
         },
         {
           "type": "p",
-          "text": "VIGÍA\nBiel Capdevila\nMilitar que se encuentra en su puesto de vigilancia en medio de unas maniobras del ejército en las playas de Cheleken, en Turkmenistán.",
+          "text": "VIGÍA\nBiel Capdevila\n\nMilitar que se encuentra en su puesto de vigilancia en medio de unas maniobras del ejército en las playas de Cheleken, en Turkmenistán.",
           "align": "justify"
         },
         {
@@ -309,7 +309,7 @@
         },
         {
           "type": "p",
-          "text": "ESPÍA\nJose Antonio Hostert Nso\nSe infiltra con la misión de hacer una prueba en campo real de la aplicación del virus Distorsion.",
+          "text": "ESPÍA\nJose Antonio Hostert Nso\n\nSe infiltra con la misión de hacer una prueba en campo real de la aplicación del virus Distorsion.",
           "align": "justify"
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "type": "p",
-          "text": "OWEN PHELPS\nDavid Pallisé\nEl hijo del Dr. Desmond Phelps, que se contagió por error del virus 5 años atrás. El tiempo ha pasado y está creciendo todavía enchufado a unas máquinas. El tiempo se va acabando.",
+          "text": "OWEN PHELPS\nDavid Pallisé\n\nEl hijo del Dr. Desmond Phelps, que se contagió por error del virus 5 años atrás. El tiempo ha pasado y está creciendo todavía enchufado a unas máquinas. El tiempo se va acabando.",
           "align": "justify"
         },
         {
@@ -331,7 +331,7 @@
         },
         {
           "type": "p",
-          "text": "PERSONAJE MISTERIOSO\nAntonio Castellano\nEste personaje aparece en dos momentos que son bastante claves y que hasta el final no descubrimos de quien se trata.",
+          "text": "PERSONAJE MISTERIOSO\nAntonio Castellano\n\nEste personaje aparece en dos momentos que son bastante claves y que hasta el final no descubrimos de quien se trata.",
           "align": "justify"
         },
         {
@@ -342,14 +342,24 @@
         },
         {
           "type": "p",
-          "text": "ENCAPUCHADO\nAbel Corts\nEl típico matón a sueldo, que va a hacer algo muy feo.",
+          "text": "ENCAPUCHADO\nAbel Corts\n\nEl típico matón a sueldo, que va a hacer algo muy feo.",
           "align": "justify"
+        },
+        {
+          "type": "p",
+          "text": "\n-------------------------",
+          "align": "center"
         },
         {
           "type": "image",
           "src": "assets/pages/media/evolucion-phelps_orig.jpg",
           "alt": "",
           "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "\n-------------------------",
+          "align": "center"
         },
         {
           "type": "p",
