@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T23:37:05.094589+00:00",
+  "updated": "2026-12-18T23:37:11.155146+00:00",
   "stories": [
     {
       "id": "074",
@@ -1679,12 +1679,6 @@
               "durationSeconds": 357
             }
           ]
-        }
-      },
-      "mediaTitleLocales": {
-        "audio": {
-          "en": "My First Tape",
-          "ca": "La meva Primera Cinta"
         }
       },
       "contentRelations": [
