@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T16:36:14.838854+00:00",
+  "updated": "2026-12-18T23:28:08.345810+00:00",
   "stories": [
     {
       "id": "074",
@@ -2063,7 +2063,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 8
+      "readTime": 11,
+      "contentRelations": [
+        {
+          "src": "assets/stories/275/bannersaga_blackzodiak---int.jpg",
+          "sagaId": "black-zodiak"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/rboTw4qxepc"
     },
     {
       "id": "274",
