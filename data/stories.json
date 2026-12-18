@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-17T23:54:24.341175+00:00",
+  "updated": "2026-12-18T00:03:03.744383+00:00",
   "stories": [
     {
       "id": "074",
@@ -2171,7 +2171,7 @@
         "extra"
       ],
       "readTime": 16,
-      "publicTeaser": "https://www.youtube.com/watch?v=NHjodj_bqXo",
+      "publicTeaser": "https://www.youtube.com/embed/NHjodj_bqXo",
       "contentRelations": [
         {
           "src": "assets/stories/157/bannersaga_gideon---int.jpg",
