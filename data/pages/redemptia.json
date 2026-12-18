@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "redemptia",
   "title": "REDEMPTIA",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "updated": "2026-12-18T17:53:15.953500+00:00",
   "cover": "",
   "tabs": {
     "read": {
@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "image",
-          "src": "assets/pages/media/redemptia-cartell9-copia-web_orig.jpg",
+          "src": "assets/pages/redemptia/2_redemptia---poster---v13.jpg",
           "alt": "",
           "caption": ""
         },
@@ -22,36 +22,7 @@
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/iuwyfbbPlhk",
-          "title": ""
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/5oiZF_Att50",
-          "title": ""
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/joQqLtiFV8Q",
-          "title": ""
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/vgIStFSYFKg",
-          "title": ""
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/LYtdGl_sQXM",
-          "title": ""
-        },
-        {
-          "type": "heading",
-          "text": "TEMPORADA COMPLETA"
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/videoseries?si=CzVmYvxS8froPqn3&list=PL73E334050A5F4648",
-          "title": ""
+          "title": "TRAILER"
         },
         {
           "type": "heading",
@@ -64,8 +35,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/kaTKLSnzPGQ",
-          "title": ""
+          "src": "https://www.youtube.com/embed/kaTKLSnzPGQ"
         },
         {
           "type": "p",
@@ -74,8 +44,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/V4IMZ0TYj3k",
-          "title": ""
+          "src": "https://www.youtube.com/embed/V4IMZ0TYj3k"
         },
         {
           "type": "p",
@@ -84,8 +53,27 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/5swIZa_9J5A",
-          "title": ""
+          "src": "https://www.youtube.com/embed/5swIZa_9J5A"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/5oiZF_Att50",
+          "title": "PROMO 1"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/joQqLtiFV8Q",
+          "title": "PROMO 2"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/vgIStFSYFKg",
+          "title": "PROMO 3"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/LYtdGl_sQXM",
+          "title": "PROMO 4"
         },
         {
           "type": "heading",
@@ -98,8 +86,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/zNfC9cVFZns",
-          "title": ""
+          "src": "https://www.youtube.com/embed/zNfC9cVFZns"
         },
         {
           "type": "p",
@@ -128,8 +115,7 @@
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/COMfPqlw_9U",
-          "title": ""
+          "src": "https://www.youtube.com/embed/COMfPqlw_9U"
         },
         {
           "type": "heading",
@@ -273,9 +259,9 @@
         {
           "type": "image_link",
           "src": "assets/pages/media/banner-distorsion-webserie1013.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }
