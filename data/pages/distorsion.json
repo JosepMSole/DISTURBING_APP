@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T17:07:44.691389+00:00",
+  "updated": "2026-12-18T17:12:51.324435+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -136,8 +136,8 @@
         },
         {
           "type": "image_link",
-          "src": "assets/pages/distorsion/banner_distorsion_webserie1013.jpg",
-          "href": " #/page/distorsion-webserie",
+          "src": "assets/pages/distorsion/banner_distorsion_webserie1013-2.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
           "caption": ""
         },
@@ -145,13 +145,6 @@
           "type": "p",
           "text": "---------------------------------\nPROYECTO DISTORSION\n2010 - 2026",
           "align": "center"
-        },
-        {
-          "type": "image_link",
-          "src": "assets/pages/distorsion/banner_distorsion_webserie1013-2.jpg",
-          "href": "#/page/distorsion-webserie",
-          "alt": "",
-          "caption": ""
         }
       ]
     }
