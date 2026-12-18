@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "historiainterior",
-  "title": "HISTORIAINTERIOR",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
+  "title": "LA HISTORIA INTERIOR",
+  "updated": "2026-12-18T17:43:31.439398+00:00",
   "cover": "",
   "tabs": {
     "read": {
@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "image",
-          "src": "assets/pages/media/vol-1.jpg",
+          "src": "assets/pages/historiainterior/1_la-historia-interior---poster---v4.jpg",
           "alt": "",
           "caption": ""
         },
@@ -20,18 +20,16 @@
           "align": "justify"
         },
         {
+          "type": "heading",
+          "text": "TRAILER"
+        },
+        {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/Fh20BlXkTs4",
-          "title": ""
+          "src": "https://www.youtube.com/embed/Fh20BlXkTs4"
         },
         {
           "type": "heading",
           "text": "TEMPORADA COMPLETA"
-        },
-        {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/videoseries?si=98u2CrYP8hEWdv-Q&list=PL8D01836A999E46A2",
-          "title": ""
         },
         {
           "type": "heading",
@@ -39,97 +37,88 @@
         },
         {
           "type": "p",
-          "text": "07 / 03 / 2010",
+          "text": "Cap.1 - 07 / 03 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/NIM1rlRH2Wc",
-          "title": ""
+          "src": "https://www.youtube.com/embed/NIM1rlRH2Wc"
         },
         {
           "type": "p",
-          "text": "15 / 03 / 2010",
+          "text": "Cap.2 - 15 / 03 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/i98PVPlglXM",
-          "title": ""
+          "src": "https://www.youtube.com/embed/i98PVPlglXM"
         },
         {
           "type": "p",
-          "text": "22 / 03 / 2010",
+          "text": "Cap.3 - 22 / 03 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/2e-yvrW2V_I",
-          "title": ""
+          "src": "https://www.youtube.com/embed/2e-yvrW2V_I"
         },
         {
           "type": "p",
-          "text": "29 / 03 / 2010",
+          "text": "Cap.4 - 29 / 03 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/zswSPoWZUps",
-          "title": ""
+          "src": "https://www.youtube.com/embed/zswSPoWZUps"
         },
         {
           "type": "p",
-          "text": "05 / 04 / 2010",
+          "text": "Cap.5 - 05 / 04 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/W1mS6m0sn6I",
-          "title": ""
+          "src": "https://www.youtube.com/embed/W1mS6m0sn6I"
         },
         {
           "type": "p",
-          "text": "11 / 04 / 2010",
+          "text": "Cap.6 - 11 / 04 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/NQcADWZYB7o",
-          "title": ""
+          "src": "https://www.youtube.com/embed/NQcADWZYB7o"
         },
         {
           "type": "p",
-          "text": "19 / 04 / 2010",
+          "text": "Cap.7 - 19 / 04 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/SZGO9uP2o_s",
-          "title": ""
+          "src": "https://www.youtube.com/embed/SZGO9uP2o_s"
         },
         {
           "type": "p",
-          "text": "26 / 04 / 2010",
+          "text": "Cap.8 - 26 / 04 / 2010",
           "align": "center"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/p7P6uSIhIbg",
-          "title": ""
+          "src": "https://www.youtube.com/embed/p7P6uSIhIbg"
         },
         {
           "type": "heading",
           "text": "The Making of Distorsion 1"
         },
         {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/Rz8LjRh7SQQ",
-          "title": ""
-        },
-        {
           "type": "p",
           "text": "​En Marzo de 2010 empezó la gran aventura de DISTORSION con la aparición de un cortometraje titulado \"12\" que narraba una acción muy simple: un joven al que disparan mientras hacía footing, con su posterior agonía hasta la muerte.\n\nEste corto que no tenía más pretensiones que la de probar unos filtros de postproducción y unos cuantos trasfocos con nuestra vieja cámara PANASONIC, se convirtió en el primer capítulo de una trilogía de cortos, que posteriormente eran 5 partes hasta llegar a los 8 capítulos que la conforman.",
           "align": "justify"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/Rz8LjRh7SQQ"
         },
         {
           "type": "p",
@@ -412,12 +401,8 @@
         },
         {
           "type": "p",
-          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
+          "text": "Todos los personajes están interpretados por Javi Coll, natural de l'Ametlla de Mar.\n\n\n-------------------\n2010",
           "align": "center"
-        },
-        {
-          "type": "heading",
-          "text": "2010"
         },
         {
           "type": "p",
@@ -426,10 +411,10 @@
         },
         {
           "type": "image_link",
-          "src": "assets/pages/media/banner-distorsion-webserie1013_1.jpg",
+          "src": "assets/pages/historiainterior/banner_distorsion_webserie1013.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }
