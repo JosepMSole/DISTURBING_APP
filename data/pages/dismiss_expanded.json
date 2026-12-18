@@ -1,17 +1,13 @@
 {
   "schema": 1,
   "id": "dismiss_expanded",
-  "title": "DISMISS_EXPANDED",
-  "updated": "2026-12-18T18:59:53.756481+00:00",
-  "cover": "",
+  "title": "DISMISS [EXPANDED]",
+  "updated": "2026-12-18T19:01:07.375917+00:00",
+  "cover": "assets/pages/dismiss_expanded/3_dismiss---poster---v9.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
       "blocks": [
-        {
-          "type": "heading",
-          "text": "EXPANDED INFO"
-        },
         {
           "type": "heading",
           "text": "LAS 2 PARTES ORIGINALES"

@@ -25,9 +25,9 @@
     },
     {
       "id": "dismiss_expanded",
-      "title": "DISMISS_EXPANDED",
-      "cover": "",
-      "updated": "2026-12-18T18:59:53.756481+00:00",
+      "title": "DISMISS [EXPANDED]",
+      "cover": "assets/pages/dismiss_expanded/3_dismiss---poster---v9.jpg",
+      "updated": "2026-12-18T19:01:07.375917+00:00",
       "saga": "distorsion",
       "parent": "dismiss",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T18:59:53.756481+00:00"
+  "updated": "2026-12-18T19:01:07.375917+00:00"
 }
