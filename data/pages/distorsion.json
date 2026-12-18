@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion",
   "title": "2010 - 2026",
-  "updated": "2026-12-18T10:31:44.585903+00:00",
+  "updated": "2026-12-18T10:37:17.076842+00:00",
   "cover": "assets/pages/distorsion/distorsion---proyectocompleto---v3.jpg",
   "tabs": {
     "read": {
@@ -137,7 +137,7 @@
         {
           "type": "image_link",
           "src": "assets/pages/distorsion/banner_distorsion_webserie1013.jpg",
-          "href": "#/saga/distorsionwebserie",
+          "href": " #/page/distorsion-webserie",
           "alt": "",
           "caption": ""
         },
