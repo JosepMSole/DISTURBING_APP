@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-18T00:15:43.182536+00:00",
+  "updated": "2026-12-18T00:25:33.205369+00:00",
   "stories": [
     {
       "id": "074",
@@ -2344,13 +2344,8 @@
         "extra"
       ],
       "readTime": 11,
-      "contentRelations": [
-        {
-          "src": "assets/stories/033/frase-1---bk.jpg",
-          "microId": "004"
-        }
-      ],
-      "publicTeaser": "https://www.youtube.com/watch?v=BsDu8j8-5vM",
+      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/BsDu8j8-5vM",
       "mediaAssetTags": [
         {
           "mediaId": "BsDu8j8-5vM",
