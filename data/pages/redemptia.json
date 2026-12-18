@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "redemptia",
   "title": "REDEMPTIA",
-  "updated": "2026-12-18T19:06:04.530255+00:00",
+  "updated": "2026-12-18T19:29:41.264356+00:00",
   "cover": "assets/pages/redemptia/2_redemptia---poster---v13-2.jpg",
   "tabs": {
     "read": {
@@ -102,7 +102,7 @@
           "align": "justify"
         },
         {
-          "type": "p",
+          "type": "heading",
           "text": "Micro-cortometraje \"Agonia\""
         },
         {
@@ -159,7 +159,7 @@
         },
         {
           "type": "p",
-          "text": "DVD Cover:",
+          "text": "DVD Cover",
           "align": "center"
         },
         {
@@ -231,7 +231,7 @@
         },
         {
           "type": "p",
-          "text": "GLOBECA\nEl nexo del volumen. Es ver un poco la historia del primer volumen pero desde la prespectiva externa. Posee un desequilibrio tan avanzado que puede llegar a interactuar con esas otras realidades internas.\n\n​El porqué de su creación lo veremos en el volumen 4.",
+          "text": "GLOBECA\n\nEl nexo del volumen. Es ver un poco la historia del primer volumen pero desde la prespectiva externa. Posee un desequilibrio tan avanzado que puede llegar a interactuar con esas otras realidades internas.\n\n​El porqué de su creación lo veremos en el volumen 4.",
           "align": "justify"
         },
         {
@@ -242,12 +242,12 @@
         },
         {
           "type": "p",
-          "text": "DESMOND PHELPS (4)\nEste personaje aparece al final del volumen para dar una nueva perspectiva de la historia. A partir del momento en que aparece es donde realmente empieza la historia global de la webserie.\n​\n​Veremos su historia completa entre los volúmenes 3 y 4.",
+          "text": "DESMOND PHELPS (4)\n\nEste personaje aparece al final del volumen para dar una nueva perspectiva de la historia. A partir del momento en que aparece es donde realmente empieza la historia global de la webserie.\n​\n​Veremos su historia completa entre los volúmenes 3 y 4.",
           "align": "justify"
         },
         {
           "type": "p",
-          "text": "Ambos personajes también están interpretados por Javi Coll, natural de l'Ametlla de Mar.",
+          "text": "---------------------\nAmbos personajes interpretados por Javi Coll, natural de l'Ametlla de Mar.",
           "align": "center"
         },
         {
