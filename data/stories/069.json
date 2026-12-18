@@ -328,30 +328,25 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Esta story es una adaptación de una webserie realizada entre 2010 - 2013."
+          "text": "Esta story es una adaptación de una webserie realizada entre 2010 - 2013. Accede al siguiente enlace para ampliar la información:"
         },
         {
-          "type": "p",
-          "text": "Accede al siguiente enlace para ampliar la información:"
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/069/generic-webserie_orig.jpg",
-          "href": "https://www.disturbingstories.com/distorsion-webserie.html",
-          "alt": "Picture",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/069/disturbing-stories-distorsion-webserie-2010-13.jpg",
-          "href": "https://www.disturbingstories.com/distorsion-webserie.html",
-          "alt": "Picture",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/069/fila-distorsion-lawebserie-postergeneric2012-1-3_orig.jpg",
+              "name": "distorsion-lawebserie-postergeneric2012-1-3_orig.jpg"
+            },
+            {
+              "src": "assets/stories/069/fila-disturbing-stories-distorsion-webserie-2010-13_orig.jpg",
+              "name": "disturbing-stories-distorsion-webserie-2010-13_orig.jpg"
+            }
+          ]
         },
         {
           "type": "page_link",
           "href": "#/page/distorsion",
-          "label": "ABRIR"
+          "label": "ACCEDE AL PROYECTO"
         }
       ]
     },
