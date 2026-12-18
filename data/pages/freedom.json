@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "freedom",
   "title": "FREEDOM",
-  "updated": "2026-12-17T20:58:04.299847+00:00",
-  "cover": "",
+  "updated": "2026-12-18T18:42:10.843187+00:00",
+  "cover": "assets/pages/freedom/4_freedom---poster---sense-logo.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
@@ -20,49 +20,60 @@
           "align": "justify"
         },
         {
-          "type": "iframe",
-          "src": "https://www.youtube.com/embed/uLdD6uWnRMc",
-          "title": ""
+          "type": "heading",
+          "text": "TRAILER:"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/eelIWVLHoBg",
-          "title": ""
+          "src": "https://www.youtube.com/embed/eelIWVLHoBg"
+        },
+        {
+          "type": "heading",
+          "text": "VOLUMEN COMPLETO:"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/DZYyFHN4pY8",
-          "title": ""
+          "src": "https://www.youtube.com/embed/uLdD6uWnRMc"
+        },
+        {
+          "type": "heading",
+          "text": "TEASERS:"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/DDqYJEWh25s",
-          "title": ""
+          "src": "https://www.youtube.com/embed/DZYyFHN4pY8"
         },
         {
           "type": "iframe",
-          "src": "https://www.youtube.com/embed/LmsEoXf9oh8",
-          "title": ""
+          "src": "https://www.youtube.com/embed/DDqYJEWh25s"
+        },
+        {
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/LmsEoXf9oh8"
+        },
+        {
+          "type": "heading",
+          "text": "MAKING OF:"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/8zYLJzkFoA0",
-          "title": ""
+          "title": "THE MAKING OF FREEDOM"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/3raAhEI0ngs",
-          "title": ""
+          "title": "VIANDA GRAFICA"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/7_bDcW5ye94",
-          "title": ""
+          "title": "FOTOS"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/FKL8XpB2JuY",
-          "title": ""
+          "title": "THE DISTORSION EXPERIMENTS - OPENING"
         },
         {
           "type": "page_link",
@@ -70,20 +81,16 @@
           "label": "CLIC AQUÍ PARA ACCEDER A INFO AMPLIADA"
         },
         {
-          "type": "heading",
-          "text": "2013"
-        },
-        {
           "type": "p",
-          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "text": "----------\n2013\n---------\nCLICA EN EL BANNER PARA VOLVER ATRÁS:",
           "align": "center"
         },
         {
           "type": "image_link",
           "src": "assets/pages/media/banner-distorsion-webserie1013_6.jpg",
+          "href": "#/page/distorsion-webserie",
           "alt": "",
-          "caption": "",
-          "href": "#/page/distorsion-webserie"
+          "caption": ""
         }
       ]
     }
