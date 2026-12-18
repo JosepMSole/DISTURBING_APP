@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T17:43:15.585076+00:00",
+  "updated": "2026-12-18T17:53:04.882816+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -23557,9 +23557,9 @@
       "previousPath": "assets/pages/media/banner-distorsion-webserie1013_1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/redemptia-cartell9-copia-web_orig.jpg": {
-      "path": "assets/pages/media/redemptia-cartell9-copia-web_orig.jpg",
-      "bytes": 166118,
-      "blobSha": "b9bcc254801260738c529462622a746b291c46b8",
+      "path": "assets/pages/redemptia/2_redemptia---poster---v13.jpg",
+      "bytes": 1505187,
+      "blobSha": "23420ac142842203bcbc56124b9c2edbef1a8093",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "section",
@@ -23567,7 +23567,9 @@
       },
       "mirroredAt": "2026-12-17T20:59:51.318695+00:00",
       "checkedAt": "2026-12-17T20:59:51.318695+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-18T17:53:04.880821+00:00",
+      "previousPath": "assets/pages/media/redemptia-cartell9-copia-web_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/02-agonia.jpg": {
       "path": "assets/pages/media/02-agonia.jpg",
