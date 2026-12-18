@@ -81,8 +81,8 @@
     {
       "id": "redemptia",
       "title": "REDEMPTIA",
-      "cover": "",
-      "updated": "2026-12-18T17:53:15.953500+00:00",
+      "cover": "assets/pages/redemptia/2_redemptia---poster---v13-2.jpg",
+      "updated": "2026-12-18T19:06:04.530255+00:00",
       "saga": "distorsion",
       "parent": "distorsion-webserie",
       "root": false,
@@ -90,5 +90,5 @@
       "source": "https://www.disturbingstories.com/redemptia.html"
     }
   ],
-  "updated": "2026-12-18T19:01:07.375917+00:00"
+  "updated": "2026-12-18T19:06:04.530255+00:00"
 }

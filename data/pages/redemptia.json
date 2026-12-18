@@ -2,15 +2,15 @@
   "schema": 1,
   "id": "redemptia",
   "title": "REDEMPTIA",
-  "updated": "2026-12-18T17:53:15.953500+00:00",
-  "cover": "",
+  "updated": "2026-12-18T19:06:04.530255+00:00",
+  "cover": "assets/pages/redemptia/2_redemptia---poster---v13-2.jpg",
   "tabs": {
     "read": {
       "label": "CONTENIDO",
       "blocks": [
         {
           "type": "image",
-          "src": "assets/pages/redemptia/2_redemptia---poster---v13.jpg",
+          "src": "assets/pages/redemptia/vol-2.jpg",
           "alt": "",
           "caption": ""
         },
@@ -20,17 +20,21 @@
           "align": "justify"
         },
         {
+          "type": "heading",
+          "text": "TRAILER:"
+        },
+        {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/iuwyfbbPlhk",
           "title": "TRAILER"
         },
         {
           "type": "heading",
-          "text": "CAPÍTULOS (x3)"
+          "text": "LOS 3 CAPÍTULOS:"
         },
         {
           "type": "p",
-          "text": "25 / 12 / 2010",
+          "text": "Cap.1 - 25 / 12 / 2010",
           "align": "center"
         },
         {
@@ -39,7 +43,7 @@
         },
         {
           "type": "p",
-          "text": "01 / 01 / 2011",
+          "text": "Cap.2 - 01 / 01 / 2011",
           "align": "center"
         },
         {
@@ -48,12 +52,16 @@
         },
         {
           "type": "p",
-          "text": "06 / 01 / 2011",
+          "text": "Cap.3 - 06 / 01 / 2011",
           "align": "center"
         },
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/5swIZa_9J5A"
+        },
+        {
+          "type": "heading",
+          "text": "TEASERS:"
         },
         {
           "type": "iframe",
@@ -95,13 +103,7 @@
         },
         {
           "type": "p",
-          "text": "Sesión a cargo de Jose A. Segura:",
-          "align": "center"
-        },
-        {
-          "type": "p",
-          "text": "Fotos de Producción:",
-          "align": "center"
+          "text": "Micro-cortometraje \"Agonia\""
         },
         {
           "type": "image",
@@ -111,7 +113,7 @@
         },
         {
           "type": "p",
-          "text": "Micro-cortometraje \"Agonia\"\n​Aprovechando la grabación bajo el agua, rodamos un micro-corto para un concurso de Halloween de Port Aventura en 2010 (que no ganamos, pero que nos divertimos haciendo) que está dentro del mismo universo de Distorsion."
+          "text": "​Aprovechando la grabación bajo el agua, rodamos un micro-corto para un concurso de Halloween de Port Aventura en 2010 (que no ganamos, pero que nos divertimos haciendo) que está dentro del mismo universo de Distorsion."
         },
         {
           "type": "iframe",
@@ -156,8 +158,9 @@
           ]
         },
         {
-          "type": "heading",
-          "text": "DVD Cover"
+          "type": "p",
+          "text": "DVD Cover:",
+          "align": "center"
         },
         {
           "type": "gallery",
@@ -248,12 +251,8 @@
           "align": "center"
         },
         {
-          "type": "heading",
-          "text": "2011"
-        },
-        {
           "type": "p",
-          "text": "CLICA EN EL BANNER PARA VOLVER ATRÁS:",
+          "text": "--\n2011\n--\nCLICA EN EL BANNER PARA VOLVER ATRÁS:",
           "align": "center"
         },
         {
