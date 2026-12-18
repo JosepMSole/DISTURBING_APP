@@ -734,7 +734,52 @@
     },
     "2-renacimiento": {
       "label": "CAP.2",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CAPÍTULO 2: Renacimiento"
+        },
+        {
+          "type": "p",
+          "text": "“\nCuando desperté, estaba atado y amordazado.\n\nMe encontraba en una gran casa abandonada, dentro de una habitación destartalada y vacía.\n\nFrente a mí, un foco de luz directa que dificultaba la visión. \nEnseguida apareció desde la penumbra una silueta conocida: era mi socio, Walter Lirdnam.\n\n-\tBuenos días Desmond. Te debes estar preguntando por qué todo esto, ¿no? Shh, shh... no intentes hablar, ya ves que te he tapado la boca... Te he traído aquí por una razón: explicarte por qué te golpeé antes.\n\nMi sangre hervía, pero tenía que quedarme escuchando sus razones.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-4.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "-\tHace unos días, la misma persona que te ofreció este trabajo, vino a mí y me ofreció un trato: tener lista la versión final del virus Distorsion y su antídoto. Como comprenderás, no pude negarme... y menos después del suculento maletín que me dio. El trabajo era fácil: necesitaba resultados de la estabilidad del virus en seres vivos, así que usé a ese bicho, porque tampoco lo estábamos usando para nada… aunque no pensé que tu hijo pudiera infectarse, eso complicó las cosas… pero en definitiva todas las pruebas fueron positivas: habíamos creado el virus y la vacuna..."
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-5.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "- Ayer mismo entregué las muestras al cliente y me pagó el resto… sólo me dijo que necesitaban resultados más rápidos que los de tu calendario, Desmond, tenían prisa... y tú no hubieras modificado fechas…\n\nLa impotencia ante tal traición me dejó estupefacto, pero Walter seguía con su explicación.\n\n- Que tú estés aquí no estaba planeado, pero al tener tú y tu hijo el virus... decidí no dejar pruebas. No olvides que el dinero total será el inicio de una nueva vida para mí, muy lejos de aquí.\n\nEl traidor se acerca a mi cara.\n\n-\tSiento tener que hacer esto, pero hay que buscarse la vida... hay crisis, ¿sabes? Y nuestro trabajo es muy... particular como para tener cartera fija de clientes... Ya sabes, los autónomos, el alquiler, el material... - saca una pistola y me apunta - Así que creo que aquí nos despedimos.\n\nWalter parece decidido a apretar el gatillo mientras se cruza con mi mirada rabiosa y desconsolada. Su mano empieza a temblar, y la duda asoma cada vez más… hasta que finalmente baja el arma.\n\n-\tNo puedo dispararte, después de todos estos años…\n\nEntonces se gira y se marcha, dejándome allí solo con mis lágrimas y desgarrado por dentro.\n\nNo tenía fuerzas para nada. Me habían arrancado lo único que me mantenía en pie. ¿Así acababa todo? ¿Este era el final de mi historia? \n\nEn ese momento comprendí que aún tenía una lucha pendiente. No por mí... sino por mi hijo. Conseguí liberarme y corrí hacia casa para abrazarlo. No lo abandonaría. A él no. A él nunca…\n\nA partir de ese día, mi vida comenzó de nuevo. Mi objetivo era salvar a mi hijo como fuera. Mi exsocio se llevó todo sobre el virus y su antídoto, y yo no lo tenía todo, porque fue un trabajo conjunto.\n\nComo último recurso, al ver que la vida de mi hijo se apagaba, decidí mantenerlo con vida a toda costa. Construí un tanque de agua con el que podría mantenerlo vivo conectado a unas máquinas.\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-6.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Yo también empezaba a sufrir ataques del virus y me costaba el doble concentrarme. Lo único que logré desarrollar fueron unos inhibidores temporales que ralentizaban el proceso.\n\nLas semanas pasaban y mi aspecto envejecía a un ritmo acelerado, señal de que se me acababa el tiempo.\n\nHabían pasado 5 años, y mi aspecto ahora parecía el de un señor de 60 años, con una voz que sonaba resentida y raspada.\n\nMi hijo seguía allí, esperando que encontrase la cura... hasta que un día terminé mi última opción: desarrollé un clon mío esperando que pudiera generar células anti-virus... pero al despertar, vi que tenía el mismo mal, pero implantado dentro de él. Nada más abrir los ojos, empezó a gritar desesperadamente, demostrando que la angustia del virus le había roto por dentro. Tuve que descartarlo enseguida…\nNo hay peor sensación en el mundo que la impotencia al ver cómo los tuyos te traicionan o te abandonan. Ese fue el día que empezó mi segunda vida. Soy el doctor Desmond Phelps, y no descansaré hasta encontrar una cura para el virus Distorsion y, por supuesto, hasta dar con el responsable de que mi hijo esté conectado a una máquina. Haré lo que sea necesario... para llegar hasta el final…\n”\n"
+        },
+        {
+          "type": "image",
+          "src": "assets/stories/069/069---frame-7.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     "3-cobayas": {
       "label": "CAP.3",
