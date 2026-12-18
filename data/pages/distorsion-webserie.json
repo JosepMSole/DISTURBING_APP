@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "distorsion-webserie",
   "title": "DISTORSION WEBSERIE",
-  "updated": "2026-12-18T17:33:20.309778+00:00",
+  "updated": "2026-12-18T17:35:33.438415+00:00",
   "cover": "assets/pages/distorsion-webserie/banner_distorsion_webserie1013.jpg",
   "tabs": {
     "read": {
@@ -32,25 +32,32 @@
           "align": "center"
         },
         {
-          "type": "gallery",
-          "images": [
-            {
-              "src": "assets/pages/media/webserie-vol1b_orig.jpg",
-              "href": "#/page/historiainterior"
-            },
-            {
-              "src": "assets/pages/media/webserie-vol2_orig.jpg",
-              "href": "#/page/redemptia"
-            },
-            {
-              "src": "assets/pages/media/webserie-vol3c_orig.jpg",
-              "href": "#/page/dismiss"
-            },
-            {
-              "src": "assets/pages/media/webserie-vol4_orig.jpg",
-              "href": "#/page/freedom"
-            }
-          ]
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol1d.jpg",
+          "href": "#/page/historiainterior",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol2d.jpg",
+          "href": "#/page/redemptia",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol3d.jpg",
+          "href": "#/page/dismiss",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "type": "image_link",
+          "src": "assets/pages/distorsion-webserie/webserie_vol4d.jpg",
+          "href": "#/page/freedom",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
@@ -77,34 +84,6 @@
           "type": "image_link",
           "src": "assets/pages/media/distorsion-2_1.jpg",
           "href": "#/saga/distorsion",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/pages/distorsion-webserie/webserie_vol1d.jpg",
-          "href": "#/page/historiainterior",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/pages/distorsion-webserie/webserie_vol2d.jpg",
-          "href": "#/page/redemptia",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/pages/distorsion-webserie/webserie_vol3d.jpg",
-          "href": "#/page/dismiss",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/pages/distorsion-webserie/webserie_vol4d.jpg",
-          "href": "#/page/freedom",
           "alt": "",
           "caption": ""
         }
