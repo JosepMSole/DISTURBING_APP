@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T01:32:37.300220+00:00",
+  "updated": "2026-12-19T01:45:07.737898+00:00",
   "stories": [
     {
       "id": "074",
@@ -1883,7 +1883,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 7
+      "readTime": 10,
+      "contentRelations": [
+        {
+          "src": "assets/stories/160/bannersaga_mcsuzan---int.jpg",
+          "sagaId": "detective-mcsuzan"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/glLB_9j9_0A"
     },
     {
       "id": "107",
