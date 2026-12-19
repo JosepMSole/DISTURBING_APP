@@ -208,84 +208,98 @@
       "label": "PRÓLOGO",
       "blocks": [
         {
-          "type": "iframe",
-          "src": "https://josepmsole.github.io/Periastro/",
-          "title": "Contenido multimedia",
-          "ratio": "9:16"
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/stories/195/galeria-epa---01.png",
+              "name": "EPA - 01.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---02.png",
+              "name": "EPA - 02.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---03.png",
+              "name": "EPA - 03.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---04.png",
+              "name": "EPA - 04.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---05.png",
+              "name": "EPA - 05.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---06.png",
+              "name": "EPA - 06.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---07.png",
+              "name": "EPA - 07.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---08.png",
+              "name": "EPA - 08.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---09.png",
+              "name": "EPA - 09.png"
+            },
+            {
+              "src": "assets/stories/195/galeria-epa---10.png",
+              "name": "EPA - 10.png"
+            }
+          ]
         },
         {
           "type": "p",
           "text": "Este PRÓLOGO se estuvo publicando en el Newsletter semanal en las redes sociales de Disturbing Stories."
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-029_1.jpg",
-          "href": "assets/stories/195/nl-029_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-030_1.jpg",
-          "href": "assets/stories/195/nl-030_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-031_1.jpg",
-          "href": "assets/stories/195/nl-031_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-032_1.jpg",
-          "href": "assets/stories/195/nl-032_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-033_1.jpg",
-          "href": "assets/stories/195/nl-033_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-034_1.jpg",
-          "href": "assets/stories/195/nl-034_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-035_1.jpg",
-          "href": "assets/stories/195/nl-035_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-036_1.jpg",
-          "href": "assets/stories/195/nl-036_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-037_1.jpg",
-          "href": "assets/stories/195/nl-037_1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/195/nl-038_1.jpg",
-          "href": "assets/stories/195/nl-038_1_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "carousel",
+          "images": [
+            {
+              "src": "assets/stories/195/carrusel-nl_029.jpg",
+              "name": "NL_029.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_030.jpg",
+              "name": "NL_030.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_031.jpg",
+              "name": "NL_031.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_032.jpg",
+              "name": "NL_032.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_033.jpg",
+              "name": "NL_033.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_034.jpg",
+              "name": "NL_034.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_035.jpg",
+              "name": "NL_035.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_036.jpg",
+              "name": "NL_036.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_037.jpg",
+              "name": "NL_037.jpg"
+            },
+            {
+              "src": "assets/stories/195/carrusel-nl_038.jpg",
+              "name": "NL_038.jpg"
+            }
+          ]
         }
       ]
     },
