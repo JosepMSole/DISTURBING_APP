@@ -2,11 +2,11 @@
   "schema": 1,
   "id": "extra-03",
   "title": "AB INITIO: The Disturbing Origin",
-  "updated": "2026-12-19T14:12:43.519838+00:00",
+  "updated": "2026-12-19T14:25:23.084482+00:00",
   "cover": "assets/extras/extra-03/extra_03---333-ab-initio---the-disturbing-origin---v9.jpg",
   "tabs": {
     "read": {
-      "label": "EL PRINCIPIO",
+      "label": "INICIO",
       "blocks": [
         {
           "type": "p",
@@ -18,7 +18,7 @@
         },
         {
           "type": "p",
-          "text": "Todo empieza en la década de los 90, cuando el autor tenía unos 9 años y empezó a descubrir los diferentes tentáculos del género del terror. Cabe decir que, antes de eso, películas como “El Hombre Elefante” de David Lynch, o el payaso de la miniserie de TV “It” le daban un pavor absoluto, pero tuvo la suerte de ser de esa generación en la que triunfaban productos como Historias de la Cripta, Más Allá del Límite, Cuentos Asombrosos, Creepshow, o la indiscutible Expediente X, con la que se vistió de terror, misterio y ciencia ficción esa década inolvidable y todavía analógica.\n\nSolamente había un problema: la edad. El autor todavía era demasiado joven como para poder ver ciertos contenidos, pero eso no supuso problema alguno para iniciarse en el miedo. Esa generación fue el principal target de nuevos productos de terror descafeinado apto para todos los públicos, y aquí fue donde se erigieron franquicias como Pesadillas y otros derivados como El Club de Medianoche. Ese fue el clic necesario para que mucha gente de esa generación empezara a descubrir la lectura, porque (si hablamos concretamente de Pesadillas) la colección base eran 60 libros y cada uno contaba una asombrosa historia (para esas edades) que te tenía pegado de inicio a fin.\nSe convirtió en tal fenómeno que no tardaron en llegar secuelas en forma de más libros, una serie de televisión e infinidad de merchandising… pero detrás de todo ese escaparate de colores vibrantes que captaban tu atención cuando veías cualquiera de las portadas en un quiosco, el objetivo de ese proyecto fue el de alimentar la magia de la lectura para toda una generación. A día de hoy, el autor todavía agradece haber podido ser niño en esa época y poder disfrutar de lo que supuso ese fenómeno en ese momento, con la inherente búsqueda en librerías, centros comerciales, paradas a pie de calle y donde fuera para poder terminar la colección completa.\n​\nEl hecho de poder empaparse de la narrativa de terror y ciencia ficción desde joven, empezó a darle alas y descubrir el placer de la escritura. Poder fabricar mundos e historias siempre le atrajo, y es algo que de adulto ha agradecido. Su madre fue siempre su otro gran ejemplo de lectura, y desde muy pequeño ya le inculcó esas miras a mundos imaginarios, hasta que en 1995 le entregó la máquina de escribir Olivetti de cuando ella era joven."
+          "text": "Todo empieza en la década de los 90, cuando el autor tenía unos 9 años y empezó a descubrir los diferentes tentáculos del género del terror. Cabe decir que, antes de eso, películas como “El Hombre Elefante” de David Lynch, o el payaso de la miniserie de TV “It” le daban un pavor absoluto, pero tuvo la suerte de ser de esa generación en la que triunfaban productos como Historias de la Cripta, Más Allá del Límite, Cuentos Asombrosos, Creepshow, o la indiscutible Expediente X, con la que se vistió de terror, misterio y ciencia ficción esa década inolvidable y todavía analógica.\n\nSolamente había un problema: la edad. El autor todavía era demasiado joven como para poder ver ciertos contenidos, pero eso no supuso problema alguno para iniciarse en el miedo. Esa generación fue el principal target de nuevos productos de terror descafeinado apto para todos los públicos, y aquí fue donde se erigieron franquicias como Pesadillas y otros derivados como El Club de Medianoche. Ese fue el clic necesario para que mucha gente de esa generación empezara a descubrir la lectura, porque (si hablamos concretamente de Pesadillas) la colección base eran 60 libros y cada uno contaba una asombrosa historia (para esas edades) que te tenía pegado de inicio a fin.\n\nSe convirtió en tal fenómeno que no tardaron en llegar secuelas en forma de más libros, una serie de televisión e infinidad de merchandising… pero detrás de todo ese escaparate de colores vibrantes que captaban tu atención cuando veías cualquiera de las portadas en un quiosco, el objetivo de ese proyecto fue el de alimentar la magia de la lectura para toda una generación. A día de hoy, el autor todavía agradece haber podido ser niño en esa época y poder disfrutar de lo que supuso ese fenómeno en ese momento, con la inherente búsqueda en librerías, centros comerciales, paradas a pie de calle y donde fuera para poder terminar la colección completa.\n​\nEl hecho de poder empaparse de la narrativa de terror y ciencia ficción desde joven, empezó a darle alas y descubrir el placer de la escritura. Poder fabricar mundos e historias siempre le atrajo, y es algo que de adulto ha agradecido. Su madre fue siempre su otro gran ejemplo de lectura, y desde muy pequeño ya le inculcó esas miras a mundos imaginarios, hasta que en 1995 le entregó la máquina de escribir Olivetti de cuando ella era joven."
         },
         {
           "type": "image",
@@ -29,7 +29,7 @@
       ]
     },
     "version-1": {
-      "label": "VERSIÓN 1",
+      "label": "1 / 97-98",
       "blocks": [
         {
           "type": "heading",
@@ -62,7 +62,7 @@
       ]
     },
     "version-2": {
-      "label": "VERSIÓN 2",
+      "label": "2 / 2009",
       "blocks": [
         {
           "type": "heading",
@@ -83,7 +83,7 @@
       ]
     },
     "version-3": {
-      "label": "VERSIÓN 3",
+      "label": "3 / 2011",
       "blocks": [
         {
           "type": "heading",
@@ -96,6 +96,12 @@
         {
           "type": "iframe",
           "src": "https://www.youtube.com/embed/SkomAGoVl2s"
+        },
+        {
+          "type": "image_link",
+          "caption": "ACCEDE A LA WEBSERIE",
+          "href": "#/page/distorsion-webserie",
+          "alt": ""
         },
         {
           "type": "p",
@@ -117,17 +123,11 @@
         {
           "type": "p",
           "text": "A día de hoy, todavía está por terminar esa historia, pero Disturbing Stories es el contenedor ideal en el que ese antiguo proyecto ha encontrado la manera de seguir vivo. Próximamente la historia de Distorsion terminará de ser contada como es debido en futuros libros de la colección.\n\n​Esa crisis fue tremenda, y el autor vio como poco a poco fue perdiendo compañeras y compañeros de profesión, gente súper-válida que no encontraba ninguna oportunidad y tenía que cambiar de sector laboral. No era momento de aventurarse con cortometrajes viendo esa tónica dominante, así que el autor empezó a colaborar en producciones de otras personas, aportando motion graphics y procesos de postproducción. "
-        },
-        {
-          "type": "image_link",
-          "caption": "ACCEDE A LA WEBSERIE",
-          "href": "#/page/distorsion-webserie",
-          "alt": ""
         }
       ]
     },
     "version-4": {
-      "label": "VERSIÓN 4",
+      "label": "4 / 2014",
       "blocks": [
         {
           "type": "heading",
@@ -180,7 +180,7 @@
       ]
     },
     "version-5": {
-      "label": "VERSIÓN 5",
+      "label": "5 / 2020",
       "blocks": [
         {
           "type": "heading",
@@ -199,7 +199,7 @@
       ]
     },
     "version-6": {
-      "label": "VERSIÓN 6",
+      "label": "6 / 2025",
       "blocks": [
         {
           "type": "heading",
