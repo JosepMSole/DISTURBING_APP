@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T21:13:18.840960+00:00",
+  "updated": "2026-12-19T00:15:21.156573+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9941,9 +9941,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/una-historia-de-hermanos-1.jpg?1760374621": {
-      "path": "assets/stories/029/una-historia-de-hermanos-1.jpg",
-      "bytes": 23315,
-      "blobSha": "b21b274b579f386271ec7e1237dfaf830ccb184d",
+      "path": "assets/stories/029/bannersaga_hermanos---int.jpg",
+      "bytes": 718898,
+      "blobSha": "2b90714a961da38575f850dda349992fe5af28df",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9951,7 +9951,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:26.019232+00:00",
       "checkedAt": "2026-12-06T02:09:26.019232+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T00:15:21.155576+00:00",
+      "previousPath": "assets/stories/029/una-historia-de-hermanos-1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/el-legado-de-gideon-3_orig.jpg": {
       "path": "assets/stories/157/bannersaga_gideon---int.jpg",
