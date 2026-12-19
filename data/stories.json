@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T15:26:04.453332+00:00",
+  "updated": "2026-12-19T15:26:11.719323+00:00",
   "stories": [
     {
       "id": "074",
@@ -1026,11 +1026,18 @@
         "extra"
       ],
       "readTime": 10,
-      "publicTeaser": "https://www.youtube.com/embed/upV2rt4LL-I",
+      "publicTeaser": "https://www.youtube.com/watch?v=upV2rt4LL-I",
       "contentRelations": [
         {
           "src": "assets/stories/276/bannersaga_blackzodiak---int.jpg",
           "sagaId": "black-zodiak"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "upV2rt4LL-I",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
