@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T18:10:39.951108+00:00",
+  "updated": "2026-12-19T18:24:30.934488+00:00",
   "stories": [
     {
       "id": "074",
@@ -1346,15 +1346,11 @@
       "readTime": 10,
       "contentRelations": [
         {
-          "src": "assets/stories/023/dark-limits-prelude-1_orig.jpg",
-          "sagaId": "dark-limits-prelude"
-        },
-        {
           "src": "assets/stories/023/darklimitspuzzles-cartridge-2_1.png",
           "gameId": "dark-limits-puzzles"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=7VWz4OvLXI0",
+      "publicTeaser": "https://www.youtube.com/embed/7VWz4OvLXI0",
       "mediaAssetTags": [
         {
           "mediaId": "7VWz4OvLXI0",
