@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T01:45:15.837811+00:00",
+  "updated": "2026-12-19T01:56:34.039964+00:00",
   "stories": [
     {
       "id": "074",
@@ -1542,8 +1542,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 6,
-      "publicTeaser": "https://www.youtube.com/embed/eVELK_alCic"
+      "readTime": 8,
+      "publicTeaser": "https://www.youtube.com/embed/eVELK_alCic",
+      "contentRelations": [
+        {
+          "src": "assets/stories/156/bannersaga_azel---int.jpg",
+          "sagaId": "la-vida-de-azel"
+        }
+      ]
     },
     {
       "id": "046",
