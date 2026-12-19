@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T01:22:56.514005+00:00",
+  "updated": "2026-12-19T01:32:08.918195+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -6670,9 +6670,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/168-jason-gideon-gif-1_orig.gif": {
-      "path": "assets/stories/168/168-jason-gideon-gif-1_orig.gif",
-      "bytes": 4483765,
-      "blobSha": "8a5d648a7e26cb1b1432052f62adb5b5e249adff",
+      "path": "assets/stories/168/168---jason-gideon---gif-1.gif",
+      "bytes": 4676978,
+      "blobSha": "7c5472605dcf61614dffef7e94f2d6f5b4f5fcdd",
       "contentType": "image/gif",
       "owner": {
         "kind": "story",
@@ -6680,7 +6680,9 @@
       },
       "mirroredAt": "2026-12-06T02:01:28.333399+00:00",
       "checkedAt": "2026-12-06T02:01:28.333399+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T01:32:08.912211+00:00",
+      "previousPath": "assets/stories/168/168-jason-gideon-gif-1_orig.gif"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/169-la-leyenda-del-payaso-alto-frame-1.jpg": {
       "path": "assets/stories/169/169-la-leyenda-del-payaso-alto-frame-1.jpg",
