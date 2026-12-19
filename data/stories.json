@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T01:32:29.543500+00:00",
+  "updated": "2026-12-19T01:32:37.300220+00:00",
   "stories": [
     {
       "id": "074",
@@ -1503,11 +1503,18 @@
         "extra"
       ],
       "readTime": 25,
-      "publicTeaser": "https://www.youtube.com/embed/IyNngqNx_EI",
+      "publicTeaser": "https://www.youtube.com/watch?v=IyNngqNx_EI",
       "contentRelations": [
         {
           "src": "assets/stories/168/bannersaga_gideon---int.jpg",
           "sagaId": "el-legado-de-gideon"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "IyNngqNx_EI",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
