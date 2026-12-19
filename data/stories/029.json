@@ -341,9 +341,10 @@
         },
         {
           "type": "image_link",
-          "src": "assets/stories/029/una-historia-de-hermanos-1.jpg",
-          "href": "https://www.disturbingstories.com/historia-hermanos.html",
+          "src": "assets/stories/029/bannersaga_hermanos---int.jpg",
+          "href": "#/saga/una-historia-de-hermanos",
           "alt": "Foto",
+          "sagaId": "una-historia-de-hermanos",
           "caption": ""
         }
       ]
@@ -385,6 +386,11 @@
           "caption": ""
         },
         {
+          "type": "link",
+          "href": "https://viandagrafica.blogspot.com/2013/09/cortometraje-se-busca-ninera.html",
+          "text": "LINK AQUÍ"
+        },
+        {
           "type": "p",
           "text": "Para ver el resto de entradas del blog sobre \"Se Busca Niñera\" haz clic en el siguiente enlace ↓↓↓​↓​"
         },
@@ -394,6 +400,11 @@
           "href": "https://viandagrafica.blogspot.com/search?q=ni%C3%B1era",
           "alt": "Picture",
           "caption": ""
+        },
+        {
+          "type": "link",
+          "href": "https://viandagrafica.blogspot.com/search?q=ni%C3%B1era",
+          "text": "LINK AQUÍ"
         },
         {
           "type": "p",
