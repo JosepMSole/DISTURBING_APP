@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T00:25:59.089890+00:00",
+  "updated": "2026-12-19T00:26:06.697655+00:00",
   "stories": [
     {
       "id": "074",
@@ -1547,11 +1547,18 @@
       ],
       "features": [],
       "readTime": 13,
-      "publicTeaser": "https://www.youtube.com/embed/Ud_1m2orBuo",
+      "publicTeaser": "https://www.youtube.com/watch?v=Ud_1m2orBuo",
       "contentRelations": [
         {
           "src": "assets/stories/046/bannersaga_darklimitsprelude---int.jpg",
           "sagaId": "dark-limits-prelude"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "Ud_1m2orBuo",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
