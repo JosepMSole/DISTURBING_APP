@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T16:55:50.684128+00:00",
+  "updated": "2026-12-19T16:55:56.520576+00:00",
   "stories": [
     {
       "id": "074",
@@ -1199,7 +1199,16 @@
           "kind": "teaser",
           "locale": "es"
         }
-      ]
+      ],
+      "mediaYoutube": {
+        "audio": [
+          {
+            "videoId": "aXL714c_AYs",
+            "url": "https://www.youtube.com/watch?v=aXL714c_AYs",
+            "durationSeconds": 553
+          }
+        ]
+      }
     },
     {
       "id": "162",
