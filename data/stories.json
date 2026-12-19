@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T12:04:12.676844+00:00",
+  "updated": "2026-12-19T12:04:20.464734+00:00",
   "stories": [
     {
       "id": "074",
@@ -1543,7 +1543,7 @@
         "extra"
       ],
       "readTime": 8,
-      "publicTeaser": "https://www.youtube.com/embed/eVELK_alCic",
+      "publicTeaser": "https://www.youtube.com/watch?v=eVELK_alCic",
       "contentRelations": [
         {
           "src": "assets/stories/156/bannersaga_azel---int.jpg",
