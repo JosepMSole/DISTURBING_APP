@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T01:32:08.918195+00:00",
+  "updated": "2026-12-19T01:52:00.148011+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11404,9 +11404,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/la-vida-de-azel-4_3.jpg?1760319661": {
-      "path": "assets/stories/156/la-vida-de-azel-4_3.jpg",
-      "bytes": 21174,
-      "blobSha": "56b34d770aa403260c834c92241cc52cb927cd53",
+      "path": "assets/stories/156/bannersaga_azel---int.jpg",
+      "bytes": 488264,
+      "blobSha": "0cf6d8ffd53ae955a53c7cabda62d6600a06fdb1",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11414,7 +11414,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
       "checkedAt": "2026-12-06T02:13:13.691524+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T01:52:00.148011+00:00",
+      "previousPath": "assets/stories/156/la-vida-de-azel-4_3.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/last-martian-loop-1.gif?1739217170": {
       "path": "assets/stories/152/last-martian-loop-1.gif",
