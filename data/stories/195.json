@@ -254,7 +254,8 @@
         },
         {
           "type": "p",
-          "text": "Este PRÓLOGO se estuvo publicando en el Newsletter semanal en las redes sociales de Disturbing Stories."
+          "text": "Este PRÓLOGO se estuvo publicando en el Newsletter semanal en las redes sociales de Disturbing Stories.",
+          "align": "center"
         },
         {
           "type": "carousel",
