@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T16:55:56.520576+00:00",
+  "updated": "2026-12-19T17:12:56.688633+00:00",
   "stories": [
     {
       "id": "074",
@@ -1384,7 +1384,9 @@
         "TEASER"
       ],
       "features": [],
-      "readTime": 9
+      "readTime": 13,
+      "contentRelations": [],
+      "publicTeaser": "https://www.youtube.com/embed/JUuYvSJKpII"
     },
     {
       "id": "049",
