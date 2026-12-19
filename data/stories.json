@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T02:54:27.713425+00:00",
+  "updated": "2026-12-19T02:57:01.941873+00:00",
   "stories": [
     {
       "id": "074",
@@ -2145,7 +2145,7 @@
           "sagaId": "una-historia-de-hermanos"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=ZXc5i_tPAgQ",
+      "publicTeaser": "https://www.youtube.com/embed/ZXc5i_tPAgQ",
       "mediaAssetTags": [
         {
           "mediaId": "gD2bgUCGuwI",

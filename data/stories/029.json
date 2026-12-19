@@ -337,7 +337,8 @@
         },
         {
           "type": "p",
-          "text": "Explora el resto de la saga y prepárate para el desenlace:"
+          "text": "Explora el resto de la saga y prepárate para el desenlace:",
+          "align": "center"
         },
         {
           "type": "image_link",
