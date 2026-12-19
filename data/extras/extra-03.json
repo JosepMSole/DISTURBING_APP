@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-03",
   "title": "AB INITIO: The Disturbing Origin",
-  "updated": "2026-12-19T14:36:00.419772+00:00",
+  "updated": "2026-12-19T14:51:55.325464+00:00",
   "cover": "assets/extras/extra-03/extra_03---333-ab-initio---the-disturbing-origin---v9.jpg",
   "tabs": {
     "read": {
@@ -150,8 +150,8 @@
               "name": "pag104__54.jpg"
             },
             {
-              "src": "assets/extras/extra-03/fila-pag105__54.jpg",
-              "name": "pag105__54.jpg"
+              "src": "assets/extras/extra-03/fila-tdex_sphere__proces_310114.jpg",
+              "name": "TDEx_SPHERE__Proces_310114.jpg"
             }
           ]
         },
@@ -172,18 +172,14 @@
               "name": "DARKLIMITS - TRAILER1 - POSTER2_FINALISTA.jpg"
             },
             {
-              "src": "assets/extras/extra-03/fila-01b.png",
-              "name": "01B.png"
+              "src": "assets/extras/extra-03/fila-darklimits_trailer1__gif_3__lq.gif",
+              "name": "DARKLIMITS_TRAILER1__GIF_3__lq.gif"
             }
           ]
         },
         {
           "type": "gallery",
           "images": [
-            {
-              "src": "assets/extras/extra-03/galeria-darklimits_trailer1__gif_3__lq.gif",
-              "name": "DARKLIMITS_TRAILER1__GIF_3__lq.gif"
-            },
             {
               "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.00.03.png",
               "name": "Captura de pantalla 2018-04-05 a las 22.00.03.png"
