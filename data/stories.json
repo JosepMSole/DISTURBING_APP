@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T16:07:21.319203+00:00",
+  "updated": "2026-12-19T16:07:29.072777+00:00",
   "stories": [
     {
       "id": "074",
@@ -1405,7 +1405,19 @@
         "video": "youtube"
       },
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/embed/cnB3p3xryBU"
+      "publicTeaser": "https://www.youtube.com/watch?v=cnB3p3xryBU",
+      "mediaAssetTags": [
+        {
+          "mediaId": "vR3yJOOdA-s",
+          "kind": "video",
+          "locale": "es"
+        },
+        {
+          "mediaId": "cnB3p3xryBU",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "251",
