@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T01:45:07.737898+00:00",
+  "updated": "2026-12-19T01:45:15.837811+00:00",
   "stories": [
     {
       "id": "074",
@@ -1890,7 +1890,19 @@
           "sagaId": "detective-mcsuzan"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/glLB_9j9_0A"
+      "publicTeaser": "https://www.youtube.com/watch?v=glLB_9j9_0A",
+      "mediaAssetTags": [
+        {
+          "mediaId": "yOoztMOcA38",
+          "kind": "other",
+          "locale": "es"
+        },
+        {
+          "mediaId": "glLB_9j9_0A",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "107",
