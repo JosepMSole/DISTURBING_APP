@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-03",
   "title": "AB INITIO: The Disturbing Origin",
-  "updated": "2026-12-19T14:25:23.084482+00:00",
+  "updated": "2026-12-19T14:36:00.419772+00:00",
   "cover": "assets/extras/extra-03/extra_03---333-ab-initio---the-disturbing-origin---v9.jpg",
   "tabs": {
     "read": {
@@ -176,6 +176,47 @@
               "name": "01B.png"
             }
           ]
+        },
+        {
+          "type": "gallery",
+          "images": [
+            {
+              "src": "assets/extras/extra-03/galeria-darklimits_trailer1__gif_3__lq.gif",
+              "name": "DARKLIMITS_TRAILER1__GIF_3__lq.gif"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.00.03.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.00.03.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.01.28.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.01.28.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.01.46.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.01.46.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.01.56.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.01.56.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.02.19.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.02.19.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.02.37.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.02.37.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.02.53.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.02.53.png"
+            },
+            {
+              "src": "assets/extras/extra-03/galeria-captura-de-pantalla-2018-04-05-a-las-22.03.19.png",
+              "name": "Captura de pantalla 2018-04-05 a las 22.03.19.png"
+            }
+          ]
         }
       ]
     },
@@ -188,7 +229,8 @@
         },
         {
           "type": "p",
-          "text": "Ese fue un momento muy clave que acabó derivando en el siguiente intento para realizar esa serie de terror, y así nació la versión de 2021 de Disturbing Stories, que era ya casi como la actual que tienes aquí.\n\nDebido a su experiencia en el mundo audiovisual, el proyecto empezó planteándose primero como una serie de cortometrajes, con una historia distinta en cada uno. Así nació en 2020 el anterior nombre de este proyecto: “Disturbed Tapes”, pero era un presupuesto demasiado amplio para que fuera factible en su totalidad, así que optó por otra opción con un presupuesto menor: audio-historias llamadas “Disturbing Cassettes”. Además, en ese momento (2021) fue cuando hubo un auge en los podcasts en general.\n​\nTras invertir en esa primera temporada de 8 audio-relatos (cassettes) y 2 cortometrajes (tapes), decidió empezar otra pata del proyecto con los \"Disturbing Tales\", pequeños relatos cortos que son la proto-versión de las stories actuales. El problema era que la voluntad inicial era crear un proyecto trilingüe, con inglés, castellano y catalán, y la mayor parte del presupuesto era para cubrir las tarifas de los locutores y locutoras, que son la parte más importante de cada historia. Entonces, entre reevaluar económicamente el proyecto, y con algunos temas personales y familiares, el proyecto quedó en barbecho nuevamente, y se entró en un período de pausa indefinida a partir de verano de 2022."
+          "text": "Ese fue un momento muy clave que acabó derivando en el siguiente intento para realizar esa serie de terror, y así nació la versión de 2021 de Disturbing Stories, que era ya casi como la actual que tienes aquí.\n\nDebido a su experiencia en el mundo audiovisual, el proyecto empezó planteándose primero como una serie de cortometrajes, con una historia distinta en cada uno. Así nació en 2020 el anterior nombre de este proyecto: “Disturbed Tapes”, pero era un presupuesto demasiado amplio para que fuera factible en su totalidad, así que optó por otra opción con un presupuesto menor: audio-historias llamadas “Disturbing Cassettes”. Además, en ese momento (2021) fue cuando hubo un auge en los podcasts en general.\n​\nTras invertir en esa primera temporada de 8 audio-relatos (cassettes) y 2 cortometrajes (tapes), decidió empezar otra pata del proyecto con los \"Disturbing Tales\", pequeños relatos cortos que son la proto-versión de las stories actuales. El problema era que la voluntad inicial era crear un proyecto trilingüe, con inglés, castellano y catalán, y la mayor parte del presupuesto era para cubrir las tarifas de los locutores y locutoras, que son la parte más importante de cada historia. Entonces, entre reevaluar económicamente el proyecto, y con algunos temas personales y familiares, el proyecto quedó en barbecho nuevamente, y se entró en un período de pausa indefinida a partir de verano de 2022.",
+          "align": "justify"
         },
         {
           "type": "image",
@@ -207,7 +249,8 @@
         },
         {
           "type": "p",
-          "text": "Finalmente, tras 3 años de darle vueltas y más vueltas, buscando la mejor manera de llevar a cabo ese ansiado proyecto, llegó la 6ª y definitiva versión del proyecto: una colección de libros de relatos cortos.\n\nLa última gran adaptación realizada al proyecto fue la de ajustarlo para una lectura rápida mediante historias cortas. En los tiempos actuales, donde imperan las plataformas audiovisuales y el consumo de material mediante una pantalla, parece que no hay espacio para un pequeño momento disfrutando del placer de leer tranquilamente un libro. Ese es otro de los objetivos que tiene Disturbing Stories: fomentar el gusto por la lectura (siempre y cuando te gusten la ciencia ficción y el terror, claro).\n\n“Lee cómo, donde y cuando quieras, pero lee” es el claim que se encuentra en la parte inferior de la web oficial del proyecto, porque es necesario que leamos más en general. Si mediante Disturbing Stories se consigue que una sola persona lo logre, el objetivo está cumplido. Además, cada libro supone 15 objetivos cortos, con lecturas muy asequibles… a una por día, en 15 ratos se lee un volumen sin darse cuenta.\n\nEsta vez, el proyecto está planificado y preparado para poder seguir con su estructura actual de lanzamiento, con uno o dos libros al año (Abril / Octubre), con 15 historias en cada uno. Algunas de esas historias se pueden escuchar o ver mediante unos códigos QR, rescatando así el carácter audiovisual que tuvo el proyecto en sus anteriores intentos.\n\nEl lienzo total está compuesto por 300 historias de las que ya hay escritas la gran mayoría a día de hoy, pero cuando se estuvo realizando una criba para saber cuáles de las ideas podían formar parte de este nuevo universo, hubo bastantes que quedaron fuera.\n\nCon esto, y con nuevas ideas que van generando las nuevas historias conforme se van terminando, puede llegar a haber muchas más historias más allá de las 300, pero por ahora nos centraremos en el proyecto actual… y el futuro ya dirá…\n\nHay ideas que puedes estar barajando durante muchos, muchos años, hasta que al final llega un momento en la vida en que parece que “los astros se alinean” y puedes ver claramente cómo debe ser esa idea que hace tanto que piensas.\n\n¡Muchas gracias por el tiempo que has invertido en leer este contenido extra!\n​\nDesde la Zona Perturbadora seguiremos navegando entre la ciencia ficción y el terror para seguir atrapándote en historias escalofriantes y sorprendentes …"
+          "text": "Finalmente, tras 3 años de darle vueltas y más vueltas, buscando la mejor manera de llevar a cabo ese ansiado proyecto, llegó la 6ª y definitiva versión del proyecto: una colección de libros de relatos cortos.\n\nLa última gran adaptación realizada al proyecto fue la de ajustarlo para una lectura rápida mediante historias cortas. En los tiempos actuales, donde imperan las plataformas audiovisuales y el consumo de material mediante una pantalla, parece que no hay espacio para un pequeño momento disfrutando del placer de leer tranquilamente un libro. Ese es otro de los objetivos que tiene Disturbing Stories: fomentar el gusto por la lectura (siempre y cuando te gusten la ciencia ficción y el terror, claro).\n\n“Lee cómo, donde y cuando quieras, pero lee” es el claim que se encuentra en la parte inferior de la web oficial del proyecto, porque es necesario que leamos más en general. Si mediante Disturbing Stories se consigue que una sola persona lo logre, el objetivo está cumplido. Además, cada libro supone 15 objetivos cortos, con lecturas muy asequibles… a una por día, en 15 ratos se lee un volumen sin darse cuenta.\n\nEsta vez, el proyecto está planificado y preparado para poder seguir con su estructura actual de lanzamiento, con uno o dos libros al año (Abril / Octubre), con 15 historias en cada uno. Algunas de esas historias se pueden escuchar o ver mediante unos códigos QR, rescatando así el carácter audiovisual que tuvo el proyecto en sus anteriores intentos.\n\nEl lienzo total está compuesto por 300 historias de las que ya hay escritas la gran mayoría a día de hoy, pero cuando se estuvo realizando una criba para saber cuáles de las ideas podían formar parte de este nuevo universo, hubo bastantes que quedaron fuera.\n\nCon esto, y con nuevas ideas que van generando las nuevas historias conforme se van terminando, puede llegar a haber muchas más historias más allá de las 300, pero por ahora nos centraremos en el proyecto actual… y el futuro ya dirá…\n\nHay ideas que puedes estar barajando durante muchos, muchos años, hasta que al final llega un momento en la vida en que parece que “los astros se alinean” y puedes ver claramente cómo debe ser esa idea que hace tanto que piensas.\n\n¡Muchas gracias por el tiempo que has invertido en leer este contenido extra!\n​\nDesde la Zona Perturbadora seguiremos navegando entre la ciencia ficción y el terror para seguir atrapándote en historias escalofriantes y sorprendentes …",
+          "align": "justify"
         },
         {
           "type": "image",
