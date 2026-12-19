@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T00:32:32.796260+00:00",
+  "updated": "2026-12-19T00:45:45.182991+00:00",
   "stories": [
     {
       "id": "074",
@@ -1922,7 +1922,7 @@
         "audio",
         "extra"
       ],
-      "readTime": 4,
+      "readTime": 6,
       "mediaDurations": {
         "audio": 355
       },
@@ -1974,7 +1974,14 @@
           "ca": "Infection",
           "es": "Infection"
         }
-      }
+      },
+      "contentRelations": [
+        {
+          "src": "assets/stories/007/007---infection---gif-1.gif",
+          "sagaId": "distorsion"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/nJbp2zujS2E"
     },
     {
       "id": "029",
