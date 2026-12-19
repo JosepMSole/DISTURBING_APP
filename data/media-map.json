@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T00:43:22.551988+00:00",
+  "updated": "2026-12-19T00:44:42.244187+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9811,9 +9811,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2.jpg?1760267157": {
-      "path": "assets/stories/007/distorsion-2.jpg",
-      "bytes": 28341,
-      "blobSha": "d5816aac835e5582d06c67fe8c7ec175d1d49060",
+      "path": "assets/stories/007/bannersaga_distorsion---int.jpg",
+      "bytes": 702233,
+      "blobSha": "3fab47a4002e26dddbc89fc180c9319344b2f906",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9821,7 +9821,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
       "checkedAt": "2026-12-06T02:09:06.653205+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T00:44:42.243190+00:00",
+      "previousPath": "assets/stories/007/distorsion-2.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-full-saga-v0-temp-1.jpg?1760267151": {
       "path": "assets/stories/007/distorsion-full-saga-v0-temp-1.jpg",
