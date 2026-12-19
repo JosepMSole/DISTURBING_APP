@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T02:25:21.134538+00:00",
+  "updated": "2026-12-19T02:39:48.649476+00:00",
   "stories": [
     {
       "id": "074",
@@ -1761,7 +1761,7 @@
         "audio",
         "extra"
       ],
-      "readTime": 4,
+      "readTime": 6,
       "mediaDurations": {
         "audio": 366
       },
@@ -1814,7 +1814,7 @@
           "es": "Recluso 93 Delta"
         }
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=hMHcaoyp8sY",
+      "publicTeaser": "https://www.youtube.com/embed/hMHcaoyp8sY",
       "mediaAssetTags": [
         {
           "mediaId": "H0WxiH87NIs",
@@ -1840,6 +1840,12 @@
           "mediaId": "hMHcaoyp8sY",
           "kind": "teaser",
           "locale": "es"
+        }
+      ],
+      "contentRelations": [
+        {
+          "src": "assets/stories/003/bannersaga_deltafiles---int.jpg",
+          "sagaId": "the-delta-files"
         }
       ]
     },
