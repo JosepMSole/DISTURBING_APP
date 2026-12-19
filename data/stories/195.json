@@ -210,7 +210,8 @@
         {
           "type": "iframe",
           "src": "https://josepmsole.github.io/Periastro/",
-          "title": "Contenido multimedia"
+          "title": "Contenido multimedia",
+          "ratio": "9:16"
         },
         {
           "type": "p",
