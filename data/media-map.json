@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T02:31:19.930761+00:00",
+  "updated": "2026-12-19T15:25:35.270028+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11196,9 +11196,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/black-zodiak-2_2.jpg": {
-      "path": "assets/stories/276/black-zodiak-2_2.jpg",
-      "bytes": 48587,
-      "blobSha": "173c6d4298d2168bc565739bb2891159ecfa3cda",
+      "path": "assets/stories/276/bannersaga_blackzodiak---int.jpg",
+      "bytes": 884136,
+      "blobSha": "af39ea442e92e153b103fef765da169087182472",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11206,7 +11206,9 @@
       },
       "mirroredAt": "2026-12-06T02:12:53.905341+00:00",
       "checkedAt": "2026-12-06T02:12:53.905341+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T15:25:35.269030+00:00",
+      "previousPath": "assets/stories/276/black-zodiak-2_2.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/book-4-final-saga-dark-limits-prelude-v4.jpg?1769738963": {
       "path": "assets/stories/023/book-4-final-saga-dark-limits-prelude-v4.jpg",
