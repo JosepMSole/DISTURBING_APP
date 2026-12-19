@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T23:47:51.567739+00:00",
+  "updated": "2026-12-19T00:08:27.834925+00:00",
   "note": "JSON maestro de metadatos de Stories · IMPORTER 8.2",
   "stories": {
     "001": {
@@ -715,7 +715,8 @@
         "Terror"
       ],
       "status": "published",
-      "updated": "2026-12-06T23:54:16.060201+00:00"
+      "updated": "2026-12-19T00:08:27.834925+00:00",
+      "draftPending": false
     },
     "099": {
       "id": "099",
