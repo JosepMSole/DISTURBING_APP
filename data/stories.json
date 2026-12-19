@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T00:45:53.210626+00:00",
+  "updated": "2026-12-19T00:45:58.939218+00:00",
   "stories": [
     {
       "id": "074",
@@ -1924,13 +1924,23 @@
       ],
       "readTime": 6,
       "mediaDurations": {
-        "audio": 355
+        "audio": 1065
       },
       "mediaYoutube": {
         "audio": [
           {
             "videoId": "ktWej50QHdQ",
             "url": "https://www.youtube.com/watch?v=ktWej50QHdQ",
+            "durationSeconds": 355
+          },
+          {
+            "videoId": "ukUOlqqsWKU",
+            "url": "https://www.youtube.com/watch?v=ukUOlqqsWKU",
+            "durationSeconds": 355
+          },
+          {
+            "videoId": "QP6K1tL5Dl4",
+            "url": "https://www.youtube.com/watch?v=QP6K1tL5Dl4",
             "durationSeconds": 355
           }
         ]
@@ -1971,8 +1981,7 @@
       "mediaTitleLocales": {
         "audio": {
           "en": "Infection",
-          "ca": "Infection",
-          "es": "Infection"
+          "ca": "Infection"
         }
       },
       "contentRelations": [
