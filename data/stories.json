@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T03:05:31.287865+00:00",
+  "updated": "2026-12-19T11:50:15.443128+00:00",
   "stories": [
     {
       "id": "074",
@@ -2071,9 +2071,13 @@
         {
           "src": "assets/stories/007/007---infection---gif-1.gif",
           "sagaId": "distorsion"
+        },
+        {
+          "src": "assets/stories/007/bannersaga_distorsion---int.jpg",
+          "sagaId": "distorsion"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=nJbp2zujS2E",
+      "publicTeaser": "https://www.youtube.com/embed/nJbp2zujS2E",
       "mediaAssetTags": [
         {
           "mediaId": "ktWej50QHdQ",

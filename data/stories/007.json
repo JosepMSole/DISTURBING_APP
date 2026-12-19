@@ -107,12 +107,12 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Esta story es la adaptación de una webserie realizada entre 2010 - 2013. Accede al siguiente enlace para ampliar la información:"
+          "text": "Esta story es la adaptación de una webserie realizada entre 2010 - 2013 por el autor de Disturbing Stories. Accede al siguiente enlace para ampliar la información:"
         },
         {
           "type": "image_link",
           "src": "assets/stories/007/distorsion-full-saga-v0-temp-1.jpg",
-          "href": "https://www.disturbingstories.com/distorsion-webserie.html",
+          "href": "#/page/distorsion",
           "alt": "Picture",
           "caption": ""
         },
@@ -126,6 +126,7 @@
           "src": "assets/stories/007/bannersaga_distorsion---int.jpg",
           "href": "https://www.disturbingstories.com/distorsion-saga.html",
           "alt": "Picture",
+          "sagaId": "distorsion",
           "caption": ""
         }
       ]
