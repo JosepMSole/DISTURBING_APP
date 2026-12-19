@@ -20,22 +20,21 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Charles McSuzan había recorrido un largo camino desde que comenzó como policía en Londres, allá por 1998. Por aquel entonces, tenía treinta y tres años, el rostro aún joven pero endurecido por las noches en vela, y los ojos cansados por mirar demasiadas escenas que nadie debería presenciar.\n\nNo tardó en destacar, y tras un caso particularmente espinoso, ascendió a detective privado. Pero ese éxito fue efímero: dos años después, en el 2000, un antiguo compañero lo traicionó en un caso que casi le cuesta la vida y la cordura. Aquella traición lo dejó marcado.\nCon el tiempo, se alejó de los casos de campo y aceptó un puesto más discreto: jefe del departamento de documentos de la policía de Londres. Allí encontró cierta paz, aunque no por mucho tiempo.\n\nEn 2005, otro caso complicado volvió a sacudir su mundo, y fue entonces cuando decidió dejarlo todo atrás. Junto a su reciente esposa, Evelin, se mudó a Boston, buscando un nuevo comienzo.\n\nEn Boston, Charles se especializó como documentalista, adentrándose aún más en los archivos, los patrones, la reconstrucción de hechos. Donde otros veían polvo y burocracia, él encontraba secretos esperando a ser descubiertos.\n\nEn 2015, él y Evelin se mudaron a Minneapolis con su hija, Julia, que por aquel entonces tenía diez años. Fue una etapa tranquila, quizás la más estable de su vida… pero la estabilidad nunca fue algo que Charles pudiera retener por mucho tiempo.\n\nEn 2022, la ciudad fue arrasada por una serie de incidentes tan violentos como inexplicables. Miles de muertos, desapariciones, anomalías biológicas… el caos no duró mucho, pero fue devastador. Charles lo perdió todo… todo, excepto a su hija.\nDesde entonces, vivió en un estado de insomnio silencioso. No buscaba justicia, ni venganza… solo comprensión... y cada hilo que tiraba en sus investigaciones personales lo llevaba a una misma palabra: Aura.\n\nAura First Innovations era una de esas mega-corporaciones que parecían estar en todas partes. Tecnología, biotecnología, defensa, inteligencia artificial… Oficialmente no tenían ninguna responsabilidad de los eventos de 2020-22… pero Charles descubrió algo inquietante: tras el desastre, Aura había comenzado a recoger restos, a analizar muestras, a experimentar con lo poco que había quedado de los incidentes...\n\n…y entonces encontró algo más. Una alerta de seguridad interna reciente, enviada a un pequeño grupo de agentes corporativos: “Espécimen muy peligroso en libertad. Ejecutar orden de búsqueda y captura: vivo o muerto”. En ella, se hablaba de un ente biológico que se había escapado de unos laboratorios a las afueras de Minneapolis. El lenguaje era técnico, pero el tono era inequívoco: miedo.\n",
+          "text": "Charles McSuzan había recorrido un largo camino desde que comenzó como policía en Londres, allá por 1998. Por aquel entonces, tenía treinta y tres años, el rostro aún joven pero endurecido por las noches en vela, y los ojos cansados por mirar demasiadas escenas que nadie debería presenciar.\n\nNo tardó en destacar, y tras un caso particularmente espinoso, ascendió a detective privado. Pero ese éxito fue efímero: dos años después, en el 2000, un antiguo compañero lo traicionó en un caso que casi le cuesta la vida y la cordura. Aquella traición lo dejó marcado.\n\nCon el tiempo, se alejó de los casos de campo y aceptó un puesto más discreto: jefe del departamento de documentos de la policía de Londres. Allí encontró cierta paz, aunque no por mucho tiempo.\n\nEn 2005, otro caso complicado volvió a sacudir su mundo, y fue entonces cuando decidió dejarlo todo atrás. Junto a su reciente esposa, Evelin, se mudó a Boston, buscando un nuevo comienzo.\n\nEn Boston, Charles se especializó como documentalista, adentrándose aún más en los archivos, los patrones, la reconstrucción de hechos. Donde otros veían polvo y burocracia, él encontraba secretos esperando a ser descubiertos.\n\nEn 2015, él y Evelin se mudaron a Minneapolis con su hija, Julia, que por aquel entonces tenía diez años. Fue una etapa tranquila, quizás la más estable de su vida… pero la estabilidad nunca fue algo que Charles pudiera retener por mucho tiempo.\n\nEn 2022, la ciudad fue arrasada por una serie de incidentes tan violentos como inexplicables. Miles de muertos, desapariciones, anomalías biológicas… el caos no duró mucho, pero fue devastador. Charles lo perdió todo… todo, excepto a su hija.\n\nDesde entonces, vivió en un estado de insomnio silencioso. No buscaba justicia, ni venganza… solo comprensión... y cada hilo que tiraba en sus investigaciones personales lo llevaba a una misma palabra: Aura.\n\nAura First Innovations era una de esas mega-corporaciones que parecían estar en todas partes. Tecnología, biotecnología, defensa, inteligencia artificial… Oficialmente no tenían ninguna responsabilidad de los eventos de 2020-22… pero Charles descubrió algo inquietante: tras el desastre, Aura había comenzado a recoger restos, a analizar muestras, a experimentar con lo poco que había quedado de los incidentes...\n\n…y entonces encontró algo más. Una alerta de seguridad interna reciente, enviada a un pequeño grupo de agentes corporativos: “Espécimen muy peligroso en libertad. Ejecutar orden de búsqueda y captura: vivo o muerto”. En ella, se hablaba de un ente biológico que se había escapado de unos laboratorios a las afueras de Minneapolis. El lenguaje era técnico, pero el tono era inequívoco: miedo.\n",
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/160/160-brainstorming-frame-1.jpg",
-          "href": "assets/stories/160/160-brainstorming-frame-1_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/160/160-brainstorming-frame-2-gif.gif",
-          "href": "assets/stories/160/160-brainstorming-frame-2-gif_orig.gif",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-1.jpg",
+              "name": "160 - BRAINSTORMING - Frame 1.jpg"
+            },
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-2---gif.gif",
+              "name": "160 - BRAINSTORMING - Frame 2 - GIF.gif"
+            }
+          ]
         },
         {
           "type": "p",
@@ -43,18 +42,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/160/160-brainstorming-frame-3-gif.gif",
-          "href": "assets/stories/160/160-brainstorming-frame-3-gif_orig.gif",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/160/160-brainstorming-frame-4.jpg",
-          "href": "assets/stories/160/160-brainstorming-frame-4_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-3---gif.gif",
+              "name": "160 - BRAINSTORMING - Frame 3 - GIF.gif"
+            },
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-4.jpg",
+              "name": "160 - BRAINSTORMING - Frame 4.jpg"
+            }
+          ]
         },
         {
           "type": "p",
@@ -62,11 +60,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/160/160-brainstorming-frame-4.jpg",
-          "href": "assets/stories/160/160-brainstorming-frame-4_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-5.jpg",
+              "name": "160 - BRAINSTORMING - Frame 5.jpg"
+            },
+            {
+              "src": "assets/stories/160/fila-160---brainstorming---frame-6.jpg",
+              "name": "160 - BRAINSTORMING - Frame 6.jpg"
+            }
+          ]
         },
         {
           "type": "p",
