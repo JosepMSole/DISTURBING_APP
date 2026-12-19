@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T00:25:18.168628+00:00",
+  "updated": "2026-12-19T00:43:22.551988+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11058,9 +11058,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/007-infection-gif-1.gif?1760269704": {
-      "path": "assets/stories/007/007-infection-gif-1.gif",
-      "bytes": 4411201,
-      "blobSha": "7b14fee070248202a236c1e237372d74723a4acc",
+      "path": "assets/stories/007/007---infection---gif-1.gif",
+      "bytes": 2785793,
+      "blobSha": "9ad12c1a9efe3d1b6818490ab5a5c29066801648",
       "contentType": "image/gif",
       "owner": {
         "kind": "story",
@@ -11068,7 +11068,9 @@
       },
       "mirroredAt": "2026-12-06T02:12:12.872909+00:00",
       "checkedAt": "2026-12-06T02:12:12.872909+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-19T00:43:22.547998+00:00",
+      "previousPath": "assets/stories/007/007-infection-gif-1.gif"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/029-se-busca-ni-era-gif-1.gif?1760237088": {
       "path": "assets/stories/029/029-se-busca-ni-era-gif-1.gif",
