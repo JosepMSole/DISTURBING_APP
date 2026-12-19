@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T00:16:54.309315+00:00",
+  "updated": "2026-12-19T00:25:59.089890+00:00",
   "stories": [
     {
       "id": "074",
@@ -1546,8 +1546,14 @@
         "TEASER"
       ],
       "features": [],
-      "readTime": 10,
-      "publicTeaser": "https://www.youtube.com/embed/Ud_1m2orBuo"
+      "readTime": 13,
+      "publicTeaser": "https://www.youtube.com/embed/Ud_1m2orBuo",
+      "contentRelations": [
+        {
+          "src": "assets/stories/046/bannersaga_darklimitsprelude---int.jpg",
+          "sagaId": "dark-limits-prelude"
+        }
+      ]
     },
     {
       "id": "032",
