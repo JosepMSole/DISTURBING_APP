@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T01:07:48.325432+00:00",
+  "updated": "2026-12-19T01:32:29.543500+00:00",
   "stories": [
     {
       "id": "074",
@@ -1483,7 +1483,7 @@
       "published": "2025-12-14",
       "access": "exclusive",
       "cover": "assets/stories/168/poster.jpg",
-      "featuredImage": "assets/stories/168/168-jason-gideon-gif-1_orig.gif",
+      "featuredImage": "assets/stories/168/168---jason-gideon---gif-1.gif",
       "data": "./data/stories/168.json",
       "source": "https://www.disturbingstories.com/168.html",
       "protected": true,
@@ -1502,8 +1502,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 18,
-      "publicTeaser": "https://www.youtube.com/embed/IyNngqNx_EI"
+      "readTime": 25,
+      "publicTeaser": "https://www.youtube.com/embed/IyNngqNx_EI",
+      "contentRelations": [
+        {
+          "src": "assets/stories/168/bannersaga_gideon---int.jpg",
+          "sagaId": "el-legado-de-gideon"
+        }
+      ]
     },
     {
       "id": "156",
