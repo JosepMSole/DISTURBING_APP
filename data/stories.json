@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T18:24:30.934488+00:00",
+  "updated": "2026-12-19T18:24:39.012926+00:00",
   "stories": [
     {
       "id": "074",
@@ -1350,7 +1350,7 @@
           "gameId": "dark-limits-puzzles"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/7VWz4OvLXI0",
+      "publicTeaser": "https://www.youtube.com/watch?v=7VWz4OvLXI0",
       "mediaAssetTags": [
         {
           "mediaId": "7VWz4OvLXI0",
