@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "extra-03",
   "title": "AB INITIO: The Disturbing Origin",
-  "updated": "2026-12-19T12:47:13.566274+00:00",
+  "updated": "2026-12-19T14:12:43.519838+00:00",
   "cover": "assets/extras/extra-03/extra_03---333-ab-initio---the-disturbing-origin---v9.jpg",
   "tabs": {
     "read": {
@@ -73,7 +73,8 @@
           "text": "En esa época, formaron un pequeño grupo de jóvenes aficionados al cine con unos amigos del pueblo (L’Ametlla de Mar, provincia de Tarragona) y se llamaron The Legacy Team, en honor a su primer corto titulado “Scream Legacy”. De las 10 producciones amateur que llevaron a cabo, con cortos, mediometrajes, un largo y una pequeña serie, hay una historia que a día de hoy sigue fascinando al autor: 93 Delta, que se ha incluido en Disturbing Stories, ampliando y cerrando esa trama.\n\nEntre 2004 y 2007 fue cuando tuvieron ese grupo amateur del cual guardan grandes recuerdos en video en una época en que todavía no existían los smartphones, y la idea de realizar esa serie de terror seguía instalada en la cabeza del autor, pero los años siguieron pasando, y no fue hasta 2009 cuando se hizo el primer intento audiovisual de plasmar el proyecto con la propuesta “Cròniques Negres”, que se intentó que formara parte de la nueva televisión local, pero que no tuvo ningún apoyo. Se realizó un opening y se planificaron los primeros capítulos, pero quedó en nada."
         },
         {
-          "type": "iframe"
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/MmWfV-20djg"
         },
         {
           "type": "p",
@@ -93,7 +94,8 @@
           "text": "En esa época pudieron contar con compañeras y compañeros de la misma ciudad, y de Reus también, y realizaron 11 producciones que ya dejaban la palabra amateur para encararse a una dirección más profesional, aunque quedaba mucho por aprender.\n\nFue entonces cuando el autor vio el momento oportuno para intentar realizar de nuevo ese ansiado proyecto. Rescató la idea de 2009 y planearon un cortometraje-piloto que luego rodaron en una pequeña masía de las afueras de Reus en 2010-11. Desgraciadamente, el resultado final no fue el esperado y el primer montaje arrojó unas cuantas dudas sobre su consistencia en pantalla, porque la historia se sentía demasiado confusa. Hay que aprender de los errores, y ese fue uno de ellos. Pero no pasa nada, porque con los años el autor entendió que ese tampoco tenía que ser el momento para llevarlo a cabo, ni tampoco de esa manera (aunque hubiera sido genial hacerlo con el equipo que eran entonces)."
         },
         {
-          "type": "iframe"
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/SkomAGoVl2s"
         },
         {
           "type": "p",
@@ -115,6 +117,12 @@
         {
           "type": "p",
           "text": "A día de hoy, todavía está por terminar esa historia, pero Disturbing Stories es el contenedor ideal en el que ese antiguo proyecto ha encontrado la manera de seguir vivo. Próximamente la historia de Distorsion terminará de ser contada como es debido en futuros libros de la colección.\n\n​Esa crisis fue tremenda, y el autor vio como poco a poco fue perdiendo compañeras y compañeros de profesión, gente súper-válida que no encontraba ninguna oportunidad y tenía que cambiar de sector laboral. No era momento de aventurarse con cortometrajes viendo esa tónica dominante, así que el autor empezó a colaborar en producciones de otras personas, aportando motion graphics y procesos de postproducción. "
+        },
+        {
+          "type": "image_link",
+          "caption": "ACCEDE A LA WEBSERIE",
+          "href": "#/page/distorsion-webserie",
+          "alt": ""
         }
       ]
     },
@@ -127,17 +135,47 @@
         },
         {
           "type": "p",
-          "text": "En esa década hizo el salto a Madrid, primero especializándose en estudios superiores de postproducción, motion graphics y VFX, y luego encontrando algunos trabajos allí. En esa época hubo muchos desplazamientos, horas muertas en andenes, trayectos eternos de metro y demás… pero solía encontrar momentos para plasmar esas ideas que nunca había dejado de tener, acerca de fabricar una serie de terror.\nCabe comentar que hubo un nuevo intento de reavivar la idea de realizar el proyecto, y fue mediante su trabajo final de máster, en el que realizó una cabecera para una hipotética nueva serie llamada “The Distorsion Experiments”, donde se pretendía que en cada capítulo se viera una historia distinta sobre unos experimentos extraños, pero finalmente no llegó a cuajar."
+          "text": "En esa década hizo el salto a Madrid, primero especializándose en estudios superiores de postproducción, motion graphics y VFX, y luego encontrando algunos trabajos allí. En esa época hubo muchos desplazamientos, horas muertas en andenes, trayectos eternos de metro y demás… pero solía encontrar momentos para plasmar esas ideas que nunca había dejado de tener, acerca de fabricar una serie de terror.\n\nCabe comentar que hubo un nuevo intento de reavivar la idea de realizar el proyecto, y fue mediante su trabajo final de máster, en el que realizó una cabecera para una hipotética nueva serie llamada “The Distorsion Experiments”, donde se pretendía que en cada capítulo se viera una historia distinta sobre unos experimentos extraños, pero finalmente no llegó a cuajar.",
+          "align": "justify"
         },
         {
-          "type": "iframe"
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/FKL8XpB2JuY"
+        },
+        {
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/extras/extra-03/fila-pag104__54.jpg",
+              "name": "pag104__54.jpg"
+            },
+            {
+              "src": "assets/extras/extra-03/fila-pag105__54.jpg",
+              "name": "pag105__54.jpg"
+            }
+          ]
         },
         {
           "type": "p",
-          "text": "Tuvo la oportunidad de trabajar desde publicidad a nivel nacional, a televisión en un programa de Antena3, y luego en películas y series de cine y plataformas. Fue en esa última etapa de Madrid cuando empezó a dar forma a una historia que había empezado como un tráiler falso para un concurso nacional (en el que quedaron finalistas), pero que explicaba una idea que daba para mucho más. Así fue como empezó la historia de Dark Limits, una de las sagas más largas de las que conformarán Disturbing Stories. Una historia que, durante el parón que supuso la Pandemia de 2020, le dio un inesperado tiempo para poder ordenar y expandir.\n\n​Ese parón también coincidió con un momento de cambio en la vida del autor, y decidió volver a su pueblo, en gran parte debido a lo complicado que se estaba poniendo el tema de los alquileres en cualquier ciudad. "
+          "text": "Tuvo la oportunidad de trabajar desde publicidad a nivel nacional, a televisión en un programa de Antena3, y luego en películas y series de cine y plataformas. \n\nFue en esa última etapa de Madrid cuando empezó a dar forma a una historia que había empezado como un tráiler falso para un concurso nacional (en el que quedaron finalistas), pero que explicaba una idea que daba para mucho más. Así fue como empezó la historia de Dark Limits, una de las sagas más largas de las que conformarán Disturbing Stories. Una historia que, durante el parón que supuso la Pandemia de 2020, le dio un inesperado tiempo para poder ordenar y expandir.\n\n​Ese parón también coincidió con un momento de cambio en la vida del autor, y decidió volver a su pueblo, en gran parte debido a lo complicado que se estaba poniendo el tema de los alquileres en cualquier ciudad. ",
+          "align": "justify"
         },
         {
-          "type": "iframe"
+          "type": "iframe",
+          "src": "https://www.youtube.com/embed/DAwJC_jPzPY"
+        },
+        {
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/extras/extra-03/fila-darklimits---trailer1---poster2_finalista.jpg",
+              "name": "DARKLIMITS - TRAILER1 - POSTER2_FINALISTA.jpg"
+            },
+            {
+              "src": "assets/extras/extra-03/fila-01b.png",
+              "name": "01B.png"
+            }
+          ]
         }
       ]
     },
