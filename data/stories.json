@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T21:54:56.797346+00:00",
+  "updated": "2026-12-20T22:02:19.617652+00:00",
   "stories": [
     {
       "id": "074",
@@ -849,7 +849,14 @@
         "TEASER"
       ],
       "features": [],
-      "readTime": 7
+      "readTime": 9,
+      "contentRelations": [
+        {
+          "src": "assets/stories/180/bannersaga_dolor---int.jpg",
+          "sagaId": "dominus-doloris"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/hpDcRsXlK3c"
     },
     {
       "id": "119",
