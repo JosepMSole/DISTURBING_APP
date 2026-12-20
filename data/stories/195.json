@@ -208,6 +208,10 @@
       "label": "PRÓLOGO",
       "blocks": [
         {
+          "type": "html_embed",
+          "src": "assets/interactive/estacion-periastro-prologo/index.html"
+        },
+        {
           "type": "gallery",
           "images": [
             {
