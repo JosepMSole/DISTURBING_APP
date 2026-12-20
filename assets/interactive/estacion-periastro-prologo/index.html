@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Estación Periastro · Prólogo de Hotel Estelar (195)</title>
+  <link rel="icon" href="assets/iconoperiastro.ico" type="image/x-icon" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --purple:#3a1b6d;
+      --purple2:#5a2aa7;
+      --text:#ffffff;
+      --stroke:rgba(255,255,255,.12);
+      --shadow: 0 18px 55px rgba(0,0,0,.45);
+      --glow: 0 0 22px rgba(120,80,255,.35);
+      --radius: 22px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; margin:0; background:#000; color:var(--text); }
+    body{ font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+    .bg{ position:fixed; inset:0; z-index:0; overflow:hidden; background:#000; }
+    .bg video{ width:100%; height:100%; object-fit:cover; }
+
+    .app{ min-height:100%; display:grid; place-items:center; padding: clamp(16px, 3vw, 42px); position:relative; z-index:1; }
+
+    .card{
+      border-radius: var(--radius);
+      background: rgba(12,12,28,.22);
+      border: 1px solid var(--stroke);
+      box-shadow: var(--shadow), var(--glow);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      overflow:hidden;
+      position:relative;
+    }
+
+    /* MENU */
+    #menuCard{ width: min(560px, 94vw); aspect-ratio: 1 / 1; display:grid; place-items:center; }
+    .menu{
+      width:100%;
+      height:100%;
+      padding: clamp(16px, 3.6vw, 36px);
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      gap:18px;
+      text-align:center;
+    }
+    .menu > *{ margin-left:auto; margin-right:auto; }
+
+    .logo{
+      width: min(520px, 86%);
+      max-width: 100%;
+      height:auto;
+      display:block;
+    }
+
+    .btn{
+      border:0; cursor:pointer;
+      font-family: Orbitron, system-ui, sans-serif;
+      font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+      padding: 14px 22px; border-radius: 999px;
+      transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+      user-select:none; font-size:14px;
+      display:inline-flex; align-items:center; justify-content:center;
+      border: 1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.08);
+      color:#fff;
+      box-shadow: 0 10px 28px rgba(0,0,0,.35);
+    }
+    .btnPrimary{ background: linear-gradient(180deg, var(--purple2), var(--purple)); }
+    .btnLeerBig{
+      padding: 28px 46px; font-size: 18px;
+      box-shadow: 0 0 26px rgba(120,80,255,.55);
+      position: relative; overflow:hidden;
+    }
+    .btnLeerBig::after{
+      content:"";
+      position:absolute; inset:-30%;
+      background: radial-gradient(circle at 30% 40%, rgba(255,255,255,.18), transparent 40%),
+                  radial-gradient(circle at 70% 60%, rgba(120,80,255,.35), transparent 45%);
+      opacity:.55; filter: blur(8px);
+      animation: pulseGlow 2.2s ease-in-out infinite;
+      pointer-events:none;
+    }
+    @keyframes pulseGlow{ 0%,100%{ transform: translateX(-8px); opacity:.45;} 50%{ transform: translateX(8px); opacity:.75;} }
+    .btn:hover{ transform: translateY(-2px); filter: brightness(1.05); }
+
+    /* VIEWER */
+    #viewerCard{ width:min(920px, 94vw); }
+    .viewerWrap{ padding: 24px; display:grid; gap:12px; }
+    .viewer{ display:grid; grid-template-columns: 64px 1fr 64px; align-items:center; gap:16px; }
+    .navBtn{
+      width:56px; height:56px; border-radius:16px;
+      border:1px solid rgba(255,255,255,.2);
+      background: rgba(255,255,255,.08);
+      color:#fff; cursor:pointer;
+      transition: transform .18s ease, filter .18s ease;
+      font-size: 18px;
+    }
+    .navBtn:hover{ transform: translateY(-2px); filter: brightness(1.08); }
+    .navBtn.hidden{ opacity:0; pointer-events:none; }
+
+    .imgStage{
+      position:relative;
+      padding:12px;
+      border-radius:20px;
+      border:1px solid rgba(255,255,255,.12);
+      display:grid;
+      place-items:center;
+      overflow:hidden;
+      cursor: crosshair;
+    }
+
+    /* Fade-in 1s */
+    .imgStage, #storyImage{ -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; }
+    .touchHint{ display:none; text-align:center; font-family: Orbitron, system-ui, sans-serif; font-size:11px; letter-spacing:.12em; color:rgba(220,255,245,.78); margin:2px 0 8px; text-transform:uppercase; }
+    @media (pointer:coarse){
+      .touchHint{ display:block; }
+      .imgStage{ cursor:default; touch-action: pan-y; }
+      .magnifier{ width:200px; height:200px; }
+      .magnifier .magTip{ display:block; }
+    }
+    .magnifier .magTip{ display:none; }
+    #storyImage{
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius:14px;
+      display:block;
+      position:relative;
+      z-index:1;
+      -webkit-user-drag: none;
+      user-select:none;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    #storyImage.shown{ opacity: 1; }
+
+    /* Lighting flash */
+    .flash{
+      position:absolute; inset:0; pointer-events:none; opacity:0; z-index:2;
+      background: radial-gradient(circle at 50% 40%, rgba(255,255,255,.22), transparent 55%),
+                  linear-gradient(90deg, rgba(120,80,255,.10), transparent 40%, rgba(80,255,220,.08));
+      mix-blend-mode: screen;
+      filter: blur(2px);
+    }
+    .flash.on{ animation: flash 320ms ease-out; }
+    @keyframes flash{ 0%{ opacity:0; transform: scale(1.02);} 35%{ opacity:1; transform: scale(1.0);} 100%{ opacity:0; transform: scale(1.02);} }
+
+    .bonusOverlay{
+      position:absolute; top:12px; left:50%; transform:translateX(-50%);
+      background: rgba(0,0,0,.45);
+      border:1px solid rgba(255,255,255,.2);
+      border-radius:14px;
+      padding:12px 16px;
+      display:flex; flex-direction:column; align-items:center; gap:10px;
+      opacity:0; pointer-events:none; z-index:3;
+      width: fit-content; max-width: calc(100% - 24px);
+      text-align:center;
+    }
+    .bonusOverlay.active{ opacity:1; pointer-events:auto; }
+
+    /* Magnifier: scaled real image, no distortion */
+    .magnifier{
+      position:fixed;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.22);
+      box-shadow: 0 22px 60px rgba(0,0,0,.55), 0 0 26px rgba(120,80,255,.22);
+      background: rgba(0,0,0,.10);
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(.98);
+      transition: opacity .12s ease, transform .12s ease;
+      pointer-events:none;
+      z-index: 4;
+      overflow:hidden;
+    }
+    .magnifier.on{ opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    .magnifier::after{
+      content:"";
+      position:absolute; inset:-2px;
+      border-radius:999px;
+      pointer-events:none;
+      background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.06), transparent 55%);
+      z-index:2;
+    }
+    .magImg{
+      position:absolute; left:0; top:0;
+      transform-origin: top left;
+      will-change: transform;
+      z-index:1;
+      user-select:none;
+      -webkit-user-drag:none;
+      pointer-events:none;
+    }
+
+    .footerBar{
+      display:flex; justify-content:center; gap:14px;
+      font-family: Orbitron, system-ui, sans-serif;
+      font-size:13px; align-items:center;
+      flex-wrap: wrap;
+    }
+    .counter{
+      font-size: 18px; line-height: 1; letter-spacing: .06em;
+      display:flex; align-items:center; height: 44px;
+    }
+
+    .volWrap{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .volBtn{
+      height:44px;
+      padding: 0 14px;
+    }
+    .volSlider{
+      width: 140px;
+      height: 44px;
+      display:flex;
+      align-items:center;
+    }
+    input[type="range"]{
+      width: 140px;
+      accent-color: #7c4dff;
+    }
+
+    .pageFooter{ margin-top: 10px; text-align:center; font-size: 12px; color: rgba(255,255,255,.78); letter-spacing: .02em; }
+    .hidden{ display:none !important; }
+
+    @media (max-width: 680px){
+      .magnifier{ width: 240px; height:240px; }
+      .volSlider{ width: 120px; }
+      input[type="range"]{ width: 120px; }
+    }
+    @media (max-width: 520px){
+      .viewer{ grid-template-columns: 52px 1fr 52px; }
+      .navBtn{ width:48px; height:48px; }
+      .logo{ width:min(520px, 90%); }
+    }
+
+    /* Disturbing Stories App · móvil: la imagen ocupa todo el ancho y las flechas pasan debajo */
+    @media (max-width: 620px){
+      .app{ padding: 10px; }
+      #viewerCard{ width: 100%; }
+      .viewerWrap{ padding: 12px 10px 16px; gap:10px; }
+      .viewer{ grid-template-columns: 1fr 1fr; grid-template-areas: "stage stage" "prev next"; gap: 10px 18px; }
+      #stage{ grid-area: stage; padding: 6px; border-radius: 16px; }
+      #prevBtn{ grid-area: prev; justify-self: end; }
+      #nextBtn{ grid-area: next; justify-self: start; }
+      #storyImage{ max-height: 74vh; max-height: 74svh; border-radius: 10px; }
+    }
+
+    /* Start overlay */
+    .startOverlay{
+      position:fixed; inset:0; z-index: 10001;
+      display:grid; place-items:center;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .startCard{
+      width: min(520px, 92vw);
+      aspect-ratio: 1 / 1;
+      border-radius: 26px;
+      background: rgba(12,12,28,.38);
+      border: 1px solid rgba(255,255,255,.14);
+      box-shadow: 0 26px 70px rgba(0,0,0,.6), 0 0 26px rgba(120,80,255,.25);
+      padding: 24px;
+      display:flex; flex-direction:column; justify-content:center; align-items:center; gap: 18px;
+      text-align:center;
+    }
+    .startIcon{
+      width: min(420px, 70vw);
+      height:auto;
+      display:block;
+      filter: drop-shadow(0 18px 34px rgba(0,0,0,.55));
+    }
+
+    /* Camlines overlay (CONTROL 18) */
+    .camlines{
+      position:fixed; inset:0;
+      z-index: 10000;
+      pointer-events:none;
+      mix-blend-mode: screen;
+      opacity:.55;
+    }
+    .camlines::before{
+      content:"";
+      position:absolute; inset:-120px;
+      background:
+        repeating-linear-gradient(180deg,
+          rgba(255,255,255,.10) 0 1px,
+          rgba(255,255,255,.02) 1px 12px,
+          transparent 12px 24px
+        ),
+        repeating-linear-gradient(90deg,
+          rgba(255,255,255,.03) 0 .5px,
+          transparent .5px 44px
+        ),
+        radial-gradient(900px 520px at 50% 35%, rgba(120,255,210,.08), transparent 60%),
+        radial-gradient(900px 520px at 75% 80%, rgba(120,80,255,.10), transparent 62%);
+      filter: contrast(1.12);
+      animation:
+        camScan 2.2s linear infinite,
+        camFlicker 520ms steps(9,end) infinite,
+        camJitter 160ms steps(2,end) infinite;
+    }
+    .camlines::after{
+      content:"";
+      position:absolute; inset:0;
+      background:
+        radial-gradient(700px 260px at 15% 15%, rgba(255,255,255,.04), transparent 55%),
+        radial-gradient(700px 260px at 85% 85%, rgba(255,255,255,.03), transparent 55%),
+        linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.16));
+      opacity:.85;
+    }
+    @keyframes camScan{ from{ transform: translateY(-40px);} to{ transform: translateY(40px);} }
+    @keyframes camFlicker{
+      0%{ opacity:.40; }
+      10%{ opacity:.68; }
+      22%{ opacity:.36; }
+      38%{ opacity:.80; }
+      55%{ opacity:.42; }
+      71%{ opacity:.76; }
+      88%{ opacity:.44; }
+      100%{ opacity:.60; }
+    }
+    @keyframes camJitter{
+      0%{ transform: translate3d(-2px, 1px, 0) rotate(-.15deg); }
+      50%{ transform: translate3d(2px, -1px, 0) rotate(.12deg); }
+      100%{ transform: translate3d(-1px, 2px, 0) rotate(-.10deg); }
+    }
+
+    .camHud{
+      position:fixed; top: 14px; right: 14px;
+      z-index: 10002;
+      pointer-events:none;
+      font-family: Orbitron, Inter, system-ui, sans-serif;
+      letter-spacing:.10em; text-transform: uppercase; font-size: 11px;
+      color: rgba(220,255,245,.85);
+      background: rgba(0,0,0,.25);
+      border: 1px solid rgba(220,255,245,.22);
+      border-radius: 14px;
+      padding: 10px 12px;
+      box-shadow: 0 16px 40px rgba(0,0,0,.35);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .camHud .dot{
+      display:inline-block; width:8px; height:8px; border-radius:999px;
+      background: rgba(255,80,110,.9);
+      margin-right:8px;
+      box-shadow: 0 0 12px rgba(255,80,110,.6);
+      animation: blink 1.2s steps(2, end) infinite;
+      vertical-align: middle;
+    }
+    @keyframes blink{ 50%{ opacity:.15; } }
+  </style>
+</head>
+<body>
+
+<div class="bg">
+  <video id="bgMenu" muted loop playsinline preload="auto">
+    <source src="assets/BGmenuperiastro.webm" type="video/webm">
+  </video>
+  <video id="bgStory" muted loop playsinline preload="auto" style="display:none">
+    <source src="assets/BGperiastro.webm" type="video/webm">
+  </video>
+</div>
+
+<audio id="bgAudio" src="assets/audioperiastro.mp3" preload="auto" loop></audio>
+
+<div class="camlines"></div>
+<div class="camHud"><span class="dot"></span>REC • CAM195</div>
+
+<div id="startOverlay" class="startOverlay">
+  <div class="startCard">
+    <img class="startIcon" src="assets/iconoperiastro.ico" alt="Icono Periastro">
+    <button id="btnIniciar" class="btn btnPrimary btnLeerBig" type="button">INICIAR</button>
+  </div>
+</div>
+
+<main class="app">
+  <section id="menuCard" class="card">
+    <div class="menu">
+      <img class="logo" src="assets/logoperiastro.webp" alt="Periastro">
+      <button id="btnLeer" class="btn btnPrimary btnLeerBig" type="button">LEER</button>
+    </div>
+  </section>
+
+  <section id="viewerCard" class="card hidden" aria-live="polite">
+    <div class="viewerWrap">
+      <div class="viewer">
+        <button id="prevBtn" class="navBtn" type="button" aria-label="Anterior">◀</button>
+
+        <div id="stage" class="imgStage">
+          <div id="flash" class="flash"></div>
+
+
+          <img id="storyImage" alt="Historia">
+
+          <div id="magnifier" class="magnifier" aria-hidden="true">
+            <img id="magImg" class="magImg" alt="" draggable="false">
+          </div>
+        </div>
+
+        <button id="nextBtn" class="navBtn" type="button" aria-label="Siguiente">▶</button>
+      </div>
+
+      <div class="touchHint">Mantén el dedo sobre la imagen para ampliarla · desliza para pasar página</div>
+      <!-- ORDER: VOLUME + NUMBER + MENU -->
+      <div class="footerBar">
+        <div class="volWrap">
+          <button id="volBtn" class="btn volBtn" type="button">🔊</button>
+          <div class="volSlider">
+            <input id="volRange" type="range" min="0" max="100" value="80" aria-label="Volumen">
+          </div>
+        </div>
+
+        <div id="counter" class="counter">1 / 10</div>
+
+        <button id="btnVolverMenu" class="btn" type="button">MENÚ</button>
+      </div>
+
+      <div class="pageFooter">© Disturbing Stories 2026 / Vianda Visual</div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const images=[...Array(10)].map((_,i)=>`assets/EPA-${String(i+1).padStart(2,"0")}.webp`);
+  const bonusImage="assets/195_Square.webp";
+
+  const menu=document.getElementById("menuCard");
+  const viewer=document.getElementById("viewerCard");
+  const stage=document.getElementById("stage");
+  const img=document.getElementById("storyImage");
+  const magnifier=document.getElementById("magnifier");
+  const magImg=document.getElementById("magImg");
+  const counter=document.getElementById("counter");
+  const flash=document.getElementById("flash");
+
+  const bgMenu=document.getElementById("bgMenu");
+  const bgStory=document.getElementById("bgStory");
+  const audio=document.getElementById("bgAudio");
+  const startOverlay=document.getElementById("startOverlay");
+
+  const btnIniciar=document.getElementById("btnIniciar");
+  const btnLeer=document.getElementById("btnLeer");
+  const btnVolverMenu=document.getElementById("btnVolverMenu");
+  const prevBtn=document.getElementById("prevBtn");
+  const nextBtn=document.getElementById("nextBtn");
+  const volBtn=document.getElementById("volBtn");
+  const volRange=document.getElementById("volRange");
+
+  let idx=1;
+  const ZOOM = 3; // 300%
+  let magnifierEnabled = true;
+
+  function primeMedia(){
+    bgMenu.play().catch(()=>{});
+    audio.volume = 0.8;
+    audio.muted = false;
+    audio.play().then(()=>{ audio.pause(); audio.currentTime=0; }).catch(()=>{});
+  }
+  function playAudio(){ audio.currentTime = 0; audio.play().catch(()=>{}); }
+  function stopAudio(){ audio.pause(); audio.currentTime = 0; }
+
+  function updateVolUI(){
+    const v = Math.round(audio.volume * 100);
+    volRange.value = String(v);
+    const isMuted = audio.muted || v === 0;
+    volBtn.textContent = isMuted ? "🔇" : (v < 35 ? "🔈" : "🔊");
+  }
+
+  volBtn.addEventListener("click", () => {
+    audio.muted = !audio.muted;
+    updateVolUI();
+  });
+
+  volRange.addEventListener("input", () => {
+    const v = Number(volRange.value) / 100;
+    audio.volume = v;
+    audio.muted = (v === 0);
+    updateVolUI();
+  });
+
+  function flashLight(){
+    flash.classList.remove("on");
+    void flash.offsetWidth;
+    flash.classList.add("on");
+    setTimeout(()=>flash.classList.remove("on"), 360);
+  }
+
+  // Fade-in: show when loaded
+  img.addEventListener("load", () => {
+    img.classList.add("shown");
+    syncMagSource();
+  });
+
+  /* === Magnifier (disabled on bonus) === */
+  function syncMagSource(){
+    const src = img.currentSrc || img.src;
+    if (!src) return;
+    magImg.src = src;
+  }
+  function showMagnifier(){ magnifier.classList.add("on"); }
+  function hideMagnifier(){ magnifier.classList.remove("on"); }
+
+  /* v8.35 (Disturbing Stories App): con ratón la lupa sigue al cursor; con el dedo se activa
+     manteniendo pulsado y aparece POR ENCIMA del dedo (o debajo si no cabe) para que no la tape.
+     Deslizar en horizontal pasa página y en vertical hace scroll con normalidad. */
+  function moveMagnifier(clientX, clientY, touch){
+    if (!magnifierEnabled) { hideMagnifier(); return; }
+
+    const r = img.getBoundingClientRect();
+    const px = Math.min(Math.max(clientX, r.left), r.right);
+    const py = Math.min(Math.max(clientY, r.top), r.bottom);
+    if (!touch && (clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom)){
+      hideMagnifier();
+      return;
+    }
+    showMagnifier();
+
+    const lensW = magnifier.offsetWidth;
+    const lensH = magnifier.offsetHeight;
+    let cx = px, cy = py;
+    if (touch){
+      const gap = 34;
+      cy = py - gap - lensH/2;
+      if (cy - lensH/2 < 6) cy = py + gap + lensH/2;          // no cabe arriba: debajo del dedo
+      cx = Math.min(Math.max(px, lensW/2 + 6), innerWidth - lensW/2 - 6);
+    }
+    magnifier.style.left = cx + "px";
+    magnifier.style.top  = cy + "px";
+
+    const x = px - r.left;
+    const y = py - r.top;
+    const zoom = touch ? 2.6 : ZOOM;
+
+    magImg.style.width = r.width + "px";
+    magImg.style.height = r.height + "px";
+
+    const tx = (lensW/2) - (x * zoom);
+    const ty = (lensH/2) - (y * zoom);
+    magImg.style.transform = `translate(${tx}px, ${ty}px) scale(${zoom})`;
+  }
+
+  (function bindMagnifier(){
+    document.body.appendChild(magnifier);
+    stage.addEventListener("mousemove", (e) => { if (e.pointerType === "touch" || touchActive) return; moveMagnifier(e.clientX, e.clientY, false); });
+    stage.addEventListener("mouseenter", () => { if (magnifierEnabled) syncMagSource(); });
+    stage.addEventListener("mouseleave", () => { if (!touchActive) hideMagnifier(); });
+
+    let touchActive = false, holdTimer = 0, lensOn = false, sx = 0, sy = 0, lx = 0, ly = 0, moved = false;
+    const HOLD_MS = 220, MOVE_TOL = 10;
+    stage.addEventListener("contextmenu", (e) => e.preventDefault());
+    stage.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) { clearTimeout(holdTimer); lensOn = false; hideMagnifier(); return; }
+      touchActive = true; moved = false; lensOn = false;
+      const t = e.touches[0]; sx = lx = t.clientX; sy = ly = t.clientY;
+      clearTimeout(holdTimer);
+      if (!magnifierEnabled) return;
+      holdTimer = setTimeout(() => {
+        if (moved) return;
+        lensOn = true; syncMagSource();
+        moveMagnifier(lx, ly, true);
+        if (navigator.vibrate) try{ navigator.vibrate(8); }catch(_){}
+      }, HOLD_MS);
+    }, {passive:true});
+    stage.addEventListener("touchmove", (e) => {
+      const t = e.touches[0]; lx = t.clientX; ly = t.clientY;
+      if (lensOn){ e.preventDefault(); moveMagnifier(lx, ly, true); return; }
+      if (Math.hypot(lx - sx, ly - sy) > MOVE_TOL){ moved = true; clearTimeout(holdTimer); }
+    }, {passive:false});
+    const end = () => {
+      clearTimeout(holdTimer);
+      const dx = lx - sx, dy = ly - sy;
+      if (!lensOn && moved && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4){
+        if (dx < 0) nextBtn.click(); else prevBtn.click();
+      }
+      lensOn = false; hideMagnifier();
+      setTimeout(() => { touchActive = false; }, 400);
+    };
+    stage.addEventListener("touchend", end);
+    stage.addEventListener("touchcancel", end);
+  })();
+
+  btnIniciar.onclick=()=>{
+    startOverlay.style.transition="opacity .25s ease";
+    startOverlay.style.opacity="0";
+    setTimeout(()=>startOverlay.remove(), 260);
+    primeMedia();
+    updateVolUI();
+  };
+
+  btnLeer.onclick=()=>{
+    menu.classList.add("hidden");
+    viewer.classList.remove("hidden");
+
+    bgMenu.pause();
+    bgMenu.style.display="none";
+    bgStory.style.display="block";
+    bgStory.play().catch(()=>{});
+
+    playAudio();
+
+    idx=1;
+    render(true);
+  };
+
+  btnVolverMenu.onclick=()=>{
+    viewer.classList.add("hidden");
+    menu.classList.remove("hidden");
+
+    bgStory.pause();
+    bgStory.style.display="none";
+    bgMenu.style.display="block";
+    bgMenu.play().catch(()=>{});
+
+    stopAudio();
+    hideMagnifier();
+  };
+
+  prevBtn.onclick=()=> idx>1 && change(idx-1);
+  nextBtn.onclick=()=> idx<11 && change(idx===10?11:idx+1);
+
+  function change(n){ idx=n; render(true); }
+
+  function render(doFlash){
+    // reset fade
+    img.classList.remove("shown");
+
+    // disable magnifier on bonus
+    magnifierEnabled = (idx <= 10);
+    if (!magnifierEnabled) hideMagnifier();
+
+    if(idx<=10){
+      img.src=images[idx-1];
+      nextBtn.classList.remove("hidden");
+      counter.textContent=`${idx} / 10`;
+    }else{
+      img.src=bonusImage;
+      nextBtn.classList.add("hidden");
+      counter.textContent="BONUS";
+    }
+    if(doFlash) flashLight();
+  }
+
+  // init counter (menu hidden so irrelevant, but keeps consistent)
+  updateVolUI();
+</script>
+
+</body>
+</html>
