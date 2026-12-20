@@ -208,6 +208,19 @@
       "label": "PRÓLOGO",
       "blocks": [
         {
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/195/fila-195---prologo---estacion-periastro---v1.jpg",
+              "name": "195 - PROLOGO - Estacion Periastro - v1.jpg"
+            },
+            {
+              "src": "assets/stories/195/fila-periastro-page.jpg",
+              "name": "PERIASTRO PAGE.jpg"
+            }
+          ]
+        },
+        {
           "type": "html_embed",
           "src": "assets/interactive/estacion-periastro-prologo/index.html"
         },
