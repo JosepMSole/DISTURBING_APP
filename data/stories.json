@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T16:53:41.686647+00:00",
+  "updated": "2026-12-20T17:23:53.282873+00:00",
   "stories": [
     {
       "id": "074",
@@ -1073,8 +1073,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 7,
-      "publicTeaser": "https://www.youtube.com/embed/eK0Tff8xtt8"
+      "readTime": 10,
+      "publicTeaser": "https://www.youtube.com/embed/eK0Tff8xtt8",
+      "contentRelations": [
+        {
+          "src": "assets/stories/050/memory50-cartridge-2.png",
+          "gameId": "memory50"
+        }
+      ]
     },
     {
       "id": "041",
