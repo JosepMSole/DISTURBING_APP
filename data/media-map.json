@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T12:41:17.219570+00:00",
+  "updated": "2026-12-20T12:44:32.893575+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9079,9 +9079,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-saga-blackborder_orig.jpg": {
-      "path": "assets/stories/016/banner-distorsion-saga-blackborder_orig.jpg",
-      "bytes": 131039,
-      "blobSha": "b7fda798c630ff9920701cd138164a86d02aea78",
+      "path": "assets/stories/016/bannersaga_distorsion---int.jpg",
+      "bytes": 702233,
+      "blobSha": "3fab47a4002e26dddbc89fc180c9319344b2f906",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9089,7 +9089,9 @@
       },
       "mirroredAt": "2026-12-06T02:07:29.077622+00:00",
       "checkedAt": "2026-12-06T02:07:29.077622+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-20T12:44:32.892579+00:00",
+      "previousPath": "assets/stories/016/banner-distorsion-saga-blackborder_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-ninera-blog-a_orig.jpg": {
       "path": "assets/stories/029/banner-ninera-blog-a_orig.jpg",
