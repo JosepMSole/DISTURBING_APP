@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T12:51:50.056553+00:00",
+  "updated": "2026-12-20T12:56:52.975255+00:00",
   "stories": [
     {
       "id": "074",
@@ -1351,14 +1351,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 18,
+      "readTime": 8,
       "contentRelations": [
         {
           "src": "assets/stories/016/bannersaga_distorsion---int.jpg",
           "sagaId": "distorsion"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=8ooqdWT3nZo",
+      "publicTeaser": "https://www.youtube.com/embed/8ooqdWT3nZo",
       "mediaAssetTags": [
         {
           "mediaId": "WVWIk_5wVU8",
