@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T12:11:03.828561+00:00",
+  "updated": "2026-12-20T12:11:11.439238+00:00",
   "stories": [
     {
       "id": "074",
@@ -1508,7 +1508,7 @@
           "sagaId": "alien-zone"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/znirr9ow1DI",
+      "publicTeaser": "https://www.youtube.com/watch?v=znirr9ow1DI",
       "mediaAssetTags": [
         {
           "mediaId": "znirr9ow1DI",
