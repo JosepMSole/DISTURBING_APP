@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T15:06:32.362228+00:00",
+  "updated": "2026-12-20T15:27:41.119976+00:00",
   "stories": [
     {
       "id": "074",
@@ -178,7 +178,7 @@
       "source": "https://www.disturbingstories.com/181.html",
       "protected": true,
       "book": "06",
-      "year": "2054",
+      "year": "2065",
       "categories": [
         "Ciencia Ficción",
         "Oscuras"
@@ -190,7 +190,8 @@
       ],
       "features": [],
       "contentRelations": [],
-      "readTime": 15
+      "readTime": 15,
+      "publicTeaser": "https://www.youtube.com/embed/sEOfB7rDaP4"
     },
     {
       "id": "252",
