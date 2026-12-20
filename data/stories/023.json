@@ -42,9 +42,10 @@
           "label": "ABRIR"
         },
         {
-          "type": "p",
-          "text": "LEE EL DESENLACE:",
-          "align": "center"
+          "type": "image",
+          "src": "assets/stories/023/lee-el-desenlace---v1.jpg",
+          "alt": "",
+          "caption": ""
         },
         {
           "type": "p",
