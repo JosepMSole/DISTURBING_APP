@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-19T23:38:59.801535+00:00",
+  "updated": "2026-12-20T12:11:03.828561+00:00",
   "stories": [
     {
       "id": "074",
@@ -1502,8 +1502,13 @@
         "extra"
       ],
       "readTime": 9,
-      "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=znirr9ow1DI",
+      "contentRelations": [
+        {
+          "src": "assets/stories/251/bannersaga_alienzone---int.jpg",
+          "sagaId": "alien-zone"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/znirr9ow1DI",
       "mediaAssetTags": [
         {
           "mediaId": "znirr9ow1DI",
