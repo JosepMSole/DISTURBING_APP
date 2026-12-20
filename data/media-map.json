@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T13:10:18.347547+00:00",
+  "updated": "2026-12-20T13:10:37.915537+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9055,9 +9055,9 @@
       "previousPath": "assets/stories/016/banner-distorsion-cap7-v1_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap8-v1_orig.jpg": {
-      "path": "assets/stories/016/banner-distorsion-cap8-v1_orig.jpg",
-      "bytes": 136638,
-      "blobSha": "e83897a3df26d335c54a428b4e36d1d2fe9560a6",
+      "path": "assets/stories/016/banner_distorsion_cap8_mini---v1.jpg",
+      "bytes": 311248,
+      "blobSha": "8edbd49d08671c2b4d81580739857748d28113ab",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9065,7 +9065,9 @@
       },
       "mirroredAt": "2026-12-06T02:07:09.329234+00:00",
       "checkedAt": "2026-12-06T02:07:09.329234+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-20T13:10:37.914538+00:00",
+      "previousPath": "assets/stories/016/banner-distorsion-cap8-v1_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/banner-distorsion-cap9-v1_orig.jpg": {
       "path": "assets/stories/016/banner-distorsion-cap9-v1_orig.jpg",
