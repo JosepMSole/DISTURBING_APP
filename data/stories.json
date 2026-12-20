@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T21:35:54.565629+00:00",
+  "updated": "2026-12-20T21:43:02.240447+00:00",
   "stories": [
     {
       "id": "074",
@@ -585,8 +585,14 @@
         "TEASER"
       ],
       "features": [],
-      "readTime": 15,
-      "publicTeaser": "https://www.youtube.com/embed/0keh-lDc7lA"
+      "readTime": 22,
+      "publicTeaser": "https://www.youtube.com/embed/0keh-lDc7lA",
+      "contentRelations": [
+        {
+          "src": "assets/stories/136/bannersaga_coleccionista---int.jpg",
+          "sagaId": "trilogia-del-coleccionista"
+        }
+      ]
     },
     {
       "id": "130",
