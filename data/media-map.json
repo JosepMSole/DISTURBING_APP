@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T21:54:22.733342+00:00",
+  "updated": "2026-12-20T21:59:38.709872+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11342,9 +11342,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/dominus-doloris-1.jpg?1781280403": {
-      "path": "assets/stories/180/dominus-doloris-1.jpg",
-      "bytes": 42968,
-      "blobSha": "c0511ae024535fa2825b055c9067fa061633ef7f",
+      "path": "assets/stories/180/bannersaga_dolor---int.jpg",
+      "bytes": 901795,
+      "blobSha": "fb5ee28ec299fae28ce1770e3b22dff6b0e932d6",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11352,7 +11352,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
       "checkedAt": "2026-12-06T02:13:13.691524+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-20T21:59:38.707876+00:00",
+      "previousPath": "assets/stories/180/dominus-doloris-1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/el-legado-de-gideon-3_4.jpg?1760317493": {
       "path": "assets/stories/168/bannersaga_gideon---int.jpg",
