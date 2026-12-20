@@ -19,13 +19,15 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Accede a los 6 capítulos anteriores:"
+          "text": "Accede a los 6 capítulos anteriores:",
+          "align": "center"
         },
         {
           "type": "image_link",
-          "src": "assets/stories/016/banner-distorsion-saga-blackborder_orig.jpg",
+          "src": "assets/stories/016/bannersaga_distorsion---int.jpg",
           "href": "https://www.disturbingstories.com/distorsion-saga.html",
           "alt": "Foto",
+          "sagaId": "distorsion",
           "caption": ""
         },
         {
@@ -752,6 +754,50 @@
         }
       ]
     },
+    "cap-7": {
+      "label": "CAP.7",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/stories/016/distorsion_chapters_7.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
+    "cap-8": {
+      "label": "CAP.8",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/stories/016/distorsion_chapters_8.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
+    "cap-9": {
+      "label": "CAP.9",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/stories/016/distorsion_chapters_9.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
+    "cap-10": {
+      "label": "CAP.10",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/stories/016/distorsion_chapters_10.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
     "banda-sonora": {
       "label": "BANDA SONORA",
       "blocks": [
@@ -817,5 +863,11 @@
         }
       ]
     }
-  }
+  },
+  "readTabs": [
+    "cap-7",
+    "cap-8",
+    "cap-9",
+    "cap-10"
+  ]
 }

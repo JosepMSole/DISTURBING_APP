@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T12:42:49.223142+00:00",
+  "updated": "2026-12-20T12:51:42.349467+00:00",
   "stories": [
     {
       "id": "074",
@@ -1341,13 +1341,24 @@
       "synopsis": "Antes de converger, hay ciertos procesos que avanzan paralelamente…",
       "tabLabels": [
         "LEER",
+        "CAP.7",
+        "CAP.8",
+        "CAP.9",
+        "CAP.10",
         "BANDA SONORA",
         "TEASER"
       ],
       "features": [
         "extra"
       ],
-      "readTime": 18
+      "readTime": 18,
+      "contentRelations": [
+        {
+          "src": "assets/stories/016/bannersaga_distorsion---int.jpg",
+          "sagaId": "distorsion"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/8ooqdWT3nZo"
     },
     {
       "id": "023",
