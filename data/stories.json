@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T13:05:39.202921+00:00",
+  "updated": "2026-12-20T13:20:07.487671+00:00",
   "stories": [
     {
       "id": "074",
@@ -1351,14 +1351,18 @@
       "features": [
         "extra"
       ],
-      "readTime": 19,
+      "readTime": 26,
       "contentRelations": [
         {
           "src": "assets/stories/016/bannersaga_distorsion---int.jpg",
           "sagaId": "distorsion"
+        },
+        {
+          "src": "assets/stories/016/concluira_1.png",
+          "sagaId": "distorsion"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=8ooqdWT3nZo",
+      "publicTeaser": "https://www.youtube.com/embed/8ooqdWT3nZo",
       "mediaAssetTags": [
         {
           "mediaId": "mg08RQWVfWk",
