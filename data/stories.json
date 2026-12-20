@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T12:51:42.349467+00:00",
+  "updated": "2026-12-20T12:51:50.056553+00:00",
   "stories": [
     {
       "id": "074",
@@ -1358,7 +1358,19 @@
           "sagaId": "distorsion"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/8ooqdWT3nZo"
+      "publicTeaser": "https://www.youtube.com/watch?v=8ooqdWT3nZo",
+      "mediaAssetTags": [
+        {
+          "mediaId": "WVWIk_5wVU8",
+          "kind": "other",
+          "locale": "es"
+        },
+        {
+          "mediaId": "8ooqdWT3nZo",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "023",
