@@ -26,10 +26,6 @@
           "type": "image_row",
           "images": [
             {
-              "src": "assets/stories/016/fila-016_square---v1.jpg",
-              "name": "016_Square - v1.jpg"
-            },
-            {
               "src": "assets/stories/016/fila-distorsion_chapters_7.jpg",
               "name": "DISTORSION_CHAPTERS_7.jpg"
             },
@@ -49,10 +45,6 @@
             {
               "src": "assets/stories/016/fila-distorsion_chapters_10.jpg",
               "name": "DISTORSION_CHAPTERS_10.jpg"
-            },
-            {
-              "src": "assets/stories/016/fila-concluira_1.png",
-              "name": "CONCLUIRA_1.png"
             }
           ]
         },
