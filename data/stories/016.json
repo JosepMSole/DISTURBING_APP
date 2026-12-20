@@ -331,40 +331,7 @@
         },
         {
           "type": "p",
-          "text": "Acceso por capítulos:",
-          "align": "center"
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/016/banner_distorsion_cap7_mini---v1.jpg",
-          "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=11s",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/016/banner_distorsion_cap8_mini---v1.jpg",
-          "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=327s",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/016/banner_distorsion_cap9_mini---v1.jpg",
-          "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=632s",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/016/banner_distorsion_cap10_mini---v1.jpg",
-          "href": "https://www.youtube.com/watch?v=WVWIk_5wVU8&t=848s",
-          "alt": "Foto",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "En 2013 apareció el primer teaser de Distorsion: Virus y, aunque no llegó a poder realizarse en esa época, el audio de este teaser se ha usado como puente para el inicio de la Banda Sonora Original de Virus."
+          "text": "-----------------------------\nEn 2013 apareció el primer teaser de Distorsion: Virus y, aunque no llegó a poder realizarse en esa época, el audio de este teaser se ha usado como puente para el inicio de la Banda Sonora Original de Virus."
         },
         {
           "type": "iframe",
