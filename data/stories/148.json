@@ -126,8 +126,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Descubre este curioso membranófono, que existe realmente (pincha en la imagen):",
+          "text": "Descubre este curioso membranófono, que existe realmente:",
           "align": "center"
+        },
+        {
+          "type": "link",
+          "href": "https://caticat.cat/heritageobject/mdmb-11204--cristall-trombo-membranofon-baschet-francois-2007--2007/",
+          "text": "LINK AQUÍ"
         },
         {
           "type": "image_link",
