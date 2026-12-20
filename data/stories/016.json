@@ -330,6 +330,30 @@
           "title": "Contenido multimedia"
         },
         {
+          "type": "audio",
+          "src": "assets/player/audio/DISTORSION%20VIRUS%201%20-%20Tumba.mp3",
+          "title": "Capítulo 7 - La Tumba",
+          "track": "DISTORSION VIRUS 1 - Tumba.mp3"
+        },
+        {
+          "type": "audio",
+          "src": "assets/player/audio/DISTORSION%20VIRUS%202%20-%20Otro%20Phelps.mp3",
+          "title": "Capítulo 8 - Otro Phelps",
+          "track": "DISTORSION VIRUS 2 - Otro Phelps.mp3"
+        },
+        {
+          "type": "audio",
+          "src": "assets/player/audio/DISTORSION%20VIRUS%203%20-%20Refinamiento.mp3",
+          "title": "Capítulo 9 - Refinamiento",
+          "track": "DISTORSION VIRUS 3 - Refinamiento.mp3"
+        },
+        {
+          "type": "audio",
+          "src": "assets/player/audio/DISTORSION%20VIRUS%204%20-%20Aldea.mp3",
+          "title": "Capítulo 10 - La Aldea",
+          "track": "DISTORSION VIRUS 4 - Aldea.mp3"
+        },
+        {
           "type": "p",
           "text": "-----------------------------\nEn 2013 apareció el primer teaser de Distorsion: Virus y, aunque no llegó a poder realizarse en esa época, el audio de este teaser se ha usado como puente para el inicio de la Banda Sonora Original de Virus."
         },
