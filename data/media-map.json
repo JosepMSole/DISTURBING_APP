@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T17:43:24.379819+00:00",
+  "updated": "2026-12-20T21:42:35.290572+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11690,9 +11690,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/trilogia-del-coleccionista_orig.jpg": {
-      "path": "assets/stories/136/trilogia-del-coleccionista_orig.jpg",
-      "bytes": 146407,
-      "blobSha": "74980e934142f7c4dfc6857df3dbac27d352bcba",
+      "path": "assets/stories/136/bannersaga_coleccionista---int.jpg",
+      "bytes": 1115539,
+      "blobSha": "8111c81fa1d729122ae4cc218111c02921ca4520",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11700,7 +11700,9 @@
       },
       "mirroredAt": "2026-12-06T02:14:12.666387+00:00",
       "checkedAt": "2026-12-06T02:14:12.666387+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-20T21:42:35.288577+00:00",
+      "previousPath": "assets/stories/136/trilogia-del-coleccionista_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ultimo-marciano-1.jpg": {
       "path": "assets/stories/152/ultimo-marciano-1.jpg",
