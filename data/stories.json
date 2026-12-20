@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T14:28:41.981257+00:00",
+  "updated": "2026-12-20T14:57:41.285553+00:00",
   "stories": [
     {
       "id": "074",
@@ -1290,7 +1290,7 @@
       ],
       "readTime": 10,
       "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=R-uAKmT_4dA",
+      "publicTeaser": "https://www.youtube.com/embed/R-uAKmT_4dA",
       "mediaAssetTags": [
         {
           "mediaId": "R-uAKmT_4dA",

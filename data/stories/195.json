@@ -212,53 +212,8 @@
           "src": "assets/interactive/estacion-periastro-prologo/index.html"
         },
         {
-          "type": "gallery",
-          "images": [
-            {
-              "src": "assets/stories/195/galeria-epa---01.png",
-              "name": "EPA - 01.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---02.png",
-              "name": "EPA - 02.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---03.png",
-              "name": "EPA - 03.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---04.png",
-              "name": "EPA - 04.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---05.png",
-              "name": "EPA - 05.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---06.png",
-              "name": "EPA - 06.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---07.png",
-              "name": "EPA - 07.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---08.png",
-              "name": "EPA - 08.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---09.png",
-              "name": "EPA - 09.png"
-            },
-            {
-              "src": "assets/stories/195/galeria-epa---10.png",
-              "name": "EPA - 10.png"
-            }
-          ]
-        },
-        {
           "type": "p",
-          "text": "Este PRÓLOGO se estuvo publicando en el Newsletter semanal en las redes sociales de Disturbing Stories.",
+          "text": "----------------------------\nEste PRÓLOGO se estuvo publicando en el Newsletter semanal en las redes sociales de Disturbing Stories.",
           "align": "center"
         },
         {
