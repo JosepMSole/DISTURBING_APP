@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T18:01:49.375299+00:00",
+  "updated": "2026-12-20T18:01:57.220904+00:00",
   "stories": [
     {
       "id": "074",
@@ -1074,7 +1074,7 @@
         "extra"
       ],
       "readTime": 10,
-      "publicTeaser": "https://www.youtube.com/embed/eK0Tff8xtt8",
+      "publicTeaser": "https://www.youtube.com/watch?v=eK0Tff8xtt8",
       "contentRelations": [
         {
           "src": "assets/stories/050/memory50-cartridge-2.png",
