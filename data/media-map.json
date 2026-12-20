@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T15:25:35.270028+00:00",
+  "updated": "2026-12-20T12:41:17.219570+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11436,9 +11436,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/notas-cristal-trombon.png?1769715769": {
-      "path": "assets/stories/148/notas-cristal-trombon.png",
-      "bytes": 20272,
-      "blobSha": "c3f4b20eb942ede9aea7ab62cab14fa0d060823b",
+      "path": "assets/stories/148/notas-cristal-trombon---bk.png",
+      "bytes": 106902,
+      "blobSha": "9e1f12be72ea109ec6563461313d625f95e4c639",
       "contentType": "image/png",
       "owner": {
         "kind": "story",
@@ -11446,7 +11446,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:52.487742+00:00",
       "checkedAt": "2026-12-06T02:13:52.487742+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-20T12:41:17.219570+00:00",
+      "previousPath": "assets/stories/148/notas-cristal-trombon.png"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/simbols-reis-obscurs-3-part-1.jpg?1748683796": {
       "path": "assets/stories/274/reis-obscurs---part-1.jpg",
