@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T21:59:38.709872+00:00",
+  "updated": "2026-12-23T12:07:27.609962+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11372,9 +11372,9 @@
       "previousPath": "assets/stories/168/el-legado-de-gideon-3_4.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/expediente-tarraco-5.jpg?1781280826": {
-      "path": "assets/stories/209/expediente-tarraco-5.jpg",
-      "bytes": 35235,
-      "blobSha": "5e1d88c4d7ef4a1479bd192c01293e70766af434",
+      "path": "assets/stories/209/bannersaga_tarraco---int.jpg",
+      "bytes": 885520,
+      "blobSha": "10b6bcc72aea46c0a08ca09e9f80605d5d2bf3de",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11382,7 +11382,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
       "checkedAt": "2026-12-06T02:13:13.691524+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-23T12:07:27.607967+00:00",
+      "previousPath": "assets/stories/209/expediente-tarraco-5.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/extra-reinsertada-amalgam-evolve-v1.jpg?1792858431": {
       "path": "assets/stories/270/extra-reinsertada-amalgam-evolve-v1.jpg",
