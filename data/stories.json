@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-20T22:02:27.049324+00:00",
+  "updated": "2026-12-23T12:08:22.949750+00:00",
   "stories": [
     {
       "id": "074",
@@ -1015,7 +1015,14 @@
       "features": [
         "extra"
       ],
-      "readTime": 15
+      "readTime": 21,
+      "contentRelations": [
+        {
+          "src": "assets/stories/209/bannersaga_tarraco---int.jpg",
+          "sagaId": "expediente-tarraco"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/wHJYX_IeY7g"
     },
     {
       "id": "188",
