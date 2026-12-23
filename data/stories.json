@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-23T12:08:22.949750+00:00",
+  "updated": "2026-12-23T12:08:31.116527+00:00",
   "stories": [
     {
       "id": "074",
@@ -1022,7 +1022,14 @@
           "sagaId": "expediente-tarraco"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/wHJYX_IeY7g"
+      "publicTeaser": "https://www.youtube.com/watch?v=wHJYX_IeY7g",
+      "mediaAssetTags": [
+        {
+          "mediaId": "wHJYX_IeY7g",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "188",
