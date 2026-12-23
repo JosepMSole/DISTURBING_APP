@@ -23,11 +23,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-2.jpg",
-          "href": "assets/sagas/media/209-guardian-pretorio-frame-2_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-1.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 1.jpg"
+            },
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-2.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 2.jpg"
+            }
+          ]
         },
         {
           "type": "p",
@@ -35,18 +41,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-3.jpg",
-          "href": "assets/stories/209/209-guardian-pretorio-frame-3_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-4.jpg",
-          "href": "assets/stories/209/209-guardian-pretorio-frame-4_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-3.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 3.jpg"
+            },
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-4.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 4.jpg"
+            }
+          ]
         },
         {
           "type": "p",
@@ -54,18 +59,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-5.jpg",
-          "href": "assets/stories/209/209-guardian-pretorio-frame-5_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-6.jpg",
-          "href": "assets/avatar/media/209-guardian-pretorio-frame-6_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-5.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 5.jpg"
+            },
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-6.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 6.jpg"
+            }
+          ]
         },
         {
           "type": "p",
@@ -73,18 +77,17 @@
           "align": "justify"
         },
         {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-7.jpg",
-          "href": "assets/stories/209/209-guardian-pretorio-frame-7_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/209/209-guardian-pretorio-frame-8.jpg",
-          "href": "assets/stories/209/209-guardian-pretorio-frame-8_orig.jpg",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-7.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 7.jpg"
+            },
+            {
+              "src": "assets/stories/209/fila-209---guardian-pretorio---frame-8.jpg",
+              "name": "209 - GUARDIAN PRETORIO - FRAME 8.jpg"
+            }
+          ]
         },
         {
           "type": "p",
