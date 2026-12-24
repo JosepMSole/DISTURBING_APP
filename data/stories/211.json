@@ -226,43 +226,33 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Este pequeño corto está hecho como homenaje al gato del autor (2011-2022)."
+          "text": "Este pequeño corto está hecho como homenaje al gato del autor (2011-2022). Para ello, se reconstruyó un modelo en IA a partir de imágenes y vídeos. Puede que Gatete ya no esté aquí para verlo, pero el personaje seguirá habitando en el mundo de Disturbing Stories..."
         },
         {
-          "type": "p",
-          "text": "Para ello, se reconstruyó un modelo en IA a partir de imágenes y vídeos."
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/211/fila-a4_michi.jpg",
+              "name": "A4_MICHI.jpg"
+            },
+            {
+              "src": "assets/stories/211/fila-492881934_10229149450945278_7081891318293358862_n.jpg",
+              "name": "492881934_10229149450945278_7081891318293358862_n.jpg"
+            }
+          ]
         },
         {
-          "type": "p",
-          "text": "Puede que Gatete ya no esté aquí para verlo, pero el personaje seguirá habitando en el mundo de Disturbing Stories..."
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/211/a4-michi.jpg",
-          "href": "assets/stories/211/a4-michi_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/211/492881934-10229149450945278-7081891318293358862-n.jpg",
-          "href": "assets/stories/211/492881934-10229149450945278-7081891318293358862-n_orig.jpg",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/211/gato-loopref3-gif.gif",
-          "href": "assets/stories/211/gato-loopref3-gif_orig.gif",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/211/chatgpt-image-11-may-2026-02-03-13.png",
-          "href": "assets/stories/211/chatgpt-image-11-may-2026-02-03-13_orig.png",
-          "alt": "",
-          "caption": ""
+          "type": "image_row",
+          "images": [
+            {
+              "src": "assets/stories/211/fila-gato_loopref3---gif.gif",
+              "name": "GATO_LoopRef3 - GIF.gif"
+            },
+            {
+              "src": "assets/stories/211/fila-chatgpt-image-11-may-2026-02_03_13.png",
+              "name": "ChatGPT Image 11 may 2026, 02_03_13.png"
+            }
+          ]
         }
       ]
     },
