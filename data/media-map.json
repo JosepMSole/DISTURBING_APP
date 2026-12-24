@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:07:27.609962+00:00",
+  "updated": "2026-12-24T10:59:08.592222+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -11413,9 +11413,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/la-vida-de-azel-4.jpg?1781281345": {
-      "path": "assets/stories/105/la-vida-de-azel-4.jpg",
-      "bytes": 19158,
-      "blobSha": "3a2a2958811062e3db5e7effca91ee04c071d36a",
+      "path": "assets/stories/105/bannersaga_azel---int.jpg",
+      "bytes": 488264,
+      "blobSha": "0cf6d8ffd53ae955a53c7cabda62d6600a06fdb1",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -11423,7 +11423,9 @@
       },
       "mirroredAt": "2026-12-06T02:13:13.691524+00:00",
       "checkedAt": "2026-12-06T02:13:13.691524+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-24T10:59:08.591225+00:00",
+      "previousPath": "assets/stories/105/la-vida-de-azel-4.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/la-vida-de-azel-4_3.jpg?1760319661": {
       "path": "assets/stories/156/bannersaga_azel---int.jpg",
