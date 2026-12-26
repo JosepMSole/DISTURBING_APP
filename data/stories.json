@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-26T11:49:16.160233+00:00",
+  "updated": "2026-12-26T11:49:23.547869+00:00",
   "stories": [
     {
       "id": "074",
@@ -689,8 +689,15 @@
         "extra"
       ],
       "readTime": 18,
-      "publicTeaser": "https://www.youtube.com/embed/kaBKdNfORZM",
-      "contentRelations": []
+      "publicTeaser": "https://www.youtube.com/watch?v=kaBKdNfORZM",
+      "contentRelations": [],
+      "mediaAssetTags": [
+        {
+          "mediaId": "kaBKdNfORZM",
+          "kind": "teaser",
+          "locale": "es"
+        }
+      ]
     },
     {
       "id": "026",
