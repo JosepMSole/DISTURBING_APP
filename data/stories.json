@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-26T11:33:13.793088+00:00",
+  "updated": "2026-12-26T11:33:19.921861+00:00",
   "stories": [
     {
       "id": "074",
@@ -829,10 +829,6 @@
       "mediaTitleLocales": {
         "video": {
           "es": "Rugidos en la Lluvia"
-        },
-        "audio": {
-          "en": "Roars in the Rain",
-          "ca": "Rugits dins la Pluja"
         }
       },
       "contentRelations": []
