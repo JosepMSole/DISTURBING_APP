@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-26T11:24:06.349960+00:00",
+  "updated": "2026-12-26T11:33:06.308750+00:00",
   "stories": [
     {
       "id": "074",
@@ -751,7 +751,7 @@
       "features": [
         "audio"
       ],
-      "readTime": 7,
+      "readTime": 9,
       "mediaDurations": {
         "audio": 266
       },
@@ -797,7 +797,7 @@
           "ca": "youtube"
         }
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=2Fn9shvEYkY",
+      "publicTeaser": "https://www.youtube.com/embed/2Fn9shvEYkY",
       "mediaAssetTags": [
         {
           "mediaId": "S7d2YBa6Iw8",
@@ -834,7 +834,8 @@
           "en": "Roars in the Rain",
           "ca": "Rugits dins la Pluja"
         }
-      }
+      },
+      "contentRelations": []
     },
     {
       "id": "180",
