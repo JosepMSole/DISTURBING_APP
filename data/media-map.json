@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T11:37:25.878356+00:00",
+  "updated": "2026-12-26T11:38:03.267324+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9520,9 +9520,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/conflicto-lunar-maps_orig.jpg": {
-      "path": "assets/stories/091/squaremap_lunar1.jpg",
-      "bytes": 1669905,
-      "blobSha": "2130abce3c8d2ef17ae4e6ae0bae402751225531",
+      "path": "assets/stories/091/conflicto-lunar---maps.jpg",
+      "bytes": 7990857,
+      "blobSha": "c3393fbab89b422aa3debd5afde883f0a7ec59e4",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9531,8 +9531,8 @@
       "mirroredAt": "2026-12-06T02:08:12.811355+00:00",
       "checkedAt": "2026-12-06T02:08:12.811355+00:00",
       "source": "manual",
-      "replacedAt": "2026-12-26T11:37:25.875364+00:00",
-      "previousPath": "assets/stories/091/conflicto-lunar-maps_orig.jpg"
+      "replacedAt": "2026-12-26T11:38:03.254360+00:00",
+      "previousPath": "assets/stories/091/squaremap_lunar1.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/cristall-trombo-link1_orig.jpg": {
       "path": "assets/stories/148/cristall-trombo-link1_orig.jpg",
