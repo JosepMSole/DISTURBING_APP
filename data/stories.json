@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-27T09:47:01.693391+00:00",
+  "updated": "2026-12-27T10:09:55.691325+00:00",
   "stories": [
     {
       "id": "074",
@@ -731,21 +731,27 @@
       "synopsis": "Ni el Doctor Desmond Phelps hubiera imaginado un final así…",
       "tabLabels": [
         "LEER",
+        "CAP.11",
+        "CAP.12",
+        "CAP.13",
+        "CAP.14",
+        "CAP.15",
         "EPÍLOGO",
         "TEASER"
       ],
       "features": [
         "extra"
       ],
-      "readTime": 26,
-      "publicTeaser": "https://www.youtube.com/watch?v=Ph1xK90k6Uo",
+      "readTime": 36,
+      "publicTeaser": "https://www.youtube.com/embed/Ph1xK90k6Uo",
       "mediaAssetTags": [
         {
           "mediaId": "Ph1xK90k6Uo",
           "kind": "teaser",
           "locale": "es"
         }
-      ]
+      ],
+      "contentRelations": []
     },
     {
       "id": "008",
