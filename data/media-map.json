@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T09:46:19.633229+00:00",
+  "updated": "2026-12-27T09:51:57.260514+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -10049,9 +10049,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/extra-05-distorsion-coda-v4_orig.jpg": {
-      "path": "assets/stories/026/extra-05-distorsion-coda-v4_orig.jpg",
-      "bytes": 129930,
-      "blobSha": "b57eba7e969c530719bc1362fb545eab4247cf10",
+      "path": "assets/stories/026/distorsion_chapters_codab.jpg",
+      "bytes": 487067,
+      "blobSha": "727182ecff09d0e4761ee5106e66da076a0bce76",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -10059,7 +10059,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:47.021129+00:00",
       "checkedAt": "2026-12-06T02:09:47.021129+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-27T09:51:57.259518+00:00",
+      "previousPath": "assets/stories/026/extra-05-distorsion-coda-v4_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/far-far-west-gif-1.gif": {
       "path": "assets/stories/049/far-far-west-gif-1.gif",
