@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T11:38:03.267324+00:00",
+  "updated": "2026-12-27T09:46:19.633229+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -9816,9 +9816,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/detective-mcsuzan-2.jpg?1781283589": {
-      "path": "assets/stories/174/detective-mcsuzan-2.jpg",
-      "bytes": 27829,
-      "blobSha": "b65752b6b20ce534234eb6a830e357b0dea8c83e",
+      "path": "assets/stories/174/bannersaga_mcsuzan---int.jpg",
+      "bytes": 773553,
+      "blobSha": "db7efd3da2f5517c610fd83bb4d49b33f43b2442",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -9826,7 +9826,9 @@
       },
       "mirroredAt": "2026-12-06T02:09:06.653205+00:00",
       "checkedAt": "2026-12-06T02:09:06.653205+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-27T09:46:19.632232+00:00",
+      "previousPath": "assets/stories/174/detective-mcsuzan-2.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/editor/distorsion-2.jpg?1760267157": {
       "path": "assets/stories/007/bannersaga_distorsion---int.jpg",
