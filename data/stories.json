@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-27T09:46:53.893341+00:00",
+  "updated": "2026-12-27T09:47:01.693391+00:00",
   "stories": [
     {
       "id": "074",
@@ -567,11 +567,18 @@
       ],
       "features": [],
       "readTime": 9,
-      "publicTeaser": "https://www.youtube.com/embed/71hY3w3U57E",
+      "publicTeaser": "https://www.youtube.com/watch?v=71hY3w3U57E",
       "contentRelations": [
         {
           "src": "assets/stories/174/bannersaga_mcsuzan---int.jpg",
           "sagaId": "detective-mcsuzan"
+        }
+      ],
+      "mediaAssetTags": [
+        {
+          "mediaId": "71hY3w3U57E",
+          "kind": "teaser",
+          "locale": "es"
         }
       ]
     },
