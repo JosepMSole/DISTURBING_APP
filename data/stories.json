@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-28T09:43:44.912879+00:00",
+  "updated": "2026-12-28T09:43:55.320049+00:00",
   "stories": [
     {
       "id": "074",
@@ -680,7 +680,7 @@
           "sagaId": "la-vida-de-azel"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/embed/zCePwTX5FAI",
+      "publicTeaser": "https://www.youtube.com/watch?v=zCePwTX5FAI",
       "mediaAssetTags": [
         {
           "mediaId": "zCePwTX5FAI",
