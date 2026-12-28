@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-28T01:28:37.904694+00:00",
+  "updated": "2026-12-28T09:43:44.912879+00:00",
   "stories": [
     {
       "id": "074",
@@ -674,8 +674,13 @@
       ],
       "features": [],
       "readTime": 11,
-      "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=zCePwTX5FAI",
+      "contentRelations": [
+        {
+          "src": "assets/stories/105/bannersaga_azel---int.jpg",
+          "sagaId": "la-vida-de-azel"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/zCePwTX5FAI",
       "mediaAssetTags": [
         {
           "mediaId": "zCePwTX5FAI",
