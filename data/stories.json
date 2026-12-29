@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-29T21:56:10.981381+00:00",
+  "updated": "2026-12-29T21:56:16.831289+00:00",
   "stories": [
     {
       "id": "074",
@@ -2094,7 +2094,7 @@
       ],
       "readTime": 6,
       "mediaDurations": {
-        "audio": 1098
+        "audio": 366
       },
       "mediaYoutube": {
         "audio": [
@@ -2187,7 +2187,15 @@
           "src": "assets/stories/003/bannersaga_deltafiles---int.jpg",
           "sagaId": "the-delta-files"
         }
-      ]
+      ],
+      "mediaDurationRules": {
+        "audio": {
+          "es": {
+            "mode": "video",
+            "videoId": "H0WxiH87NIs"
+          }
+        }
+      }
     },
     {
       "id": "238",
