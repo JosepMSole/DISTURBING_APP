@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-29T02:08:18.623237+00:00",
+  "updated": "2026-12-29T02:20:24.269726+00:00",
   "stories": [
     {
       "id": "074",
@@ -402,7 +402,7 @@
         "video"
       ],
       "contentRelations": [],
-      "readTime": 7,
+      "readTime": 10,
       "mediaAssetTags": [
         {
           "mediaId": "ggvVN4iMV-k",
@@ -430,7 +430,7 @@
       "mediaDurationSources": {
         "video": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=STN0CXwHcy4"
+      "publicTeaser": "https://www.youtube.com/embed/STN0CXwHcy4"
     },
     {
       "id": "270",
