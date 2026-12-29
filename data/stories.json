@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-29T21:54:13.223661+00:00",
+  "updated": "2026-12-29T21:54:56.676318+00:00",
   "stories": [
     {
       "id": "074",
@@ -2786,7 +2786,7 @@
       "mediaDurationSources": {
         "audio": "youtube"
       },
-      "publicTeaser": "https://www.youtube.com/watch?v=yOoztMOcA38",
+      "publicTeaser": "https://www.youtube.com/embed/yOoztMOcA38",
       "mediaTitleLocales": {
         "audio": {
           "en": "Neuromadness",
