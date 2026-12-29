@@ -260,9 +260,19 @@
           "align": "center"
         },
         {
+          "type": "p",
+          "text": "worldhistory.org / La Atlántida",
+          "align": "center"
+        },
+        {
           "type": "link",
           "href": "https://www.worldhistory.org/trans/es/1-754/la-atlantida/",
           "text": "LINK AQUÍ"
+        },
+        {
+          "type": "p",
+          "text": "National Geographic / Tartessos, la misteriosa ciudad ibérica que comerciaba con oro y plata",
+          "align": "center"
         },
         {
           "type": "link",
@@ -270,9 +280,19 @@
           "text": "LINK AQUÍ"
         },
         {
+          "type": "p",
+          "text": "wikipedia.org / Atlántida",
+          "align": "center"
+        },
+        {
           "type": "link",
           "href": "https://es.wikipedia.org/wiki/Atl%C3%A1ntida",
           "text": "LINK AQUÍ"
+        },
+        {
+          "type": "p",
+          "text": "uhu.es / La Atlántida de Platón",
+          "align": "center"
         },
         {
           "type": "link",
