@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-29T21:54:06.628502+00:00",
+  "updated": "2026-12-29T21:54:13.223661+00:00",
   "stories": [
     {
       "id": "074",
@@ -3069,7 +3069,7 @@
       ],
       "readTime": 4,
       "mediaDurations": {
-        "audio": 912
+        "audio": 304
       },
       "mediaYoutube": {
         "audio": [
@@ -3157,7 +3157,15 @@
           "kind": "teaser",
           "locale": "es"
         }
-      ]
+      ],
+      "mediaDurationRules": {
+        "audio": {
+          "es": {
+            "mode": "video",
+            "videoId": "ikRtpP0ID1o"
+          }
+        }
+      }
     },
     {
       "id": "069",
