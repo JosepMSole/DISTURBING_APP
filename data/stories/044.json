@@ -256,35 +256,8 @@
         },
         {
           "type": "p",
-          "text": "Amplía la información del Mito de Atlantis visitando los siguientes enlaces:"
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/044/links-atlantis_1.jpg",
-          "caption": "https://www.worldhistory.org/trans/es/1-754/la-atlantida/",
-          "href": "https://www.worldhistory.org/trans/es/1-754/la-atlantida/",
-          "alt": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/044/links-atlantis-2.jpg",
-          "href": "https://historia.nationalgeographic.com.es/a/tartessos-ciudad-iberica-oro-plata-comercio-misteriosa_20480",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/044/links-atlantis-3.jpg",
-          "href": "https://es.wikipedia.org/wiki/Atl%C3%A1ntida",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "type": "image_link",
-          "src": "assets/stories/044/links-atlantis-4.jpg",
-          "href": "https://www.uhu.es/publicaciones/ojs/index.php/erebea/article/view/2969",
-          "alt": "",
-          "caption": ""
+          "text": "--------------------\nAmplía la información del Mito de Atlantis visitando los siguientes enlaces:",
+          "align": "center"
         },
         {
           "type": "link",
