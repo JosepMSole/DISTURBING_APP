@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2026-12-29T21:42:54.459118+00:00",
+  "updated": "2026-12-29T21:46:06.093342+00:00",
   "stories": [
     {
       "id": "074",
@@ -3326,7 +3326,7 @@
           "sagaId": "the-delta-files"
         }
       ],
-      "publicTeaser": "https://www.youtube.com/watch?v=_6b0zYUGRb4",
+      "publicTeaser": "https://www.youtube.com/embed/_6b0zYUGRb4",
       "mediaAssetTags": [
         {
           "mediaId": "0sEKsil_z0Q",
