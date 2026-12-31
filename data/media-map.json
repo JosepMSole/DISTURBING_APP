@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T02:07:51.680980+00:00",
+  "updated": "2026-12-31T12:35:07.522626+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -13153,9 +13153,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/alien-zone-saga-v1_orig.jpg": {
-      "path": "assets/stories/252/alien-zone-saga-v1_orig.jpg",
-      "bytes": 180516,
-      "blobSha": "0a4fd32819d511c0916a62d1a6d1cb2b70aa3b7f",
+      "path": "assets/stories/252/bannersaga_alienzone---int.jpg",
+      "bytes": 714035,
+      "blobSha": "988d51d5f7d5f7ccc0d50c2206841db783801c72",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -13163,7 +13163,9 @@
       },
       "mirroredAt": "2026-12-06T13:11:02.155657+00:00",
       "checkedAt": "2026-12-06T13:11:02.155657+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2026-12-31T12:35:07.520699+00:00",
+      "previousPath": "assets/stories/252/alien-zone-saga-v1_orig.jpg"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/099-2099-frame-3_orig.jpg": {
       "path": "assets/sagas/media/099-2099-frame-3_orig.jpg",
