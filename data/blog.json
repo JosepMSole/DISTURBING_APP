@@ -9,6 +9,16 @@
   ],
   "posts": [
     {
+      "id": "newsletter092",
+      "title": "Newsletter#092",
+      "date": "2026-12-31",
+      "category": "Newsletter",
+      "images": [
+        "assets/blog/newsletter092-94ec4ed20a.webp"
+      ],
+      "text": ""
+    },
+    {
       "id": "newsletter091",
       "title": "Newsletter#091",
       "date": "2026-12-23",
@@ -1230,5 +1240,5 @@
       "source": "https://www.disturbingstories.com/blog/bienvenids-a-la-zona-perturbadora"
     }
   ],
-  "updated": "2026-12-23T11:47:53.641808+00:00"
+  "updated": "2026-12-31T12:01:58.104159+00:00"
 }
