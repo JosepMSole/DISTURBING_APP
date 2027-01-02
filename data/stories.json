@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2027-01-02T10:04:07.139922+00:00",
+  "updated": "2027-01-02T10:14:48.438557+00:00",
   "stories": [
     {
       "id": "074",
@@ -272,8 +272,13 @@
       "features": [
         "extra"
       ],
-      "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=uBRYy95vGdM",
+      "contentRelations": [
+        {
+          "src": "assets/stories/081/game-05-fechorias-navidenas.png",
+          "gameId": "fechorias-navidenas"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/uBRYy95vGdM",
       "readTime": 8,
       "mediaAssetTags": [
         {
