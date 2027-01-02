@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2027-01-02T09:43:52.034573+00:00",
+  "updated": "2027-01-02T10:03:59.661919+00:00",
   "stories": [
     {
       "id": "074",
@@ -333,15 +333,26 @@
       "synopsis": "A mediodía, algo en el cielo comienza a abrirse en distintos puntos del mundo…",
       "tabLabels": [
         "LEER",
+        "CAP.1",
+        "CAP.2",
+        "CAP.3",
+        "CAP.4",
+        "CAP.5",
+        "CAP.6",
         "PRECUELA",
         "TEASER"
       ],
       "features": [
         "extra"
       ],
-      "contentRelations": [],
-      "publicTeaser": "https://www.youtube.com/watch?v=4H6wVU8N1og",
-      "readTime": 12,
+      "contentRelations": [
+        {
+          "src": "assets/stories/287/bannersaga_darklimitsprelude---int.jpg",
+          "sagaId": "dark-limits-prelude"
+        }
+      ],
+      "publicTeaser": "https://www.youtube.com/embed/4H6wVU8N1og",
+      "readTime": 18,
       "mediaAssetTags": [
         {
           "mediaId": "4H6wVU8N1og",
