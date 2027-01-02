@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "updated": "2027-01-02T10:14:56.427195+00:00",
+  "updated": "2027-01-02T10:32:16.002719+00:00",
   "stories": [
     {
       "id": "074",
@@ -86,7 +86,12 @@
       "features": [
         "extra"
       ],
-      "contentRelations": [],
+      "contentRelations": [
+        {
+          "src": "assets/stories/099/bannersaga_ataquekrunnal---int.jpg",
+          "sagaId": "ataque-krunnal-99"
+        }
+      ],
       "readTime": 17
     },
     {
