@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T10:01:00.840623+00:00",
+  "updated": "2027-01-02T10:28:17.350541+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12273,9 +12273,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/ataque-krunnal-saga-v4_orig.jpg": {
-      "path": "assets/stories/099/ataque-krunnal-saga-v4_orig.jpg",
-      "bytes": 135116,
-      "blobSha": "6f4def5af17c76781320ef64b25c053d793a5ae0",
+      "path": "assets/stories/099/bannersaga_ataquekrunnal---int.jpg",
+      "bytes": 539039,
+      "blobSha": "011efbc2f493f8825ed7c1267ebc7d5d53c36e05",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -12283,7 +12283,9 @@
       },
       "mirroredAt": "2026-12-06T12:44:24.771065+00:00",
       "checkedAt": "2026-12-06T12:44:24.771065+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2027-01-02T10:28:17.349544+00:00",
+      "previousPath": "assets/stories/099/ataque-krunnal-saga-v4_orig.jpg"
     },
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/118.jpg": {
       "path": "assets/stories/118/poster.jpg",
