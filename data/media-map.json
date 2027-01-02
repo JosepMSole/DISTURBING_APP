@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T12:35:07.522626+00:00",
+  "updated": "2027-01-02T09:40:23.692461+00:00",
   "note": "Registro de imágenes externas copiadas al repositorio por IMPORTER 8.1",
   "items": {
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/001.jpg": {
@@ -12087,9 +12087,9 @@
       "source": "mirror"
     },
     "https://www.disturbingstories.com/uploads/5/3/5/9/53592043/published/reis-obscurs-part-2.jpg?1791758827": {
-      "path": "assets/stories/084/reis-obscurs-part-2.jpg",
-      "bytes": 58819,
-      "blobSha": "a4ad71a3d1855701e7f73630a140ee9e56784e5b",
+      "path": "assets/stories/084/reis-obscurs---part-2.jpg",
+      "bytes": 1346929,
+      "blobSha": "016a7fd2af2ab651ed1786dcfdda54556ec6c40f",
       "contentType": "image/jpeg",
       "owner": {
         "kind": "story",
@@ -12097,7 +12097,9 @@
       },
       "mirroredAt": "2026-12-06T12:42:13.891947+00:00",
       "checkedAt": "2026-12-06T12:42:13.891947+00:00",
-      "source": "mirror"
+      "source": "manual",
+      "replacedAt": "2027-01-02T09:40:23.689469+00:00",
+      "previousPath": "assets/stories/084/reis-obscurs-part-2.jpg"
     },
     "https://raw.githubusercontent.com/JosepMSole/300Advent/main/imagenes/099.jpg": {
       "path": "assets/stories/099/poster.jpg",
